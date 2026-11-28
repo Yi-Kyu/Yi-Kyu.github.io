@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:36:18.797767Z",
+  "updated": "2026-11-28T22:59:59.593649Z",
   "articles": [
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -47,6 +47,24 @@
       "category": "cybersecurity"
     },
     {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial a",
+      "image": "",
+      "published": "Sat, 28 Nov 2026 12:45:59 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "image": "",
+      "published": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
       "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
@@ -70,24 +88,6 @@
       "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
       "image": "",
       "published": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "image": "",
-      "published": "Fri, 27 Nov 2026 10:09:40 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and",
-      "image": "",
-      "published": "Fri, 27 Nov 2026 10:00:10 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
-      "link": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
-      "summary": "Article URL: https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/\nComments URL: https://news.ycombinator.com/item?id=50677340\nPoints: 17\n# Commen",
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872\nComments URL: https://news.ycombinator.com/item?id=50682659\nPoints: 15\n# Comments: 5",
       "image": "",
-      "published": "Sat, 28 Nov 2026 13:21:21 +0000",
+      "published": "Sat, 28 Nov 2026 22:12:15 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "IBM MVS 3.8 Community Edition (52-year old OS)",
-      "link": "https://github.com/MVS-sysgen/sysgen",
-      "summary": "Article URL: https://github.com/MVS-sysgen/sysgen\nComments URL: https://news.ycombinator.com/item?id=50677302\nPoints: 5\n# Comments: 1",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "link": "https://trost.co/venndetta/",
+      "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out:https://t",
       "image": "",
-      "published": "Sat, 28 Nov 2026 13:17:39 +0000",
+      "published": "Sat, 28 Nov 2026 21:47:13 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "link": "https://scriptor-pro.github.io/luciole-mono/",
-      "summary": "TLDR : Atkinson Hyperlegible Mono alternativeLuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régi",
+      "title": "Connect to a livestream and make a robot toss balls",
+      "link": "https://balltoss.comma.ai/",
+      "summary": "Article URL: https://balltoss.comma.ai/\nComments URL: https://news.ycombinator.com/item?id=50682041\nPoints: 7\n# Comments: 0",
       "image": "",
-      "published": "Sat, 28 Nov 2026 12:50:15 +0000",
+      "published": "Sat, 28 Nov 2026 21:07:14 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/\nComments URL: https://news.ycombinator.com/item?id=50676752\nPoints: 51\n# Comments: 18",
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html\nComments URL: https://news.ycombinator.com/item?id=50681878\nPoints: 8\n# Comments: 7",
       "image": "",
-      "published": "Sat, 28 Nov 2026 11:57:04 +0000",
+      "published": "Sat, 28 Nov 2026 20:47:38 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\nComments URL: https://news.ycombinator.com/item?id=50676723\nPoints: 96\n# Comments: 32",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
+      "summary": "Hey all!For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and ",
       "image": "",
-      "published": "Sat, 28 Nov 2026 11:51:27 +0000",
+      "published": "Sat, 28 Nov 2026 20:19:37 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "The EDIFACT CONTRL, Decoded: The Receipt That Only Proves the Envelope Arrived",
-      "link": "https://dev.to/challan116ux/the-edifact-contrl-decoded-the-receipt-that-only-proves-the-envelope-arrived-5b0i",
-      "summary": "Most EDIFACT arguments start one message too late. A sender says \"we sent it,\" a receiver says \"we never got a usable file,\" and both are telling the truth — because they are talking about different layers. The EDIFACT C",
+      "title": "How do I limit trades per day in Pine Script?",
+      "link": "https://dev.to/alphacharts/how-do-i-limit-trades-per-day-in-pine-script-4fbo",
+      "summary": "Count the trades that filled since the futures day's first bar and take a new entry only while the count is under your limit.\n\nThe script below does it. TradingView's strategy.risk.max_intraday_filled_orders counts order",
       "image": "",
-      "published": "Sat, 28 Nov 2026 14:26:24 +0000",
+      "published": "Sat, 28 Nov 2026 22:51:57 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "JetBrains Mellum2.1 Instruct Ships Fast Local Agent Loops — Overlay Suggestion Latency Still Hits the WASAPI Floor",
-      "link": "https://dev.to/madnessbrains_i/jetbrains-mellum21-instruct-ships-fast-local-agent-loops-overlay-suggestion-latency-still-hits-37df",
-      "summary": "JetBrains Mellum2.1 Instruct: Fast Local Coding Agents Without the CoT Tax — Call Overlays Still Hit the WASAPI + Local STT Floor\n\nOn 25 November 2026 JetBrains released Mellum2.1 Instruct, the direct-answer sibling of t",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyllf2qo6wqjgk1wjim0v.png",
-      "published": "Sat, 28 Nov 2026 14:26:24 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Từ Orchestration đến Pre-training: Giải mã kiến trúc AI full-stack Sawara của Sakana AI",
-      "link": "https://dev.to/tintucai/tu-orchestration-den-pre-training-giai-ma-kien-truc-ai-full-stack-sawara-cua-sakana-ai-1lgd",
-      "summary": "Trong phát triển hệ thống AI thực chiến, việc gọi API ngoài hoặc tinh chỉnh trọng số mở (fine-tuning open-weight) giúp rút ngắn thời gian ra mắt sản phẩm, nhưng thường chạm trần khi triển khai ở môi trường đòi hỏi kiểm s",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz46nxcyuwqo83oc1j457.webp",
-      "published": "Sat, 28 Nov 2026 14:26:18 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Cómo cobrar por un conector MCP de Claude en Latinoamérica (sin Stripe)",
-      "link": "https://dev.to/zait_dioses/como-cobrar-por-un-conector-mcp-de-claude-en-latinoamerica-sin-stripe-5eml",
-      "summary": "Hacer un servidor MCP que funcione en Claude es fácil. Lo difícil empieza cuando quieres cobrar por él desde Perú, Argentina o Colombia.\n\nCasi todos los tutoriales de \"MCP de pago\" asumen Stripe. Stripe no abre cuentas e",
+      "title": "MicroBin's Public Paste Links Make Page Counts Incomplete",
+      "link": "https://dev.to/facilishz/microbins-public-paste-links-make-page-counts-incomplete-295i",
+      "summary": "MicroBin's Public Paste Links Make Page Counts Incomplete\n\n\nMicroBin is a small pastebin and file-sharing service. Its value comes from links that are easy to send, so an inventory that only checks the product home page ",
       "image": "",
-      "published": "Sat, 28 Nov 2026 14:25:44 +0000",
+      "published": "Sat, 28 Nov 2026 22:49:09 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Migrating my own SaaS onto a new Laravel codebase: 9 things production taught me",
-      "link": "https://dev.to/gracesoftdev/migrating-my-own-saas-onto-a-new-laravel-codebase-9-things-production-taught-me-43g1",
-      "summary": "This week I rebuilt GraceSoft Desk, a small accounting and project tool I run my own business on, on a fresh Laravel 13 + Livewire 4 codebase. The new app started from our internal boilerplate, so the features went quick",
+      "title": "Every question needs a source, or it is just noise",
+      "link": "https://dev.to/golikovichev/every-question-needs-a-source-or-it-is-just-noise-302n",
+      "summary": "Exam-prep content ages badly. Not because the exams change, but because the world the questions describe does. Populations move, the monarch changes, constituency boundaries get redrawn, a fee goes up. A question bank wr",
       "image": "",
-      "published": "Sat, 28 Nov 2026 14:25:27 +0000",
+      "published": "Sat, 28 Nov 2026 22:48:50 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Prompt injection in AI incident response: when your logs talk back",
+      "link": "https://dev.to/feresberbeche/prompt-injection-in-ai-incident-response-when-your-logs-talk-back-2hnk",
+      "summary": "An AI incident tool spends its day reading text it did not write: log lines, Kubernetes event messages, annotations, commit messages, runbooks, tickets. Much of that text can be influenced by people outside your team. A ",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxc9pki2iq5bmggz8v3ff.png",
+      "published": "Sat, 28 Nov 2026 22:48:42 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "I built 6,646 icons that move with real spring physics — here's how",
+      "link": "https://dev.to/dev2027/i-built-6646-icons-that-move-with-real-spring-physics-heres-how-48hn",
+      "summary": "So I spent the last few months building something I couldn't stop thinking about: icons that actually move.\n\nI got annoyed that every SVG icon I dropped into a project just sat there. Static. So I kept going until it tur",
+      "image": "",
+      "published": "Sat, 28 Nov 2026 22:48:08 +0000",
       "source": "DEV Community",
       "category": "development"
     },
