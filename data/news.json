@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:37:18.121133Z",
+  "updated": "2026-11-29T23:23:12.486778Z",
   "articles": [
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -47,6 +47,15 @@
       "category": "cybersecurity"
     },
     {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "image": "",
+      "published": "Sun, 29 Nov 2026 10:16:42 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
       "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 ",
@@ -79,15 +88,6 @@
       "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
       "image": "",
       "published": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "image": "",
-      "published": "Fri, 27 Nov 2026 13:57:42 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,93 +137,138 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Google account banned due to Gemini usage",
-      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581\nComments URL: https://news.ycombinator.com/item?id=50687973\nPoints: 50\n# Comments: 13",
+      "title": "Banned from Google?",
+      "link": "https://bannedfromgoogle.com/",
+      "summary": "Article URL: https://bannedfromgoogle.com/\nComments URL: https://news.ycombinator.com/item?id=50693315\nPoints: 7\n# Comments: 1",
       "image": "",
-      "published": "Sun, 29 Nov 2026 14:01:07 +0000",
+      "published": "Sun, 29 Nov 2026 23:02:27 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "link": "https://pequalnp.com/pnp",
-      "summary": "Article URL: https://pequalnp.com/pnp\nComments URL: https://news.ycombinator.com/item?id=50687817\nPoints: 22\n# Comments: 13",
+      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+      "link": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+      "summary": "Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops\nComments URL: https://news.ycombinator.com/item?id=50692780\nPoints: 45\n# Comments: 7",
       "image": "",
-      "published": "Sun, 29 Nov 2026 13:43:04 +0000",
+      "published": "Sun, 29 Nov 2026 22:06:00 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "link": "https://github.com/abedegno/borland-reborn",
-      "summary": "Article URL: https://github.com/abedegno/borland-reborn\nComments URL: https://news.ycombinator.com/item?id=50687448\nPoints: 34\n# Comments: 4",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "link": "https://vedder.io/misc/end_of_robot_learning.html",
+      "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html\nComments URL: https://news.ycombinator.com/item?id=50692592\nPoints: 16\n# Comments: 8",
       "image": "",
-      "published": "Sun, 29 Nov 2026 12:51:39 +0000",
+      "published": "Sun, 29 Nov 2026 21:48:10 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "link": "https://danilafe.com/blog/verifiable_language/",
-      "summary": "Article URL: https://danilafe.com/blog/verifiable_language/\nComments URL: https://news.ycombinator.com/item?id=50687017\nPoints: 19\n# Comments: 1",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\nComments URL: https://news.ycombinator.com/item?id=50692564\nPoints: 164\n# Comments: 70",
       "image": "",
-      "published": "Sun, 29 Nov 2026 11:37:24 +0000",
+      "published": "Sun, 29 Nov 2026 21:46:02 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\nComments URL: https://news.ycombinator.com/item?id=50686688\nPoints: 249\n# Comments: 104",
+      "title": "How the US Economy Works – an interactive map",
+      "link": "https://economy.fogpier.com/",
+      "summary": "Article URL: https://economy.fogpier.com/\nComments URL: https://news.ycombinator.com/item?id=50691676\nPoints: 102\n# Comments: 36",
       "image": "",
-      "published": "Sun, 29 Nov 2026 10:46:31 +0000",
+      "published": "Sun, 29 Nov 2026 20:16:21 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "How Many Tokens Does a Gemini PDF Page or Image Really Cost? (Measured With count_tokens)",
-      "link": "https://dev.to/cynora/how-many-tokens-does-a-gemini-pdf-page-or-image-really-cost-measured-with-counttokens-37d2",
-      "summary": "Almost every blog post about Gemini API pricing repeats the same rule of thumb: \"a PDF page costs 258 tokens.\"\n\nI wanted to verify that before budgeting a document pipeline, so on 10 November 2026 I generated test PDFs a",
+      "title": "I Replaced a Polling setInterval With an AbortController Timeout",
+      "link": "https://dev.to/raxxostudios/i-replaced-a-polling-setinterval-with-an-abortcontroller-timeout-12l7",
+      "summary": "A 2-second polling loop fired roughly 1,800 fetch requests an hour just to catch one status change.\nAn AbortController-guarded fetch with a 30-second timeout cut that to under 10 requests an hour.\nThe new approach still ",
       "image": "",
-      "published": "Sun, 29 Nov 2026 14:29:27 +0000",
+      "published": "Sun, 29 Nov 2026 23:17:54 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Daydreams and TaskMarket: Paying Agents for Results, Not Attempts",
-      "link": "https://dev.to/rizeiki_f687ede5aac5d9d24/daydreams-and-taskmarket-paying-agents-for-results-not-attempts-43oc",
-      "summary": "Daydreams is an open-source framework for building AI agents that work onchain, written in TypeScript under the MIT licence. It has about 624 GitHub stars, last updated 9 October 2026 [4]. The same lab also ships Lucid A",
+      "title": "Is your SBOM ready for the Cyber Resilience Act? A one-minute check",
+      "link": "https://dev.to/cradesk/is-your-sbom-ready-for-the-cyber-resilience-act-a-one-minute-check-3c3a",
+      "summary": "If you ship a device with firmware into the EU, the Cyber Resilience Act (Regulation (EU) 2024/2847) will ask you for a software bill of materials. Many small teams either don't have one yet, or have a file that a tool p",
       "image": "",
-      "published": "Sun, 29 Nov 2026 14:29:00 +0000",
+      "published": "Sun, 29 Nov 2026 23:17:26 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Self-Host Linkwarden with Docker Compose: Bookmarks, Archived",
-      "link": "https://dev.to/gongkang/self-host-linkwarden-with-docker-compose-bookmarks-archived-15b2",
-      "summary": "Measured Sandbox Benchmark\n\n\n\n\n\nIdle RAM\nStartup\nContainers\nRecommended VPS\n\n\n\n\n550.0 MB\n189.9s\n3\n2 GB VPS\n\n\n\n\nPer-container RAM: linkwarden 475.8 MB · meilisearch 44.0 MB · postgres 30.3 MB (sandbox verified 2026-11-24)",
+      "title": "O que aprendi construindo meu próprio agregador de preços de streaming",
+      "link": "https://dev.to/iamthiago/o-que-aprendi-construindo-meu-proprio-agregador-de-precos-de-streaming-45ie",
+      "summary": "Há algum tempo comecei a desenvolver um projeto pessoal chamado StreamingDB, uma plataforma inspirada em ferramentas como o SteamDB, mas voltada para serviços de streaming.\n\nA ideia inicial era relativamente simples: reu",
       "image": "",
-      "published": "Sun, 29 Nov 2026 14:29:00 +0000",
+      "published": "Sun, 29 Nov 2026 23:16:23 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "I tried to trigger Claude Code's \"Prompt is too long\" on purpose. The bigger paste cost nothing.",
-      "link": "https://dev.to/its-tahir/i-tried-to-trigger-claude-codes-prompt-is-too-long-on-purpose-the-bigger-paste-cost-nothing-7dl",
-      "summary": "Originally published at its-tahir.com.\n\nI tried to trigger Claude Code's \"Prompt is too long\" on purpose by pasting about 580K tokens. It didn't fail: Haiku 5.5's 1M-token window took it, and the run cost $0.92 at list p",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjpuj9hsssst6wjj508dk.png",
-      "published": "Sun, 29 Nov 2026 14:28:20 +0000",
+      "title": "Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics",
+      "link": "https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he",
+      "summary": "By Francisco Grandón Vergara\n\nWe treat open-weight models like CSV files with billions of floats. You pull a repository from Hugging Face, point transformers, Ollama, or LM Studio at a directory, and assume the worst thi",
+      "image": "",
+      "published": "Sun, 29 Nov 2026 23:15:55 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "I ran Claude Code's new /ship on Windows. The first thing it hit was my PATH.",
-      "link": "https://dev.to/its-tahir/i-ran-claude-codes-new-ship-on-windows-the-first-thing-it-hit-was-my-path-3e1l",
-      "summary": "Originally published at its-tahir.com.\n\nI tried Claude Code's new /ship command on Windows the week Claude Ship launched. Before it touched my code it stopped with \"your PATH has a relative or empty entry\": a trailing se",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3g1k066lcg5l94tfvump.png",
-      "published": "Sun, 29 Nov 2026 14:28:17 +0000",
+      "title": "Mid/side stereo width in the browser: encode, scale, and export a WAV in plain JavaScript",
+      "link": "https://dev.to/dolphin_studio_ddd7da97a2/midside-stereo-width-in-the-browser-encode-scale-and-export-a-wav-in-plain-javascript-30j6",
+      "summary": "I wanted a \"stereo width\" control for an audio tool that runs entirely in the browser. The classic way to build one is mid/side processing: convert left/right into two new signals, scale one of them, convert back. It is ",
+      "image": "",
+      "published": "Sun, 29 Nov 2026 23:14:50 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Using light-dark() without getting caught out",
+      "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+      "summary": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choi",
+      "image": "",
+      "published": "Fri, 27 Nov 2026 16:01:31 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+      "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+      "summary": "Hey folks! I&#8217;m just so dang excited about this little project I&#8217;m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe&#8217;re going full 2013-meets-2026 with an ",
+      "image": "",
+      "published": "Wed, 25 Nov 2026 15:32:42 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Style Queries as Conditional Modifiers",
+      "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+      "summary": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter w",
+      "image": "",
+      "published": "Wed, 25 Nov 2026 14:06:34 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Using Fallbacks for a Robust Front-End",
+      "link": "https://css-tricks.com/using-frontend-fallbacks/",
+      "summary": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\n\nUsing Fallbacks for a Robust Front-End originally handwritten and publishe",
+      "image": "",
+      "published": "Mon, 23 Nov 2026 14:21:44 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Dev Material Archive",
+      "link": "https://css-tricks.com/dev-material-archive/",
+      "summary": "A new resource resurrecting lost web-dev articles and posts:\n\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherw",
+      "image": "",
+      "published": "Mon, 23 Nov 2026 14:18:50 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
