@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05T14:45:51.459915Z",
+  "updated": "2026-12-05T23:30:11.768874Z",
   "articles": [
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -29,21 +47,30 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital righ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
-      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
-      "source": "The Hacker News",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
-      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
-      "source": "The Hacker News",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -61,33 +88,6 @@
       "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
       "image": "",
       "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 14:18:19 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [..",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 13:09:49 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the ",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 10:00:10 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Claude refuse to share any info on Dario Amodei's wife",
-      "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-      "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/\nComments URL: https://news.ycombinator.com/item?id=50773686\nPoints: 9\n# Comments: 1",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "link": "https://d20bench.com",
+      "summary": "Article URL: https://d20bench.com\nComments URL: https://news.ycombinator.com/item?id=50778122\nPoints: 7\n# Comments: 1",
       "image": "",
-      "published": "Sat, 05 Dec 2026 14:04:26 +0000",
+      "published": "Sat, 05 Dec 2026 21:38:56 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Website where an animated cat generates your password",
-      "link": "https://www.catpassword.com",
-      "summary": "Article URL: https://www.catpassword.com\nComments URL: https://news.ycombinator.com/item?id=50773516\nPoints: 17\n# Comments: 6",
+      "title": "RSS Still Works",
+      "link": "https://toolbox.rss.here.now/",
+      "summary": "Article URL: https://toolbox.rss.here.now/\nComments URL: https://news.ycombinator.com/item?id=50778105\nPoints: 158\n# Comments: 60",
       "image": "",
-      "published": "Sat, 05 Dec 2026 13:49:49 +0000",
+      "published": "Sat, 05 Dec 2026 21:37:19 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Why not rewrite ESLint in Rust?",
-      "link": "https://github.com/eslint/eslint/discussions/21626",
-      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626\nComments URL: https://news.ycombinator.com/item?id=50773224\nPoints: 61\n# Comments: 57",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/\nComments URL: https://news.ycombinator.com/item?id=50778103\nPoints: 24\n# Comments: 2",
       "image": "",
-      "published": "Sat, 05 Dec 2026 13:19:55 +0000",
+      "published": "Sat, 05 Dec 2026 21:37:08 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
-      "link": "https://www.emustudio.net/",
-      "summary": "Article URL: https://www.emustudio.net/\nComments URL: https://news.ycombinator.com/item?id=50773113\nPoints: 7\n# Comments: 2",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "link": "https://www.openbridge.no",
+      "summary": "Article URL: https://www.openbridge.no\nComments URL: https://news.ycombinator.com/item?id=50778049\nPoints: 82\n# Comments: 10",
       "image": "",
-      "published": "Sat, 05 Dec 2026 13:07:21 +0000",
+      "published": "Sat, 05 Dec 2026 21:31:51 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\nComments URL: https://news.ycombinator.com/item?id=50772977\nPoints: 33\n# Comments: 3",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/\nComments URL: https://news.ycombinator.com/item?id=50777949\nPoints: 104\n# Comments: 27",
       "image": "",
-      "published": "Sat, 05 Dec 2026 12:51:07 +0000",
+      "published": "Sat, 05 Dec 2026 21:20:56 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "5 signs a freelance job posting is a dead end",
-      "link": "https://dev.to/aiskillsteam/5-signs-a-freelance-job-posting-is-a-dead-end-d43",
-      "summary": "In a four-month feed of 5,986 freelance listings, 19% were repeats: one job posted under different names across a dozen channels. A feed that looks like ten openings is often one. Here are five signs that show a dead end",
+      "title": "I launched Marsell on Product Hunt today, an AI that runs your content, marketing and sales",
+      "link": "https://dev.to/ilyafrommarsell/i-launched-marsell-on-product-hunt-today-an-ai-that-runs-your-content-marketing-and-sales-24j7",
+      "summary": "hey dev.to, im ilya. today i launched marsell on product hunt: https://www.producthunt.com/products/marsell\n\nevery product i built had the same problem. building it was only part of the work. then came the content, the p",
       "image": "",
-      "published": "Sat, 05 Dec 2026 14:41:07 +0000",
+      "published": "Sat, 05 Dec 2026 23:17:47 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "We built free, client-side skincare tools with Next.js 16",
-      "link": "https://dev.to/glowguide/we-built-free-client-side-skincare-tools-with-nextjs-16-518n",
-      "summary": "GlowGuide started as an SEO-first content site — skincare guides, routines, and ingredient pages. We then turned the same advice into tools you can use in the moment, without creating an account.\n\nThe tools live at https",
+      "title": "6,672 GDPR Subprocessor Disclosures: EU vs US AI Hosting & Multi-Model Stacks",
+      "link": "https://dev.to/alejandro_puertas_02f582e/6672-gdpr-subprocessor-disclosures-eu-vs-us-ai-hosting-multi-model-stacks-3l7e",
+      "summary": "Frontend technographic tools (BuiltWith, Wappalyzer) can tell you what analytics script a SaaS company loads in the browser. They cannot tell you which LLM provider processes customer prompts on the backend, which vector",
       "image": "",
-      "published": "Sat, 05 Dec 2026 14:40:23 +0000",
+      "published": "Sat, 05 Dec 2026 23:17:37 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How to translate a Next.js App Router app with next-intl (without doing it by hand)",
-      "link": "https://dev.to/addongo/how-to-translate-a-nextjs-app-router-app-with-next-intl-without-doing-it-by-hand-5h7p",
-      "summary": "Your Next.js app works, it has users, and every label is hard-coded in English. Someone asks for a French version. You open next-intl's docs, and realise the setup takes an afternoon and the extraction takes a week.\n\nThi",
+      "title": "How I Package a Zip and Cover in One Command With a 60-Line Python Script",
+      "link": "https://dev.to/revanzart/how-i-package-a-zip-and-cover-in-one-command-with-a-60-line-python-script-1hpn",
+      "summary": "My first batch of 40 assets died at the metadata step. I had the art, the zips, everything. Adobe rejected the CSV in seconds. Wrong header. Vecteezy next. Wrong header. Dreamstime after that. Wrong header. Three rejecti",
       "image": "",
-      "published": "Sat, 05 Dec 2026 14:40:12 +0000",
+      "published": "Sat, 05 Dec 2026 23:17:17 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Hetzner Alternatives at 5-10 EUR a Month, Measured: Round 1",
-      "link": "https://dev.to/rozoomnews/hetzner-alternatives-at-5-10-eur-a-month-measured-round-1-35f7",
-      "summary": "\"Hetzner alternatives\" posts are usually a table of vendor spec sheets. This one is a stopwatch. On 5 December 2026 we rented each box below, ran one identical script on it, copied the output, and deleted the box within ",
+      "title": "How USPS's July 2026 139 DIM Weight Switch Changes E-Commerce Shipping Math (Plus a Free MCP Server)",
+      "link": "https://dev.to/hussain_goraya_e5841ef852/how-uspss-july-2026-139-dim-weight-switch-changes-e-commerce-shipping-math-plus-a-free-mcp-server-49cn",
+      "summary": "Starting **July 12, 2026**, USPS aligned with UPS Commercial and FedEx by lowering its dimensional weight divisor from `166` to **`139`** for packages exceeding 1 cubic foot (`1,728` cubic inches) — while enforcing stric",
       "image": "",
-      "published": "Sat, 05 Dec 2026 14:40:11 +0000",
+      "published": "Sat, 05 Dec 2026 23:17:12 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Strategic Startup Ideation Planning for AI Founders: Building a Long-Term Strategy Beyond the Hype",
-      "link": "https://dev.to/shree_agarwal_2f9be9dcc1a/strategic-startup-ideation-planning-for-ai-founders-building-a-long-term-strategy-beyond-the-hype-3k96",
-      "summary": "Artificial intelligence has made it easier to develop software products, automate business processes and experiment with new business models. However, the ability to build an AI-powered application does not automatically",
+      "title": "720 Or 600 600: How Pack_Product.py Renders Both Covers And Thumbnails With Pillow",
+      "link": "https://dev.to/revanzart/720-or-600-600-how-packproductpy-renders-both-covers-and-thumbnails-with-pillow-28m7",
+      "summary": "Ã—720 Or 600Ã—600: How Pack_Product.py Renders Both Covers And Thumbnails With Pillow\n\n\nFirst upload bounced. Not for art quality. For cover size. Marketplace wanted 1280Ã—720. I sent 1920Ã—1080. Robot reject. No human l",
       "image": "",
-      "published": "Sat, 05 Dec 2026 14:39:43 +0000",
+      "published": "Sat, 05 Dec 2026 23:17:04 +0000",
       "source": "DEV Community",
       "category": "development"
     },
