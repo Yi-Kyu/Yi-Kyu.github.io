@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:56:24.975023Z",
+  "updated": "2026-12-05T04:49:14.338470Z",
   "articles": [
     {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -47,6 +47,15 @@
       "category": "cybersecurity"
     },
     {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
       "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
       "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
@@ -79,15 +88,6 @@
       "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
       "image": "",
       "published": "Fri, 04 Dec 2026 09:15:23 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "image": "",
-      "published": "Fri, 04 Dec 2026 08:05:24 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "link": "https://github.com/needlestack/lest-c64",
-      "summary": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 7\n# Comments: 0",
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "summary": "Article URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html\nComments URL: https://news.ycombinator.com/item?id=50770069\nPoints: 7\n# Comments: 5",
       "image": "",
-      "published": "Fri, 04 Dec 2026 19:33:25 +0000",
+      "published": "Sat, 05 Dec 2026 03:53:54 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 5\n# Comments: 0",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...\n\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 120\n# Comments: 71",
       "image": "",
-      "published": "Fri, 04 Dec 2026 19:32:35 +0000",
+      "published": "Sat, 05 Dec 2026 01:56:13 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-      "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html\nComments URL: https://news.ycombinator.com/item?id=50765576\nPoints: 3\n# Comments: 0",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "summary": "Article URL: https://tinybrowser.ericc.ch/\nComments URL: https://news.ycombinator.com/item?id=50769304\nPoints: 58\n# Comments: 32",
       "image": "",
-      "published": "Fri, 04 Dec 2026 19:23:31 +0000",
+      "published": "Sat, 05 Dec 2026 01:48:41 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/\nComments URL: https://news.ycombinator.com/item?id=50764816\nPoints: 40\n# Comments: 1",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "Article URL: https://andonlabs.com/evals/mmm-bench\nComments URL: https://news.ycombinator.com/item?id=50769052\nPoints: 14\n# Comments: 9",
       "image": "",
-      "published": "Fri, 04 Dec 2026 18:28:08 +0000",
+      "published": "Sat, 05 Dec 2026 01:02:50 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/\nComments URL: https://news.ycombinator.com/item?id=50764602\nPoints: 55\n# Comments: 5",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "summary": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 342\n# Comments: 141",
       "image": "",
-      "published": "Fri, 04 Dec 2026 18:12:51 +0000",
+      "published": "Sat, 05 Dec 2026 00:32:42 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "EQUITY IS NOT THE SAME AS A LEASE",
-      "link": "https://dev.to/voltedgedigital/equity-is-not-the-same-as-a-lease-3bf2",
-      "summary": "Commentary on ‘Why First Nations should be all-in on AI data centres’ · The Hub\n\nOriginally Posted on Voltedge-Digital.ca. Read the full article here.\n\nThe Hub argues that First Nations are unusually well positioned to h",
+      "title": "GDPx Benchmark: GPT-6.2 Astra Beats Fable 5.2 for Less",
+      "link": "https://dev.to/shamuddin/gdpx-benchmark-gpt-62-astra-beats-fable-52-for-less-161o",
+      "summary": "On the GDPx benchmark, OpenAI's GPT-6.2 Astra beats Anthropic's Claude Fable 5.2 on the all-domain leaderboard, scoring 19.3% to 16.4% at $46.76 per task against $88.15, according to the live GDPx leaderboard. The verdic",
       "image": "",
-      "published": "Fri, 04 Dec 2026 19:51:57 +0000",
+      "published": "Sat, 05 Dec 2026 04:44:44 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Create a Mac App with AI",
-      "link": "https://dev.to/bgsan6009/create-a-mac-app-with-ai-4f1k",
-      "summary": "To force myself to keep up to date with AI trends and prove my knowledge in career profile, I have to discover projects to develop myself as samples of AI technology knowledge.  Recently the software product market has b",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffxflkeiurgfcz3lzn7k8.png",
-      "published": "Fri, 04 Dec 2026 19:51:03 +0000",
+      "title": "Op-amp inverting amplifier: why the gain is always -Rf/Rin, in JavaScript",
+      "link": "https://dev.to/surendrasinghkamboj/op-amp-inverting-amplifier-why-the-gain-is-always-rfrin-in-javascript-30ml",
+      "summary": "Build an inverting op-amp with a 100 kΩ feedback resistor and a 10 kΩ input resistor, feed in 0.8 V, and the output lands on exactly -8 V. No magic — just a closed-loop gain formula that drops out of one assumption: the ",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 04:44:28 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Should I quit my JOB?",
-      "link": "https://dev.to/zarb450/should-i-quit-my-job-1haj",
-      "summary": "I have been working at an agency for over 2 years now and its a part time. Now, for the past 6 months, I have not been getting anything that I can learn. All I have been doing is just doing the same job every day. I am t",
+      "title": "Hy4 Flash GGUF vs the API: Local Only Wins on Privacy",
+      "link": "https://dev.to/shamuddin/hy4-flash-gguf-vs-the-api-local-only-wins-on-privacy-ll7",
+      "summary": "The hy4 flash GGUF builds are the practical way to run Tencent's 220B mixture-of-experts model on your own machine, and they work today. Tencent's AngelSlim team published five official builds on 25 November 2026, rangin",
       "image": "",
-      "published": "Fri, 04 Dec 2026 19:50:34 +0000",
+      "published": "Sat, 05 Dec 2026 04:44:23 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How to Run MiniMax-M4 Locally (No Weights Yet, and 4-Bit Needs ~1.4 TB)",
-      "link": "https://dev.to/alanwest/how-to-run-minimax-m4-locally-no-weights-yet-and-4-bit-needs-14-tb-1e5c",
-      "summary": "If you came here for the ollama pull command to run MiniMax-M4 locally, I have bad news on two counts. As of December 4, 2026 there are no weights to pull. And once they arrive, the model is 2.74 trillion parameters, so ",
+      "title": "An Impossible Probability Is a Broken Report",
+      "link": "https://dev.to/ilya_mozerov_867dbdd91feb/an-impossible-probability-is-a-broken-report-171i",
+      "summary": "A number can be plausible-looking and still be impossible.\n\nThis week I changed a renderer that consumes a statistical summary. The producer supplies correlation scores, probability values, and counts. The renderer alrea",
       "image": "",
-      "published": "Fri, 04 Dec 2026 19:50:00 +0000",
+      "published": "Sat, 05 Dec 2026 04:44:07 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "5 Mistakes to Avoid Before Google Play Console Device Verification",
-      "link": "https://dev.to/testerbee_official/5-mistakes-to-avoid-before-google-play-console-device-verification-2bja",
-      "summary": "5 Mistakes to Avoid Before Google Play Console Device Verification\n\n\nSetting up a new Google Play developer account? Before you start publishing your first Android app, there's one important requirement you shouldn't ove",
+      "title": "Claude Duet India: Rs 2,000 Pro Test for Freelancers",
+      "link": "https://dev.to/shamuddin/claude-duet-india-rs-2000-pro-test-for-freelancers-2pio",
+      "summary": "Claude Duet India access began on 25 November 2026, when Anthropic opened the research preview to Pro, Max and Ultra subscribers, per the official Claude Duet page. For a solo freelancer the verdict: join the waitlist no",
       "image": "",
-      "published": "Fri, 04 Dec 2026 19:49:27 +0000",
+      "published": "Sat, 05 Dec 2026 04:44:03 +0000",
       "source": "DEV Community",
       "category": "development"
     },
