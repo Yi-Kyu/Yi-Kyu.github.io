@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-08T17:16:27.242630Z",
+  "updated": "2026-12-09T02:56:12.889932Z",
   "articles": [
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tr",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
+      "published": "Tue, 08 Dec 2026 22:11:03 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is on",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg",
+      "published": "Tue, 08 Dec 2026 19:01:48 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg",
+      "published": "Tue, 08 Dec 2026 18:20:20 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
       "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
@@ -20,75 +47,57 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
-      "published": "Tue, 08 Dec 2026 16:19:13 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
-      "published": "Tue, 08 Dec 2026 14:18:17 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
-      "published": "Tue, 08 Dec 2026 13:14:42 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in ellipt",
       "image": "",
-      "published": "Tue, 08 Dec 2026 11:41:24 -0500",
+      "published": "Tue, 08 Dec 2026 17:56:57 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain att",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
       "image": "",
-      "published": "Tue, 08 Dec 2026 10:01:11 -0500",
+      "published": "Tue, 08 Dec 2026 17:26:09 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
       "image": "",
-      "published": "Tue, 08 Dec 2026 06:35:20 -0500",
+      "published": "Tue, 08 Dec 2026 16:55:55 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
       "image": "",
-      "published": "Tue, 08 Dec 2026 04:57:06 -0500",
+      "published": "Tue, 08 Dec 2026 15:55:48 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
       "image": "",
-      "published": "Tue, 08 Dec 2026 03:38:40 -0500",
+      "published": "Tue, 08 Dec 2026 14:55:16 -0500",
       "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a c",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "source": "Krebs on Security",
       "category": "cybersecurity"
     },
     {
@@ -128,102 +137,102 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical ",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "summary": "https://investor.gamestop.com/news-releases/news-details/202...\n\nComments URL: https://news.ycombinator.com/item?id=50816784\nPoints: 137\n# Comments: 71",
       "image": "",
-      "published": "Tue, 10 Nov 2026 21:55:03 +0000",
-      "source": "Krebs on Security",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Kite Gas/Fuel Ship",
-      "link": "https://www.oceanergy.com/kite-gas-fuel-ship/",
-      "summary": "Article URL: https://www.oceanergy.com/kite-gas-fuel-ship/\nComments URL: https://news.ycombinator.com/item?id=50810537\nPoints: 4\n# Comments: 0",
-      "image": "",
-      "published": "Tue, 08 Dec 2026 16:33:59 +0000",
+      "published": "Wed, 09 Dec 2026 00:32:14 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "The Singularity",
-      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
-      "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16037\nComments URL: https://news.ycombinator.com/item?id=50810265\nPoints: 34\n# Comments: 12",
+      "title": "After the Lead Detonation in Iowa",
+      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa\nComments URL: https://news.ycombinator.com/item?id=50814491\nPoints: 298\n# Comments: 197",
       "image": "",
-      "published": "Tue, 08 Dec 2026 16:16:49 +0000",
+      "published": "Tue, 08 Dec 2026 20:58:32 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
-      "link": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
-      "summary": "Article URL: https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/\nComments URL: https://news.ycombinator.com/item?id=50810194\nPoints: 136\n# Comments: 29",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/\nComments URL: https://news.ycombinator.com/item?id=50814250\nPoints: 86\n# Comments: 30",
       "image": "",
-      "published": "Tue, 08 Dec 2026 16:11:31 +0000",
+      "published": "Tue, 08 Dec 2026 20:39:37 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Plasma physics progress towards fusion energy",
-      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria\nComments URL: https://news.ycombinator.com/item?id=50810109\nPoints: 13\n# Comments",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html\nComments URL: https://news.ycombinator.com/item?id=50813672\nPoints: 225\n# Comments: 77",
       "image": "",
-      "published": "Tue, 08 Dec 2026 16:04:57 +0000",
+      "published": "Tue, 08 Dec 2026 19:57:30 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "link": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "summary": "Article URL: https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html\nComments URL: https://news.ycombinator.com/item?id=50809692\nPoints: 63\n# Comments: 46",
+      "title": "Vega",
+      "link": "https://www.nianticspatial.com/blog/vega",
+      "summary": "Article URL: https://www.nianticspatial.com/blog/vega\nComments URL: https://news.ycombinator.com/item?id=50813095\nPoints: 304\n# Comments: 80",
       "image": "",
-      "published": "Tue, 08 Dec 2026 15:34:23 +0000",
+      "published": "Tue, 08 Dec 2026 19:19:10 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "The Agent With No Hands: Tools, MCP, and OpenAPI in Google ADK 2.x, Measured",
-      "link": "https://dev.to/danielsamfdo/the-agent-with-no-hands-tools-mcp-and-openapi-in-google-adk-2x-measured-2kfj",
-      "summary": "An agent without tools is a chatbot with opinions. It can reason about a refund, draft the apology email, and explain the return policy — but it cannot issue the refund. The model is the brain; tools are the hands. Googl",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9f7eltz3hcc0sdkd6pst.png",
-      "published": "Tue, 08 Dec 2026 17:13:24 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "The Install Step Is The Product: How Pillow And Reportlab Define Your First Impression",
-      "link": "https://dev.to/revanzart/the-install-step-is-the-product-how-pillow-and-reportlab-define-your-first-impression-3pff",
-      "summary": "First sale died on install step.\n\nBuyer click download. Get zip. Open README. Run pip install. Crash. Refund request next morning.\n\nNot my art. Not my metadata. Not my pricing. Install step. Two Python packages nobody co",
+      "title": "Only one of these six certifications can be checked without asking the candidate",
+      "link": "https://dev.to/exametics/only-one-of-these-six-certifications-can-be-checked-without-asking-the-candidate-5epl",
+      "summary": "A candidate sends you a CV with four certifications on it. You have their name, their email address and ten minutes. How many of those four can you check without asking them for anything?\n\nThe honest answer, after readin",
       "image": "",
-      "published": "Tue, 08 Dec 2026 17:13:14 +0000",
+      "published": "Wed, 09 Dec 2026 02:54:25 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Accelerating Python with Mojo: Seven Workloads, Compiler Optimizations and Benchmark Trade-offs",
-      "link": "https://dev.to/gorky117/accelerating-python-with-mojo-seven-workloads-compiler-optimizations-and-benchmark-trade-offs-299d",
-      "summary": "Can Python workloads benefit from native Mojo compilation without requiring developers to rewrite their code?\n\n\nThis is the question behind Mojo Hotloop, an experimental open-source Python-to-Mojo transpiler that I have ",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm8jj3qsgvfka77dx24tm.png",
-      "published": "Tue, 08 Dec 2026 17:12:18 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Building a type-safe SDK with the Register pattern",
-      "link": "https://dev.to/growthbook/building-a-type-safe-sdk-with-the-register-pattern-4j0g",
-      "summary": "This post was written by Jeremy Dorn, co-founder and CTO of GrowthBook, and originally published on the GrowthBook blog.\n\nThe Typescript SDK for GrowthBook, our open source feature flagging and A/B testing platform, is a",
+      "title": "Kapitan generator releases, 30 November to 6 December 2026",
+      "link": "https://dev.to/kadet-hub/kapitan-generator-releases-30-november-to-6-december-2026-2b2c",
+      "summary": "Versions published on kadet-hub from 30 November to 6 December 2026, each through the gate and signed. The generator page shows each version's output diff against the version before it, its SBOM and the command that veri",
       "image": "",
-      "published": "Tue, 08 Dec 2026 17:11:58 +0000",
+      "published": "Wed, 09 Dec 2026 02:53:34 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How to Parse Multi-Page PDF Bank Statements into Reconciled QuickBooks CSV Locally in the Browser",
-      "link": "https://dev.to/yumir1688/how-to-parse-multi-page-pdf-bank-statements-into-reconciled-quickbooks-csv-locally-in-the-browser-5808",
-      "summary": "Bookkeepers and developers run into the same brittle workflow every month-end close: a client sends a 15-page PDF bank statement, and you need a clean, balanced CSV for QuickBooks or Excel without uploading sensitive acc",
+      "title": "How to Direct a 9s 9:16 One-Take Studio Portrait With MiniMax H3 Cloud 2K First & Last Frame",
+      "link": "https://dev.to/lion_zhanl_74eb3870e22a92/how-to-direct-a-9s-916-one-take-studio-portrait-with-minimax-h3-cloud-2k-first-last-frame-3j2b",
+      "summary": "Disclosure: Written with AI assistance and reviewed by the team behind Generator AI Free (https://generatoraifree.com), an independent browser-based AI video workspace (not affiliated with MiniMax). Every spec, frame num",
       "image": "",
-      "published": "Tue, 08 Dec 2026 17:10:59 +0000",
+      "published": "Wed, 09 Dec 2026 02:53:11 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Following a Zig function from source to a Lean model with Zean",
+      "link": "https://dev.to/0xthiru/following-a-zig-function-from-source-to-a-lean-model-with-zean-2pje",
+      "summary": "Zean is an open-source tool from OKcontract. It turns a Zig function into a model in Lean 4, a theorem prover, and you write proofs about that model.\n\nZean builds the model from AIR, the form the Zig compiler gives a fun",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 02:53:01 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "How to Implement Rate Limiting in NestJS with Redis: A Practical Step-by-Step Guide",
+      "link": "https://dev.to/jaypateldev/how-to-implement-rate-limiting-in-nestjs-with-redis-a-practical-step-by-step-guide-3bnl",
+      "summary": "Every public API gets hit by more traffic than you plan for. Some of it comes from a buggy client stuck in a retry loop. Some comes from scrapers, and some from password guessing bots. Without a limit, one noisy caller c",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 02:52:51 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "What’s !important Newsletter #23",
+      "link": "https://css-tricks.com/newsletter/whats-important-23/",
+      "summary": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t nec",
+      "image": "",
+      "published": "Tue, 08 Dec 2026 14:45:43 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     },
     {
@@ -259,15 +268,6 @@
       "summary": "I&#8217;m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") ",
       "image": "",
       "published": "Wed, 02 Dec 2026 15:03:43 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "alpha()",
-      "link": "https://css-tricks.com/almanac/functions/a/alpha/",
-      "summary": "The CSS alpha() function takes a relative color and adds transparency to it.\n\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "image": "",
-      "published": "Tue, 01 Dec 2026 17:39:54 +0000",
       "source": "CSS-Tricks",
       "category": "development"
     }
