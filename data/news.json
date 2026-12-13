@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-12T12:33:50.600507Z",
+  "updated": "2026-12-13T07:05:36.172618Z",
   "articles": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing ca",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
+      "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
       "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
@@ -29,21 +47,30 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
-      "published": "Fri, 11 Dec 2026 22:11:37 +0530",
-      "source": "The Hacker News",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 12:50:56 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (C",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1600/iis2bleed-hack.jpg",
-      "published": "Fri, 11 Dec 2026 19:07:18 +0530",
-      "source": "The Hacker News",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 10:16:54 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why sec",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 09:10:19 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -61,33 +88,6 @@
       "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
       "image": "",
       "published": "Fri, 11 Dec 2026 14:28:28 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 13:20:25 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitra",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 12:48:35 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 12:30:58 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "link": "https://github.com/plainprince/pwb",
-      "summary": "Article URL: https://github.com/plainprince/pwb\nComments URL: https://news.ycombinator.com/item?id=50864434\nPoints: 17\n# Comments: 4",
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "summary": "Article URL: https://safe-c-project.github.io/\nComments URL: https://news.ycombinator.com/item?id=50873078\nPoints: 41\n# Comments: 8",
       "image": "",
-      "published": "Sat, 12 Dec 2026 10:35:10 +0000",
+      "published": "Sun, 13 Dec 2026 05:21:47 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-      "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/\nComments URL: https://news.ycombinator.com/item?id=50864368\nPoints: 17\n# Comments: 7",
+      "title": "OriDomi – fold the DOM like paper",
+      "link": "https://oridomi.dmotz.net/",
+      "summary": "Article URL: https://oridomi.dmotz.net/\nComments URL: https://news.ycombinator.com/item?id=50873021\nPoints: 12\n# Comments: 0",
       "image": "",
-      "published": "Sat, 12 Dec 2026 10:20:18 +0000",
+      "published": "Sun, 13 Dec 2026 05:05:25 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "link": "https://news.ycombinator.com/item?id=50864361",
-      "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-",
+      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+      "link": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "summary": "Article URL: https://www.mattmontag.com/music/nokia-chippy-soundbank\nComments URL: https://news.ycombinator.com/item?id=50872944\nPoints: 8\n# Comments: 0",
       "image": "",
-      "published": "Sat, 12 Dec 2026 10:19:00 +0000",
+      "published": "Sun, 13 Dec 2026 04:45:55 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups\nComments URL: https://news.ycombinator.com/item?id=50864336\nPoints: 14\n# Comments: 7",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\nComments URL: https://news.ycombinator.com/item?id=50872883\nPoints: 41\n# Comments: 2",
       "image": "",
-      "published": "Sat, 12 Dec 2026 10:14:16 +0000",
+      "published": "Sun, 13 Dec 2026 04:34:55 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 201\n# Comments: 59",
+      "title": "An Agreement with André, and What's Next",
+      "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "summary": "Article URL: https://rubycentral.org/news/an-agreement-and-whats-next/\nComments URL: https://news.ycombinator.com/item?id=50872758\nPoints: 13\n# Comments: 1",
       "image": "",
-      "published": "Sat, 12 Dec 2026 06:09:21 +0000",
+      "published": "Sun, 13 Dec 2026 04:10:39 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "How I Built a 100% Browser-Only Passport Photo, 300 DPI & Pure-JS PDF Toolkit (Zero Backend)",
-      "link": "https://dev.to/snapidkit/how-i-built-a-100-browser-only-passport-photo-300-dpi-pure-js-pdf-toolkit-zero-backend-36gp",
-      "summary": "Every time I needed a 2×2\" US passport photo or had to merge the front and back of an ID card into one PDF, I ran into two annoying options:\n\n\nPay $16+ at CVS/Walgreens for two basic prints.\nUpload sensitive biometric po",
+      "title": "OpenRouter State of AI 2026: โทเคนโต 52 เท่า แต่รายจ่ายโตแค่ 8.4 เท่า",
+      "link": "https://dev.to/sarantoon/openrouter-state-of-ai-2026-othekhnot-52-ethaa-aetraaycchaayotaekh-84-ethaa-5aeg",
+      "summary": "OpenRouter ออกรายงานประจำปีที่รวบรวมข้อมูลตั้งแต่ ธ.ค. 2025 ถึง พ.ย. 2026 [1]\n\nขนาดข้อมูลคือ 3.13 พันล้านล้านโทเคน และ 209 พันล้านคำขอ [1]\n\nผมเห็นตัวเลขชุดนี้ครั้งแรกจากโพสต์สรุปบน Threads [3] แล้วจึงไปเปิดรายงานต้นทาง แ",
       "image": "",
-      "published": "Sat, 12 Dec 2026 12:32:41 +0000",
+      "published": "Sun, 13 Dec 2026 07:00:04 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Polish property listings as JSON: scraping Morizon with plain HTTP, no browser",
-      "link": "https://dev.to/andrei_sarancha_3dd18b1c0/polish-property-listings-as-json-scraping-morizon-with-plain-http-no-browser-3o58",
-      "summary": "Morizon (morizon.pl) is one of Poland's large real-estate portals: flats, houses, plots, commercial premises and rooms, for sale and for rent. I built an Apify Actor that turns its public listing pages into JSON, CSV or ",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl1flixnfhy5p9p2vmf1y.png",
-      "published": "Sat, 12 Dec 2026 12:32:28 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Kultarr Launch Update: Why We're Moving Our Launch to January 2027",
-      "link": "https://dev.to/ofirbe/kultarr-launch-update-why-were-moving-our-launch-to-january-2027-2n9d",
-      "summary": "We originally announced December 14, 2026, as the official launch date for Kultarr.\n\nAfter reviewing our final preparations, we've made the difficult decision to reschedule our public launch to January 11, 2027.\n\nAdditio",
+      "title": "Open source stand-ins for Toggl and RescueTime",
+      "link": "https://dev.to/timeuno/open-source-stand-ins-for-toggl-and-rescuetime-26em",
+      "summary": "The open source tool closest to RescueTime is ActivityWatch, because it tracks automatically. For Toggl, the two open source options I checked are Kimai and solidtime, but their READMEs describe timers and timesheets, no",
       "image": "",
-      "published": "Sat, 12 Dec 2026 12:32:07 +0000",
+      "published": "Sun, 13 Dec 2026 07:00:03 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "I Learned How an LLM Works by Training One in My Browser",
-      "link": "https://dev.to/deepak_m_32ea7cc124d831d7/i-learned-how-an-llm-works-by-training-one-in-my-browser-52a8",
-      "summary": "The usual introduction to large language models has a strange gap in it. I can read that tokens become embeddings, embeddings pass through attention, and a sampled next token returns to a prompt. The diagram is accurate,",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbtjlyps7rcb664v8ibkg.png",
-      "published": "Sat, 12 Dec 2026 12:32:03 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Whitespace was spending the space the readings needed",
-      "link": "https://dev.to/ilya_mozerov_867dbdd91feb/whitespace-was-spending-the-space-the-readings-needed-5866",
-      "summary": "A status pane has one job it cannot delegate: when the frame is too tall, it must cut the least useful rows, and the least useful row is almost never the one carrying a number.\n\nOur network pane prints a live frame every",
+      "title": "Getting the CSAT score onto a Jira Service Management dashboard (four ways)",
+      "link": "https://dev.to/volutiontech/getting-the-csat-score-onto-a-jira-service-management-dashboard-four-ways-38pm",
+      "summary": "Your manager says \"put the CSAT number on the dashboard\". In Jira Service Management the rating lives in a report, not in a gadget. Four ways, from least to most work:\n\n\n\nBuilt-in Satisfaction report (space &gt; Reports ",
       "image": "",
-      "published": "Sat, 12 Dec 2026 12:31:26 +0000",
+      "published": "Sun, 13 Dec 2026 07:00:00 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Cloudflare Browser Run Automation: Reliable AI Workflows",
+      "link": "https://dev.to/mecanik-dev/cloudflare-browser-run-automation-reliable-ai-workflows-5dph",
+      "summary": "Cloudflare Browser Run automation can connect an AI workflow to a website when a supported API is unavailable or insufficient. That flexibility comes with a different operating burden: pages change, sessions expire and a",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fmecanik.dev%2Fcdn-cgi%2Fimagedelivery%2FxqiSCiPBXNEeBkfBRiRspQ%2Fe7ac4eee-2187-4be7-2652-4b888fd88f00%2F960x915",
+      "published": "Sun, 13 Dec 2026 07:00:00 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "The Customer Support Bot That Knows When to Shut Up",
+      "link": "https://dev.to/faraz_farhan_83ed23a154a2/the-customer-support-bot-that-knows-when-to-shut-up-378f",
+      "summary": "The best customer support bot I ever saw did something no vendor brags about. It stopped. A customer typed a long, angry message about a refund that had gone wrong twice, and the bot did not offer a help article. It did ",
+      "image": "",
+      "published": "Sun, 13 Dec 2026 07:00:00 +0000",
       "source": "DEV Community",
       "category": "development"
     },
