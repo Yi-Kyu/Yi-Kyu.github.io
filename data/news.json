@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-17T17:30:47.353478Z",
+  "updated": "2026-12-17T21:32:54.407793Z",
   "articles": [
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project'",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+      "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
+      "published": "Fri, 18 Dec 2026 00:25:47 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -29,21 +47,30 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
-      "published": "Thu, 17 Dec 2026 19:21:19 +0530",
-      "source": "The Hacker News",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, di",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
-      "published": "Thu, 17 Dec 2026 18:27:41 +0530",
-      "source": "The Hacker News",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 14:24:00 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 12:32:37 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -61,33 +88,6 @@
       "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
       "image": "",
       "published": "Thu, 17 Dec 2026 10:29:51 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comp",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 10:01:11 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 09:27:54 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 08:24:48 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,138 +137,93 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Go 1.28 Release Candidate is released",
-      "link": "https://go.dev/doc/go1.28",
-      "summary": "Article URL: https://go.dev/doc/go1.28\nComments URL: https://news.ycombinator.com/item?id=50938897\nPoints: 6\n# Comments: 1",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "link": "https://www.workatastartup.com/jobs/131519",
+      "summary": "Article URL: https://www.workatastartup.com/jobs/131519\nComments URL: https://news.ycombinator.com/item?id=50942629\nPoints: 0\n# Comments: 0",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:08:18 +0000",
+      "published": "Thu, 17 Dec 2026 21:00:10 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "summary": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 16\n# Comments: 3",
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 28\n# Comments: 1",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:05:34 +0000",
+      "published": "Thu, 17 Dec 2026 20:44:55 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "The Shrinking Half-Life of an Inference Advantage",
-      "link": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "summary": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage\nComments URL: https://news.ycombinator.com/item?id=50938821\nPoints: 5\n# Comments: 0",
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/\nComments URL: https://news.ycombinator.com/item?id=50940786\nPoints: 50\n# Comments: 17",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:02:18 +0000",
+      "published": "Thu, 17 Dec 2026 19:02:31 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-      "link": "https://tasklet.ai/careers/customer-success-engineer",
-      "summary": "Article URL: https://tasklet.ai/careers/customer-success-engineer\nComments URL: https://news.ycombinator.com/item?id=50938786\nPoints: 0\n# Comments: 0",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 497\n# Comments: 171",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:00:14 +0000",
+      "published": "Thu, 17 Dec 2026 18:33:57 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project\nComments URL: https://news.ycombinator.com/item?id=50938539\nPoints: 6\n# Comments: 1",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 176\n# Comments: 87",
       "image": "",
-      "published": "Thu, 17 Dec 2026 16:45:43 +0000",
+      "published": "Thu, 17 Dec 2026 17:43:42 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Converting PNG/JPG Logos to ZPL II ^GFA with RLE Compression in Pure JavaScript",
-      "link": "https://dev.to/fastzpl/converting-pngjpg-logos-to-zpl-ii-gfa-with-rle-compression-in-pure-javascript-m3p",
-      "summary": "If you ever need to put a company logo, fragile icon, or return QR badge onto a Zebra thermal shipping label, you run into the ^GF (Graphic Field) command pretty quickly.\n\nMost tutorials tell you to either upload the ima",
+      "title": "GPT-6.3 Astra Watched a Thumb Move and Guessed the iPhone PIN in 4 of 5 Videos. The Screen Was Hidden.",
+      "link": "https://dev.to/markorocko/gpt-63-astra-watched-a-thumb-move-and-guessed-the-iphone-pin-in-4-of-5-videos-the-screen-was-4le4",
+      "summary": "Let me paint the scene for you, neighbor. Somebody's on a video call. They pick up their phone, tap in their code, put it back down. You never see the screen. All you see is the back of the phone and a thumb doing a litt",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:26:51 +0000",
+      "published": "Thu, 17 Dec 2026 21:28:10 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Feedback Agent Uses Hindsight To Catch Failed Fixes",
-      "link": "https://dev.to/kulpaguriakshaya/feedback-agent-uses-hindsight-to-catch-failed-fixes-3552",
-      "summary": "The problem with reading tickets one at a time\n“The export is hanging.” On its own, that looks like an ordinary bug report. But if the team shipped a fix for slow exports three months ago, the same sentence means the fix",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1da42ft93ypax6vb5nu0.jpeg",
-      "published": "Thu, 17 Dec 2026 17:26:46 +0000",
+      "title": "Shipping a Zero-Login Exam Prep Workspace + Lightweight Agent Discovery (llms.txt, agent-card.json) on Cloudflare Workers",
+      "link": "https://dev.to/newyeardotdate/shipping-a-zero-login-exam-prep-workspace-lightweight-agent-discovery-llmstxt-agent-cardjson-40kb",
+      "summary": "Most Indian government exam prep sites push forced signups, heavy video popups, and fragile SPAs onto budget Android devices over slow mobile networks. While building Sarkari Study, we took a static-first + edge-SSR appr",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 21:27:50 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Generate Customer Workflow PDF Documents: Verify Artifacts Across Storage Changes",
-      "link": "https://dev.to/nevillechristensen2637/generate-customer-workflow-pdf-documents-verify-artifacts-across-storage-changes-1dpk",
-      "summary": "Short answer: generate the monthly report from a frozen input snapshot, then make the artifact portable across storage systems by treating its manifest, digest, signature evidence, and verification result as one exportab",
+      "title": "RAG ingestion and pre-send email checks with two small APIs",
+      "link": "https://dev.to/omnilertlab/rag-ingestion-and-pre-send-email-checks-with-two-small-apis-4pf7",
+      "summary": "Two small, boring HTTP APIs keep showing up in our pipelines because they remove the two most tedious glue jobs in an AI app: getting real-world documents into a form a retriever can use, and checking an email address be",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:26:38 +0000",
+      "published": "Thu, 17 Dec 2026 21:26:50 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Free AI API Credits & Permanent No-Card LLM Tiers in 2026 (Honestly Compared)",
-      "link": "https://dev.to/itzkashan/free-ai-api-credits-permanent-no-card-llm-tiers-in-2026-honestly-compared-328c",
-      "summary": "Most \"free LLM API\" lists blur two completely different things together:\n\n\n\nStanding permanent free tiers (rate-limited, $0/month forever, no credit card).\n\nOne-time signup credit grants (bigger balances that expire or c",
+      "title": "Node.js 3-Step Inventory for Managed Database Projects in a Small Platform Dashboard Explained",
+      "link": "https://dev.to/finnoakley52947/nodejs-3-step-inventory-for-managed-database-projects-in-a-small-platform-dashboard-explained-4066",
+      "summary": "Short answer: keep database discovery on a server side control plane, return a redacted inventory to the dashboard, and send training artifacts through signed, time limited storage requests. The dashboard should know a p",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:26:00 +0000",
+      "published": "Thu, 17 Dec 2026 21:26:43 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Self-hosting Granite Guardian",
-      "link": "https://dev.to/beanstechbr/self-hosting-granite-guardian-3kln",
-      "summary": "Short answer\n\n\nGranite Guardian is a cloud-only, managed AI guardrail service—it is not designed, documented, or supported for self-hosting. IBM explicitly delivers it as a SaaS component of IBM watsonx.ai and IBM Cloud ",
+      "title": "Claude Code 2.1.349 Raises the Subagent Cap From 20 to 64",
+      "link": "https://dev.to/raxxostudios/claude-code-21349-raises-the-subagent-cap-from-20-to-64-4plo",
+      "summary": "Claude Code 2.1.349 shipped December 16 and raises the default subagent limit from 20 to 64 at once\nMachines with 4GB of memory or less get a lower cap of 32 concurrent subagents instead of 64\nMCP servers can now push ev",
       "image": "",
-      "published": "Thu, 17 Dec 2026 17:25:00 +0000",
+      "published": "Thu, 17 Dec 2026 21:26:40 +0000",
       "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
-      "image": "",
-      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
-      "image": "",
-      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Styling  and  with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "summary": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the n",
-      "image": "",
-      "published": "Thu, 10 Dec 2026 15:11:28 +0000",
-      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
