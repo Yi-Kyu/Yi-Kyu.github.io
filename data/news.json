@@ -1,49 +1,67 @@
 {
-  "updated": "2026-12-17T03:37:22.942159Z",
+  "updated": "2026-12-17T11:57:48.840487Z",
   "articles": [
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
-      "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg",
+      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
     {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login ac",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
-      "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances fil",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
+      "published": "Thu, 17 Dec 2026 14:06:28 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
     {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
-      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
+      "published": "Thu, 17 Dec 2026 14:00:11 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
     {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
-      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases a",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
+      "published": "Thu, 17 Dec 2026 13:31:26 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
     {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusio",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
-      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site con",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+      "published": "Thu, 17 Dec 2026 12:44:15 +0530",
       "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 06:19:46 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -70,24 +88,6 @@
       "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
       "image": "",
       "published": "Wed, 16 Dec 2026 16:37:40 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 15:46:03 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,7 +137,34 @@
       "category": "cybersecurity"
     },
     {
-      "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "link": "https://news.ycombinator.com/item?id=50933620",
+      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the brea",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 10:19:50 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is requ",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 09:18:12 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Our buildings have grown uglier",
+      "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "summary": "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture\nComments URL: https://news.ycombinator.com/item?id=50932572\nPoints: 77\n# Comments: 74",
+      "image": "",
+      "published": "Thu, 17 Dec 2026 08:09:41 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
       "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
       "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: https://news.ycombinator.com/item?id=509293",
       "image": "",
@@ -148,82 +175,100 @@
     {
       "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
       "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 58\n# Comments: 5",
+      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 206\n# Comments: 52",
       "image": "",
       "published": "Thu, 17 Dec 2026 01:12:08 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "link": "https://seclists.org/oss-sec/2026/q4/1214",
-      "summary": "Article URL: https://seclists.org/oss-sec/2026/q4/1214\nComments URL: https://news.ycombinator.com/item?id=50928210\nPoints: 165\n# Comments: 52",
+      "title": "Why Dell PowerScale Design (D-PSC-DS-01) Could Be the Smartest Dell Certification for Your Storage Career",
+      "link": "https://dev.to/andrew_james_ef46026bc0b0/why-dell-powerscale-design-d-psc-ds-01-could-be-the-smartest-dell-certification-for-your-storage-2klk",
+      "summary": "Many storage engineers reach a point where they can fix almost any problem, yet someone else still gets invited to plan the next big project. The difference is often design skill. If you want to move from maintaining sys",
       "image": "",
-      "published": "Thu, 17 Dec 2026 00:04:32 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "CU scientists discover first new land mammal from the US in 8 decades",
-      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-      "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades\nComments URL: https://news.ycombinator.com/item?id=50927987\nPoints: 53\n# Comments: 4",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 23:45:36 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "link": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their prod",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 23:44:46 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "From Interview Transcripts to a PRD: Keep the Evidence Visible",
-      "link": "https://dev.to/leszekjurkowski/from-interview-transcripts-to-a-prd-keep-the-evidence-visible-2l6l",
-      "summary": "Interview transcripts can show what people said and did. They cannot, on their own, decide what your team should build. The work of creating a useful product requirements document (PRD) is to connect evidence to a propos",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 03:31:33 +0000",
+      "published": "Thu, 17 Dec 2026 11:53:42 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Show DEV: A free 18-question attachment style test with a 2D map",
-      "link": "https://dev.to/attachmentstylemap/show-dev-a-free-18-question-attachment-style-test-with-a-2d-map-3b25",
-      "summary": "I built AttachmentStyleMap, a free browser-based attachment style test for adults. It takes about three minutes and uses 18 statements adapted from and extended beyond the ECR-RS (Experiences in Close Relationships-Relat",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 03:31:17 +0000",
+      "title": "AI in 2026: Beyond Chatbots – The New Technologies Every Student Should Know",
+      "link": "https://dev.to/topskilledacademy/ai-in-2026-beyond-chatbots-the-new-technologies-every-student-should-know-427h",
+      "summary": "Introduction\nRemember when Artificial Intelligence was simply about asking a chatbot a question and getting an answer?\nThat phase has already evolved.\nIn 2026, AI is no longer limited to generating text, answering questi",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ewotka6zkowaagnn1bc.png",
+      "published": "Thu, 17 Dec 2026 11:53:41 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "The Holiday Code Freeze: A Developer's Guide to Keeping Production Stable",
-      "link": "https://dev.to/modulis/the-holiday-code-freeze-a-developers-guide-to-keeping-production-stable-1edd",
-      "summary": "Holiday season is approaching. Some engineers are preparing to log off, release schedules are slowing down, and on-call coverage is getting thinner.\n\nBut production doesn't take holidays.\n\nA certificate can expire. A sch",
+      "title": "Building SmartCalcz: A Free, No-Login Suite of Calculators & Converters",
+      "link": "https://dev.to/smartcalcz2026/building-smartcalcz-a-free-no-login-suite-of-calculators-converters-37jb",
+      "summary": "I recently built and shipped SmartCalcz, a growing collection of free, no-login calculators and converters. Wanted to share a quick rundown of what's in it and how it's built, in case it's useful for other dev-side-proje",
       "image": "",
-      "published": "Thu, 17 Dec 2026 03:31:12 +0000",
+      "published": "Thu, 17 Dec 2026 11:51:52 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Making 53 languages work in airplane mode: notes from building Tapslator, an offline screen translator",
-      "link": "https://dev.to/junsoft/making-53-languages-work-in-airplane-mode-notes-from-building-tapslator-an-offline-screen-205c",
-      "summary": "Standing in front of a station map in a city whose language you don't speak is a familiar feeling. Phone translators help — until the signal drops, or until you remember that uploading a screenshot of your screen to some",
+      "title": "Is Temp Mail Safe? What to Know Before You Use a Disposable Email",
+      "link": "https://dev.to/zain_binkafeel_8e75d16d3/is-temp-mail-safe-what-to-know-before-you-use-a-disposable-email-4go8",
+      "summary": "Disclosure: I work on TempMailr, a free temp mail service. This is a balanced guide, including when a temporary email is the wrong choice. Originally published on the TempMailr blog.\n\nA temporary email (also called dispo",
       "image": "",
-      "published": "Thu, 17 Dec 2026 03:30:52 +0000",
+      "published": "Thu, 17 Dec 2026 11:51:23 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "DeepSeek Flash: The Cheap Agent",
-      "link": "https://dev.to/iamnishantrai/deepseek-flash-the-cheap-agent-kni",
-      "summary": "Yesterday your API call hit one model. Today, under the same name and at the same price, it hits a different one — one that calls tools in parallel, operates your computer, and comes with downloadable weights.\n\nOn 14 Dec",
+      "title": "決済システムを自作する：注文・コールバック署名検証・照合とAI異常検知【完全なコード付き】",
+      "link": "https://dev.to/ingruptrac/jue-ji-sisutemuwozi-zuo-suruzhu-wen-korubatukushu-ming-jian-zheng-zhao-he-toaiyi-chang-jian-zhi-wan-quan-nakodofu-ki-3g7c",
+      "summary": "実際の課題\n\n\nECサイトやSaaSの課金機能を作るとき、決済は「金額を送って完了」という単純な処理ではありません。実際に本番で問題になるのは、決済そのものよりも、その前後の整合性です。例えば次のような事故がよく起きます。\n\n1つ目は二重注文です。ユーザーが購入ボタンを2回押した、ブラウザがリトライした、ネットワークが不安定でクライアントが再送した。こうした理由で同じ購入リクエストが2回届くと、注文が2件作られ、場合によっては二重請求に",
       "image": "",
-      "published": "Thu, 17 Dec 2026 03:30:47 +0000",
+      "published": "Thu, 17 Dec 2026 11:50:59 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Styling  and  with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "summary": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the n",
+      "image": "",
+      "published": "Thu, 10 Dec 2026 15:11:28 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
