@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-18T11:40:29.123658Z",
+  "updated": "2026-12-18T16:57:53.846306Z",
   "articles": [
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
+      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
+      "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications h",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
+      "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
       "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
@@ -20,30 +47,12 @@
       "category": "cybersecurity"
     },
     {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
-      "published": "Fri, 18 Dec 2026 11:34:58 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege esca",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
-      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
-      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
-      "source": "The Hacker News",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -79,15 +88,6 @@
       "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
       "image": "",
       "published": "Fri, 18 Dec 2026 03:13:51 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "image": "",
-      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,93 +137,138 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Show HN: Linear Algebra book (with Lean proofs)",
-      "link": "https://math3.tamnd.com/read/a1/",
-      "summary": "Article URL: https://math3.tamnd.com/read/a1/\nComments URL: https://news.ycombinator.com/item?id=50949129\nPoints: 19\n# Comments: 7",
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 75\n# Comments: 34",
       "image": "",
-      "published": "Fri, 18 Dec 2026 09:42:33 +0000",
+      "published": "Fri, 18 Dec 2026 16:33:12 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-      "link": "https://www.fredrin.com",
-      "summary": "Article URL: https://www.fredrin.com\nComments URL: https://news.ycombinator.com/item?id=50948678\nPoints: 23\n# Comments: 14",
+      "title": "Ask HN: Intentional Typos on HN?",
+      "link": "https://news.ycombinator.com/item?id=50953555",
+      "summary": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or erro",
       "image": "",
-      "published": "Fri, 18 Dec 2026 08:48:20 +0000",
+      "published": "Fri, 18 Dec 2026 16:31:04 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/\nComments URL: https://news.ycombinator.com/item?id=50948647\nPoints: 79\n# Comments: 29",
+      "title": "Gemini Helium",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "summary": "Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium\nComments URL: https://news.ycombinator.com/item?id=50953462\nPoints: 18\n# Comments: 2",
       "image": "",
-      "published": "Fri, 18 Dec 2026 08:44:07 +0000",
+      "published": "Fri, 18 Dec 2026 16:24:46 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "I almost got banned from Hacker News (2022)",
-      "link": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/\nComments URL: https://news.ycombinator.com/item?id=50948607\nPoints: 35\n# Comments: 39",
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "summary": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 86\n# Comments: 31",
       "image": "",
-      "published": "Fri, 18 Dec 2026 08:39:28 +0000",
+      "published": "Fri, 18 Dec 2026 16:15:01 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "link": "https://arxiv.org/abs/2612.28743",
-      "summary": "Article URL: https://arxiv.org/abs/2612.28743\nComments URL: https://news.ycombinator.com/item?id=50948271\nPoints: 49\n# Comments: 46",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 113\n# Comments: 23",
       "image": "",
-      "published": "Fri, 18 Dec 2026 07:55:04 +0000",
+      "published": "Fri, 18 Dec 2026 16:04:39 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "One Extra Signal Was Worth Exactly $0 in 97 of 100 Runs. The 2-Day Null Stands.",
-      "link": "https://dev.to/leichenbuilds/one-extra-signal-was-worth-exactly-0-in-97-of-100-runs-the-2-day-null-stands-3bbd",
-      "summary": "One Extra Signal Was Worth Exactly $0 in 97 of 100 Runs. The 2-Day Null Stands.\n\n\n\nThe short version. The S&amp;P 500 RSI fires 35 signals, but the 2-day-block null I made the default yardstick in #40 runs 36 per seed — ",
+      "title": "Streaming graphemes",
+      "link": "https://dev.to/puritanic/streaming-graphemes-2o6n",
+      "summary": "When we read text that arrives in chunks, like a streamed network response, we can't treat the end of a chunk as the end of a character, because the next chunk may start with a combining mark that belongs to the last let",
       "image": "",
-      "published": "Fri, 18 Dec 2026 11:30:28 +0000",
+      "published": "Fri, 18 Dec 2026 16:52:44 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "OpenTelemetry vs Prometheus (OTel vs Prometheus): complementary or competing?",
-      "link": "https://dev.to/spanobserver/opentelemetry-vs-prometheus-otel-vs-prometheus-complementary-or-competing-22dg",
-      "summary": "In many teams, the debate comes back at every architecture review: should we migrate from Prometheus to OpenTelemetry, or the other way round? Framed like that, the OpenTelemetry vs Prometheus (OTel vs Prometheus) questi",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmsxw1drz46ub8jbhwui4.png",
-      "published": "Fri, 18 Dec 2026 11:30:21 +0000",
+      "title": "Testing an MCP tool authorization boundary with a local fixture",
+      "link": "https://dev.to/james_kwasi_boamah/testing-an-mcp-tool-authorization-boundary-with-a-local-fixture-5f4a",
+      "summary": "I maintain Nullvora/MCPShield. This article was drafted with AI using the project's published test guide. The outputs below are expectations, not results from independent testers.\n\nA tool-call authorization test should c",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:52:36 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "AWS FinOps Field Notes: Parking Idle Dev and Staging EC2 Instances Running 24/7",
-      "link": "https://dev.to/ace7coder/aws-finops-field-notes-parking-idle-dev-and-staging-ec2-instances-running-247-3482",
-      "summary": "Dev and staging instances do not need to run at 3 a.m. A single t3.large at $0.0832 an hour costs about $60 a month running 24/7, and parking it outside business hours cuts that by roughly two-thirds.\n\nScope note: The ex",
+      "title": "How to export more than 10,000 Jira issues to CSV and Excel",
+      "link": "https://dev.to/leonklesser/how-to-export-more-than-10000-jira-issues-to-csv-and-excel-4icd",
+      "summary": "Jira Cloud exports up to 10,000 work items to one CSV (comma-separated values) file. Work item is the current Atlassian term for an issue. A search with more results needs several exports. You then have to merge the file",
       "image": "",
-      "published": "Fri, 18 Dec 2026 11:30:20 +0000",
+      "published": "Fri, 18 Dec 2026 16:52:14 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Before a follow-up routine calls a lead back, let n8n check consent and hold the call for a person when the answer is unclear",
-      "link": "https://dev.to/syed_ali_automation/before-a-follow-up-routine-calls-a-lead-back-let-n8n-check-consent-and-hold-the-call-for-a-person-lnn",
-      "summary": "This article was drafted with AI help and reviewed by the author.\n\nFollow-up automation is moving closer to the voice agent itself. Routines, a new feature in ElevenLabs' agent platform, was announced on 8 December 2026 ",
+      "title": "AWS Config in CloudWatch Logs: the item is state, not a diff",
+      "link": "https://dev.to/fernando_azevedo_6844e930/aws-config-in-cloudwatch-logs-the-item-is-state-not-a-diff-1nj9",
+      "summary": "After 16 years in financial-grade environments, the first question I ask in an incident isn't \"what broke?\", it's \"what changed before it?\". Since December 17, 2026, AWS Config can deliver its configuration items to a Cl",
       "image": "",
-      "published": "Fri, 18 Dec 2026 11:30:06 +0000",
+      "published": "Fri, 18 Dec 2026 16:51:55 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "The test gate you wrote for your coding agent is lying to you",
-      "link": "https://dev.to/monogridlab/the-test-gate-you-wrote-for-your-coding-agent-is-lying-to-you-1pln",
-      "summary": "If you've wired a coding agent's Stop hook to run your tests, you've probably written\nsomething like this: run the suite, if it passes remember that it passed, let the\nagent stop. It works, right up until the moment it a",
+      "title": "How a Small Fintech Team Ships Faster with AI Coding Agents (Without Losing Control)",
+      "link": "https://dev.to/danilo_antunez/how-a-small-fintech-team-ships-faster-with-ai-coding-agents-without-losing-control-2e2n",
+      "summary": "At ROKI we are a small team building payment infrastructure in Honduras: a merchant portal, payment links, e-commerce plugins, a mobile app, an internal ledger and integrations with banks. That is a lot of surface area f",
       "image": "",
-      "published": "Fri, 18 Dec 2026 11:29:56 +0000",
+      "published": "Fri, 18 Dec 2026 16:51:41 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Styling  and  with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "summary": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the n",
+      "image": "",
+      "published": "Thu, 10 Dec 2026 15:11:28 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
