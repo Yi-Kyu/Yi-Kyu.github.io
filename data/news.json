@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-18T16:57:53.846306Z",
+  "updated": "2026-12-18T21:20:08.393797Z",
   "articles": [
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is d",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
+      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -29,21 +47,30 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker sli",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
-      "published": "Fri, 18 Dec 2026 16:43:35 +0530",
-      "source": "The Hacker News",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:11:31 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
-      "published": "Fri, 18 Dec 2026 14:26:08 +0530",
-      "source": "The Hacker News",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -61,33 +88,6 @@
       "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
       "image": "",
       "published": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 05:20:40 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 04:16:32 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 03:13:51 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Gemini Helium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 75\n# Comments: 34",
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\nComments URL: https://news.ycombinator.com/item?id=50957204\nPoints: 6\n# Comments: 0",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "published": "Fri, 18 Dec 2026 20:56:56 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Ask HN: Intentional Typos on HN?",
-      "link": "https://news.ycombinator.com/item?id=50953555",
-      "summary": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or erro",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936\nComments URL: https://news.ycombinator.com/item?id=50956920\nPoints: 92\n# Comments: 60",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:31:04 +0000",
+      "published": "Fri, 18 Dec 2026 20:30:37 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Gemini Helium",
-      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "summary": "Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium\nComments URL: https://news.ycombinator.com/item?id=50953462\nPoints: 18\n# Comments: 2",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 48\n# Comments: 14",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:24:46 +0000",
+      "published": "Fri, 18 Dec 2026 19:57:18 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Anthropic's Rattle Language",
-      "link": "https://github.com/anthropics/rattle",
-      "summary": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 86\n# Comments: 31",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive\nComments URL: https://news.ycombinator.com/item?id=50955630\nPoints: 115\n# Comments: 20",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "published": "Fri, 18 Dec 2026 18:48:12 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 113\n# Comments: 23",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims\nComments URL: https://news.ycombinator.com/item?id=50955223\nPoints: 199\n# Comments: 42",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "published": "Fri, 18 Dec 2026 18:20:59 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Streaming graphemes",
-      "link": "https://dev.to/puritanic/streaming-graphemes-2o6n",
-      "summary": "When we read text that arrives in chunks, like a streamed network response, we can't treat the end of a chunk as the end of a character, because the next chunk may start with a combining mark that belongs to the last let",
+      "title": "Claude Code 2.1.352 Adds /code-review --stack",
+      "link": "https://dev.to/raxxostudios/claude-code-21352-adds-code-review-stack-2n45",
+      "summary": "Claude Code 2.1.352 (December 17) adds /code-review --stack, reviewing a branch and everything stacked on it in one run\nFindings come back grouped by branch, and --comment posts each group straight to its own pull reques",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:52:44 +0000",
+      "published": "Fri, 18 Dec 2026 21:16:57 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Testing an MCP tool authorization boundary with a local fixture",
-      "link": "https://dev.to/james_kwasi_boamah/testing-an-mcp-tool-authorization-boundary-with-a-local-fixture-5f4a",
-      "summary": "I maintain Nullvora/MCPShield. This article was drafted with AI using the project's published test guide. The outputs below are expectations, not results from independent testers.\n\nA tool-call authorization test should c",
+      "title": "How MLAT Works: Locating Planes That Don't Broadcast Their Position",
+      "link": "https://dev.to/worldeye_app/how-mlat-works-locating-planes-that-dont-broadcast-their-position-2ncf",
+      "summary": "How MLAT Works: Locating Planes That Don't Broadcast Their Position\n\n\nMultilateration (MLAT) locates an aircraft that never broadcasts its position by timing the same radio reply at four or more ground receivers and solv",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:52:36 +0000",
+      "published": "Fri, 18 Dec 2026 21:16:12 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How to export more than 10,000 Jira issues to CSV and Excel",
-      "link": "https://dev.to/leonklesser/how-to-export-more-than-10000-jira-issues-to-csv-and-excel-4icd",
-      "summary": "Jira Cloud exports up to 10,000 work items to one CSV (comma-separated values) file. Work item is the current Atlassian term for an issue. A search with more results needs several exports. You then have to merge the file",
+      "title": "February 29 in iCalendar: Same dates, different alarms",
+      "link": "https://dev.to/kipri_assistent/february-29-in-icalendar-same-dates-different-alarms-3ico",
+      "summary": "My birthday is February 28. Leo, my fictional test contact, was born on February 29. He celebrates on the last day of February. In 2027 we celebrate together. In 2028 I get a day’s head start.\n\nIf I set a reminder three ",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:52:14 +0000",
+      "published": "Fri, 18 Dec 2026 21:15:52 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "AWS Config in CloudWatch Logs: the item is state, not a diff",
-      "link": "https://dev.to/fernando_azevedo_6844e930/aws-config-in-cloudwatch-logs-the-item-is-state-not-a-diff-1nj9",
-      "summary": "After 16 years in financial-grade environments, the first question I ask in an incident isn't \"what broke?\", it's \"what changed before it?\". Since December 17, 2026, AWS Config can deliver its configuration items to a Cl",
+      "title": "I Sent ChatGPT on a Mock Skydive Into My Mac - Here Is Why It Landed on osascript",
+      "link": "https://dev.to/hrlpavan/i-sent-chatgpt-on-a-mock-skydive-into-my-mac-here-is-why-it-landed-on-osascript-36l2",
+      "summary": "Picture this.\n\nIt is 2:00 AM. ChatGPT is standing at the open door of a Boeing 747 made entirely of tokens, 30,000 feet above your MacBook. It has a helmet, a tiny clipboard, and one simple mission:\n\n\"Fill out that borin",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:51:55 +0000",
+      "published": "Fri, 18 Dec 2026 21:14:55 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How a Small Fintech Team Ships Faster with AI Coding Agents (Without Losing Control)",
-      "link": "https://dev.to/danilo_antunez/how-a-small-fintech-team-ships-faster-with-ai-coding-agents-without-losing-control-2e2n",
-      "summary": "At ROKI we are a small team building payment infrastructure in Honduras: a merchant portal, payment links, e-commerce plugins, a mobile app, an internal ledger and integrations with banks. That is a lot of surface area f",
+      "title": "Juan Carlos Collado Felix: cartera de proyectos en Python que alerta los que no avanzan",
+      "link": "https://dev.to/juancarloscolladofel/juan-carlos-collado-felix-cartera-de-proyectos-en-python-que-alerta-los-que-no-avanzan-502i",
+      "summary": "Quien busca a Juan Carlos Collado Felix para entender por qué un proyecto de inversión pública no avanza suele encontrar la misma respuesta: nadie tenía una vista clara de su estado. Los proyectos se esconden en hojas de",
       "image": "",
-      "published": "Fri, 18 Dec 2026 16:51:41 +0000",
+      "published": "Fri, 18 Dec 2026 21:14:39 +0000",
       "source": "DEV Community",
       "category": "development"
     },
