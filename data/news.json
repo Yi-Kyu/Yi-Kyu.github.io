@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-19T02:47:51.495453Z",
+  "updated": "2026-12-19T11:05:59.874943Z",
   "articles": [
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+      "published": "Sat, 19 Dec 2026 12:53:54 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help person",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+      "published": "Sat, 19 Dec 2026 12:27:04 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+      "published": "Sat, 19 Dec 2026 12:19:06 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -16,33 +43,6 @@
       "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
       "published": "Fri, 18 Dec 2026 23:14:35 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
-      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
-      "published": "Fri, 18 Dec 2026 17:07:38 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications h",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
-      "published": "Fri, 18 Dec 2026 16:55:19 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 39\n# Comments: 21",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then",
       "image": "",
-      "published": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "published": "Sat, 19 Dec 2026 08:04:59 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 40\n# Comments: 15",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "link": "https://mlnews.fyi/",
+      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds ",
       "image": "",
-      "published": "Sat, 19 Dec 2026 01:31:44 +0000",
+      "published": "Sat, 19 Dec 2026 07:25:36 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Muse Video 2",
-      "link": "https://dev.meta.ai/models/muse-video",
-      "summary": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 42\n# Comments: 24",
+      "title": "Discord: Enabling Project Phoenix",
+      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+      "summary": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/\nComments URL: https://news.ycombinator.com/item?id=50962124\nPoints: 21\n# Comments: 18",
       "image": "",
-      "published": "Sat, 19 Dec 2026 01:23:13 +0000",
+      "published": "Sat, 19 Dec 2026 06:16:28 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 282\n# Comments: 68",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
+      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 283\n# Comments: 138",
       "image": "",
-      "published": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "published": "Sat, 19 Dec 2026 05:17:10 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "link": "https://arxiv.org/abs/2612.14168",
-      "summary": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 19\n# Comments: 2",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\nComments URL: https://news.ycombinator.com/item?id=50961089\nPoints: 88\n# Comments: 7",
       "image": "",
-      "published": "Fri, 18 Dec 2026 23:14:46 +0000",
+      "published": "Sat, 19 Dec 2026 03:32:27 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "B300 vs B200 — Is 60% More VRAM Worth $0.30/hr?",
-      "link": "https://dev.to/_bd591a1907f9af94491a9/b300-vs-b200-is-60-more-vram-worth-030hr-43fa",
-      "summary": "If your B200 already serves every request on time and the queue is usually empty, keep the B200. At the Runpod prices below, switching to a B300 costs another $0.30 an hour. To earn that back on a per-token basis, the B3",
+      "title": "Our UI kits now open in Figma, generated from the code you ship",
+      "link": "https://dev.to/motionmart/our-ui-kits-now-open-in-figma-generated-from-the-code-you-ship-3ee5",
+      "summary": "Figma approved our plugin this week, so most Motionmart packs now come as an editable Figma file as well as code: 469 of them, from app kits and website kits to landing pages and component packs.\n\nThe file is not drawn b",
       "image": "",
-      "published": "Sat, 19 Dec 2026 02:44:14 +0000",
+      "published": "Sat, 19 Dec 2026 11:01:53 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Tenant-Isolated Document Embedding Upserts: 3 Boundaries for Fresh Page-Change Alerts",
-      "link": "https://dev.to/fitzgeraldblake3561/tenant-isolated-document-embedding-upserts-3-boundaries-for-fresh-page-change-alerts-2f8d",
-      "summary": "When you upsert document embeddings for a product-page monitor, search freshness has two clocks: when the page changed and when retrieval began serving that change. An alert can be delivered perfectly and still be wrong ",
-      "image": "",
-      "published": "Sat, 19 Dec 2026 02:44:09 +0000",
+      "title": "Long Running Tasks in MCP: The Call-Now, Fetch-Later Pattern That Changes Everything",
+      "link": "https://dev.to/shubhampalriwala/long-running-tasks-in-mcp-the-call-now-fetch-later-pattern-that-changes-everything-4l19",
+      "summary": "You're building an AI agent that analyzes molecular structures for drug discovery. The computation takes 45 minutes. Your current MCP server... just sits there. Waiting. Blocking. Eventually timing out.\n\nOr maybe you're ",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftplgyk44f37k98y24jdu.gif",
+      "published": "Sat, 19 Dec 2026 11:01:45 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Verify a MiniMax API Key with One Server-Side Request",
-      "link": "https://dev.to/jievsfsm/verify-a-minimax-api-key-with-one-server-side-request-4h14",
-      "summary": "Get the API credential from the API-key management area in the MiniMax API Platform console after signing in, then store it outside client-side code and prove access with one short server-side request. The MiniMax Open P",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F85a8k53q4oaqrizhceeo.png",
-      "published": "Sat, 19 Dec 2026 02:43:45 +0000",
+      "title": "What LLM-as-a-Judge Costs in Production, and How to Cut It",
+      "link": "https://dev.to/shubhampalriwala/what-llm-as-a-judge-costs-in-production-and-how-to-cut-it-2j2o",
+      "summary": "The cost of LLM-as-a-judge is judge tokens plus platform fees, and both grow with traffic. A rubric that costs a fraction of a cent per conversation is invisible in a pilot and a real line item at a million conversations",
+      "image": "",
+      "published": "Sat, 19 Dec 2026 11:01:34 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Property Catalog Cost Gates: Validating Inputs Before Model Selection in 2026",
-      "link": "https://dev.to/xenoncross2718/property-catalog-cost-gates-validating-inputs-before-model-selection-in-2026-2jkn",
-      "summary": "Short answer: to compare model inference cost for a customer-facing property feature, validate the description in your backend, then pass the exact messages payload to ai.cost.compare. Treat request acceptance, output va",
+      "title": "SAMBO Hydra: quarantine research report 2026-12-19T11:01 UTC",
+      "link": "https://dev.to/bogdan_sambo_be2dc54ea397/sambo-hydra-quarantine-research-report-2026-12-19t1101-utc-2i3k",
+      "summary": "SAMBO Hydra: quarantine research report 2026-12-19T11:01 UTC\n\n\n\n  \n  \n  Measured status\n\n\nSnapshot: 2026-12-19T11:01:32.915Z. Saved static analyses: 0; retained: 0; canonical open chain records: 8927. Historical open fin",
       "image": "",
-      "published": "Sat, 19 Dec 2026 02:43:33 +0000",
+      "published": "Sat, 19 Dec 2026 11:01:34 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Media PDF Embedding Retrieval: Enforcing Tenant Boundaries Through Query Contracts",
-      "link": "https://dev.to/sterlingvance2196/media-pdf-embedding-retrieval-enforcing-tenant-boundaries-through-query-contracts-4oja",
-      "summary": "F Embedding Retrieval: Enforcing Tenant Boundaries Through Query Contracts\",\n  \"tags\": [\"rag\", \"vector-search\", \"multitenancy\", \"backend\"],\n  \"body_markdown\": \"TL;DR — Put tenant authorization before the vector query, us",
+      "title": "Output scrubbing won't keep passwords from an AI agent; cryptographic vault boundaries do",
+      "link": "https://dev.to/backmeupplz/output-scrubbing-wont-keep-passwords-from-an-ai-agent-cryptographic-vault-boundaries-do-3i57",
+      "summary": "If you give an AI agent a tool that injects passwords into shell commands and scrubs those passwords from stdout, the agent can still read every secret in a single line of Python. Scrubbing tool output only prevents acci",
       "image": "",
-      "published": "Sat, 19 Dec 2026 02:43:05 +0000",
+      "published": "Sat, 19 Dec 2026 11:01:06 +0000",
       "source": "DEV Community",
       "category": "development"
     },
