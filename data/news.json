@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:20:08.393797Z",
+  "updated": "2026-12-19T02:47:51.495453Z",
   "articles": [
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -47,6 +47,15 @@
       "category": "cybersecurity"
     },
     {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 17:41:27 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "FreshBooks takes accounting platform offline after security threat",
       "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
       "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
@@ -79,15 +88,6 @@
       "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing",
       "image": "",
       "published": "Fri, 18 Dec 2026 10:00:10 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 06:24:48 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
-      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\nComments URL: https://news.ycombinator.com/item?id=50957204\nPoints: 6\n# Comments: 0",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 39\n# Comments: 21",
       "image": "",
-      "published": "Fri, 18 Dec 2026 20:56:56 +0000",
+      "published": "Sat, 19 Dec 2026 01:45:19 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936\nComments URL: https://news.ycombinator.com/item?id=50956920\nPoints: 92\n# Comments: 60",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 40\n# Comments: 15",
       "image": "",
-      "published": "Fri, 18 Dec 2026 20:30:37 +0000",
+      "published": "Sat, 19 Dec 2026 01:31:44 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "link": "https://github.com/V3sr/chonk.cpp",
-      "summary": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 48\n# Comments: 14",
+      "title": "Muse Video 2",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "summary": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 42\n# Comments: 24",
       "image": "",
-      "published": "Fri, 18 Dec 2026 19:57:18 +0000",
+      "published": "Sat, 19 Dec 2026 01:23:13 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive\nComments URL: https://news.ycombinator.com/item?id=50955630\nPoints: 115\n# Comments: 20",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 282\n# Comments: 68",
       "image": "",
-      "published": "Fri, 18 Dec 2026 18:48:12 +0000",
+      "published": "Fri, 18 Dec 2026 23:17:24 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims\nComments URL: https://news.ycombinator.com/item?id=50955223\nPoints: 199\n# Comments: 42",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "link": "https://arxiv.org/abs/2612.14168",
+      "summary": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 19\n# Comments: 2",
       "image": "",
-      "published": "Fri, 18 Dec 2026 18:20:59 +0000",
+      "published": "Fri, 18 Dec 2026 23:14:46 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Claude Code 2.1.352 Adds /code-review --stack",
-      "link": "https://dev.to/raxxostudios/claude-code-21352-adds-code-review-stack-2n45",
-      "summary": "Claude Code 2.1.352 (December 17) adds /code-review --stack, reviewing a branch and everything stacked on it in one run\nFindings come back grouped by branch, and --comment posts each group straight to its own pull reques",
+      "title": "B300 vs B200 — Is 60% More VRAM Worth $0.30/hr?",
+      "link": "https://dev.to/_bd591a1907f9af94491a9/b300-vs-b200-is-60-more-vram-worth-030hr-43fa",
+      "summary": "If your B200 already serves every request on time and the queue is usually empty, keep the B200. At the Runpod prices below, switching to a B300 costs another $0.30 an hour. To earn that back on a per-token basis, the B3",
       "image": "",
-      "published": "Fri, 18 Dec 2026 21:16:57 +0000",
+      "published": "Sat, 19 Dec 2026 02:44:14 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How MLAT Works: Locating Planes That Don't Broadcast Their Position",
-      "link": "https://dev.to/worldeye_app/how-mlat-works-locating-planes-that-dont-broadcast-their-position-2ncf",
-      "summary": "How MLAT Works: Locating Planes That Don't Broadcast Their Position\n\n\nMultilateration (MLAT) locates an aircraft that never broadcasts its position by timing the same radio reply at four or more ground receivers and solv",
+      "title": "Tenant-Isolated Document Embedding Upserts: 3 Boundaries for Fresh Page-Change Alerts",
+      "link": "https://dev.to/fitzgeraldblake3561/tenant-isolated-document-embedding-upserts-3-boundaries-for-fresh-page-change-alerts-2f8d",
+      "summary": "When you upsert document embeddings for a product-page monitor, search freshness has two clocks: when the page changed and when retrieval began serving that change. An alert can be delivered perfectly and still be wrong ",
       "image": "",
-      "published": "Fri, 18 Dec 2026 21:16:12 +0000",
+      "published": "Sat, 19 Dec 2026 02:44:09 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "February 29 in iCalendar: Same dates, different alarms",
-      "link": "https://dev.to/kipri_assistent/february-29-in-icalendar-same-dates-different-alarms-3ico",
-      "summary": "My birthday is February 28. Leo, my fictional test contact, was born on February 29. He celebrates on the last day of February. In 2027 we celebrate together. In 2028 I get a day’s head start.\n\nIf I set a reminder three ",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 21:15:52 +0000",
+      "title": "Verify a MiniMax API Key with One Server-Side Request",
+      "link": "https://dev.to/jievsfsm/verify-a-minimax-api-key-with-one-server-side-request-4h14",
+      "summary": "Get the API credential from the API-key management area in the MiniMax API Platform console after signing in, then store it outside client-side code and prove access with one short server-side request. The MiniMax Open P",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F85a8k53q4oaqrizhceeo.png",
+      "published": "Sat, 19 Dec 2026 02:43:45 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "I Sent ChatGPT on a Mock Skydive Into My Mac - Here Is Why It Landed on osascript",
-      "link": "https://dev.to/hrlpavan/i-sent-chatgpt-on-a-mock-skydive-into-my-mac-here-is-why-it-landed-on-osascript-36l2",
-      "summary": "Picture this.\n\nIt is 2:00 AM. ChatGPT is standing at the open door of a Boeing 747 made entirely of tokens, 30,000 feet above your MacBook. It has a helmet, a tiny clipboard, and one simple mission:\n\n\"Fill out that borin",
+      "title": "Property Catalog Cost Gates: Validating Inputs Before Model Selection in 2026",
+      "link": "https://dev.to/xenoncross2718/property-catalog-cost-gates-validating-inputs-before-model-selection-in-2026-2jkn",
+      "summary": "Short answer: to compare model inference cost for a customer-facing property feature, validate the description in your backend, then pass the exact messages payload to ai.cost.compare. Treat request acceptance, output va",
       "image": "",
-      "published": "Fri, 18 Dec 2026 21:14:55 +0000",
+      "published": "Sat, 19 Dec 2026 02:43:33 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Juan Carlos Collado Felix: cartera de proyectos en Python que alerta los que no avanzan",
-      "link": "https://dev.to/juancarloscolladofel/juan-carlos-collado-felix-cartera-de-proyectos-en-python-que-alerta-los-que-no-avanzan-502i",
-      "summary": "Quien busca a Juan Carlos Collado Felix para entender por qué un proyecto de inversión pública no avanza suele encontrar la misma respuesta: nadie tenía una vista clara de su estado. Los proyectos se esconden en hojas de",
+      "title": "Media PDF Embedding Retrieval: Enforcing Tenant Boundaries Through Query Contracts",
+      "link": "https://dev.to/sterlingvance2196/media-pdf-embedding-retrieval-enforcing-tenant-boundaries-through-query-contracts-4oja",
+      "summary": "F Embedding Retrieval: Enforcing Tenant Boundaries Through Query Contracts\",\n  \"tags\": [\"rag\", \"vector-search\", \"multitenancy\", \"backend\"],\n  \"body_markdown\": \"TL;DR — Put tenant authorization before the vector query, us",
       "image": "",
-      "published": "Fri, 18 Dec 2026 21:14:39 +0000",
+      "published": "Sat, 19 Dec 2026 02:43:05 +0000",
       "source": "DEV Community",
       "category": "development"
     },
