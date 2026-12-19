@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:05:59.874943Z",
+  "updated": "2026-12-19T16:05:35.028052Z",
   "articles": [
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -47,6 +47,24 @@
       "category": "cybersecurity"
     },
     {
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
+      "image": "",
+      "published": "Sat, 19 Dec 2026 10:26:32 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "image": "",
+      "published": "Sat, 19 Dec 2026 10:17:34 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
@@ -70,24 +88,6 @@
       "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
       "image": "",
       "published": "Fri, 18 Dec 2026 15:12:09 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,6 +137,42 @@
       "category": "cybersecurity"
     },
     {
+      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "link": "https://m.slashdot.org/story/459730",
+      "summary": "Article URL: https://m.slashdot.org/story/459730\nComments URL: https://news.ycombinator.com/item?id=50965782\nPoints: 16\n# Comments: 5",
+      "image": "",
+      "published": "Sat, 19 Dec 2026 15:15:45 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 282\n# Comments: 81",
+      "image": "",
+      "published": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 97\n# Comments: 81",
+      "image": "",
+      "published": "Sat, 19 Dec 2026 13:39:22 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "The Wastefulness of Tech",
+      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\nComments URL: https://news.ycombinator.com/item?id=50964784\nPoints: 217\n# Comments: 130",
+      "image": "",
+      "published": "Sat, 19 Dec 2026 13:30:02 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "link": "https://news.ycombinator.com/item?id=50962809",
       "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then",
@@ -146,83 +182,47 @@
       "category": "development"
     },
     {
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "link": "https://mlnews.fyi/",
-      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds ",
+      "title": "The Forgotten Encoder Problem Behind CVE-2026-155912",
+      "link": "https://dev.to/alexanderthornbury/the-forgotten-encoder-problem-behind-cve-2026-155912-ehd",
+      "summary": "The Forgotten Encoder Problem Behind CVE-2026-155912\n\n\nCVE-2026-155912 illustrates embedded-device lifecycle risk. A LinkPi ENC1 may be installed for a single event, classroom, or streaming workflow, configured once, and",
       "image": "",
-      "published": "Sat, 19 Dec 2026 07:25:36 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "Discord: Enabling Project Phoenix",
-      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-      "summary": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/\nComments URL: https://news.ycombinator.com/item?id=50962124\nPoints: 21\n# Comments: 18",
-      "image": "",
-      "published": "Sat, 19 Dec 2026 06:16:28 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "link": "https://opendingo.com/research/2026-11-popular-websites",
-      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 283\n# Comments: 138",
-      "image": "",
-      "published": "Sat, 19 Dec 2026 05:17:10 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\nComments URL: https://news.ycombinator.com/item?id=50961089\nPoints: 88\n# Comments: 7",
-      "image": "",
-      "published": "Sat, 19 Dec 2026 03:32:27 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "Our UI kits now open in Figma, generated from the code you ship",
-      "link": "https://dev.to/motionmart/our-ui-kits-now-open-in-figma-generated-from-the-code-you-ship-3ee5",
-      "summary": "Figma approved our plugin this week, so most Motionmart packs now come as an editable Figma file as well as code: 469 of them, from app kits and website kits to landing pages and component packs.\n\nThe file is not drawn b",
-      "image": "",
-      "published": "Sat, 19 Dec 2026 11:01:53 +0000",
+      "published": "Sat, 19 Dec 2026 16:01:34 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Long Running Tasks in MCP: The Call-Now, Fetch-Later Pattern That Changes Everything",
-      "link": "https://dev.to/shubhampalriwala/long-running-tasks-in-mcp-the-call-now-fetch-later-pattern-that-changes-everything-4l19",
-      "summary": "You're building an AI agent that analyzes molecular structures for drug discovery. The computation takes 45 minutes. Your current MCP server... just sits there. Waiting. Blocking. Eventually timing out.\n\nOr maybe you're ",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftplgyk44f37k98y24jdu.gif",
-      "published": "Sat, 19 Dec 2026 11:01:45 +0000",
+      "title": "Customers Bring Their Own OpenAI Key: Build the LLM Adapter per Request, Not at Startup",
+      "link": "https://dev.to/gabrielanhaia/customers-bring-their-own-openai-key-build-the-llm-adapter-per-request-not-at-startup-54jk",
+      "summary": "Book: Hexagonal Architecture in Python\n\n\nCompanion code: hexagonal-python-examples — every listing from the book, free on GitHub\n\nMy project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and othe",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fld0n21bzd9swytbfigc4.jpg",
+      "published": "Sat, 19 Dec 2026 16:01:29 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "What LLM-as-a-Judge Costs in Production, and How to Cut It",
-      "link": "https://dev.to/shubhampalriwala/what-llm-as-a-judge-costs-in-production-and-how-to-cut-it-2j2o",
-      "summary": "The cost of LLM-as-a-judge is judge tokens plus platform fees, and both grow with traffic. A rubric that costs a fraction of a cent per conversation is invisible in a pilot and a real line item at a million conversations",
-      "image": "",
-      "published": "Sat, 19 Dec 2026 11:01:34 +0000",
+      "title": "I fired a doctor mid-shift and begged our Hindsight chatbot for yesterday's patient chart. It said no.",
+      "link": "https://dev.to/faraz090906/i-fired-a-doctor-mid-shift-and-begged-our-hindsight-chatbot-for-yesterdays-patient-chart-it-said-2k43",
+      "summary": "I ran a simple break-it test on our hospital assistant a few days ago. I logged in as a Radiology doctor, pulled up an assigned patient's follow-up plan, logged out, revoked that doctor's assignment to the patient in the",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ur0wpr25xah175g332d.jpg",
+      "published": "Sat, 19 Dec 2026 16:00:29 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "SAMBO Hydra: quarantine research report 2026-12-19T11:01 UTC",
-      "link": "https://dev.to/bogdan_sambo_be2dc54ea397/sambo-hydra-quarantine-research-report-2026-12-19t1101-utc-2i3k",
-      "summary": "SAMBO Hydra: quarantine research report 2026-12-19T11:01 UTC\n\n\n\n  \n  \n  Measured status\n\n\nSnapshot: 2026-12-19T11:01:32.915Z. Saved static analyses: 0; retained: 0; canonical open chain records: 8927. Historical open fin",
+      "title": "How to Build a Telegram Message Forwarder Bot",
+      "link": "https://dev.to/saqarmax/how-to-build-a-telegram-message-forwarder-bot-47c4",
+      "summary": "A Telegram message forwarder bot is built from four parts: a listener that receives new messages from your source chats, a rules layer that filters and rewrites them, a sender that posts to your destinations, and hosting",
       "image": "",
-      "published": "Sat, 19 Dec 2026 11:01:34 +0000",
+      "published": "Sat, 19 Dec 2026 16:00:22 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Output scrubbing won't keep passwords from an AI agent; cryptographic vault boundaries do",
-      "link": "https://dev.to/backmeupplz/output-scrubbing-wont-keep-passwords-from-an-ai-agent-cryptographic-vault-boundaries-do-3i57",
-      "summary": "If you give an AI agent a tool that injects passwords into shell commands and scrubs those passwords from stdout, the agent can still read every secret in a single line of Python. Scrubbing tool output only prevents acci",
+      "title": "How we built a pay-to-rank leaderboard on Cloudflare Workers + D1 (and fixed an 8-second home page)",
+      "link": "https://dev.to/sara_digital_studio/how-we-built-a-pay-to-rank-leaderboard-on-cloudflare-workers-d1-and-fixed-an-8-second-home-page-2j42",
+      "summary": "We recently shipped ClaimTop, a public leaderboard for India where the ranking is simply \"who paid more\". Brands, YouTubers and local shops pay from ₹99 to sit on the board, and people use it for birthday dedications fro",
       "image": "",
-      "published": "Sat, 19 Dec 2026 11:01:06 +0000",
+      "published": "Sat, 19 Dec 2026 16:00:07 +0000",
       "source": "DEV Community",
       "category": "development"
     },
