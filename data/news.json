@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:15:28.134043Z",
+  "updated": "2026-12-20T16:22:37.784520Z",
   "articles": [
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -47,6 +47,15 @@
       "category": "cybersecurity"
     },
     {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "image": "",
+      "published": "Sun, 20 Dec 2026 10:26:44 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
@@ -79,15 +88,6 @@
       "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
       "image": "",
       "published": "Fri, 18 Dec 2026 16:11:31 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "image": "",
-      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,93 +137,138 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Google confirms sign-in requirement for extensive search results",
-      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-      "summary": "Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/\nComments URL: https://news.ycombinator.com/item?id=50975289\nPoints: 16\n# Comments: 2",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "link": "https://github.com/hitxueliang/cancel-without-pain",
+      "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain\nComments URL: https://news.ycombinator.com/item?id=50977377\nPoints: 30\n# Comments: 2",
       "image": "",
-      "published": "Sun, 20 Dec 2026 10:19:42 +0000",
+      "published": "Sun, 20 Dec 2026 14:40:15 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "link": "https://news.ycombinator.com/item?id=50975131",
-      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser.I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few months of working on this, I'm sh",
+      "title": "What RLHF and human in the loop mean",
+      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "summary": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean\nComments URL: https://news.ycombinator.com/item?id=50976694\nPoints: 17\n# Comments: 2",
       "image": "",
-      "published": "Sun, 20 Dec 2026 09:50:06 +0000",
+      "published": "Sun, 20 Dec 2026 13:27:42 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "link": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers\nComments URL: https://news.ycombinator.com/item?id=50974454\nPoints: 170\n# Comments: 33",
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 750\n# Comments: 343",
       "image": "",
-      "published": "Sun, 20 Dec 2026 07:48:49 +0000",
+      "published": "Sun, 20 Dec 2026 12:37:23 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\nComments URL: https://news.ycombinator.com/item?id=50973175\nPoints: 68\n# Comments: 11",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\nComments URL: https://news.ycombinator.com/item?id=50975635\nPoints: 342\n# Comments: 192",
       "image": "",
-      "published": "Sun, 20 Dec 2026 03:36:13 +0000",
+      "published": "Sun, 20 Dec 2026 11:13:15 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash\nComments URL: https://news.ycombinator.com/item?id=50972876\nPoints: 429\n# Comments: 190",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388\nComments URL: https://news.ycombinator.com/item?id=50975457\nPoints: 209\n# Comments: 112",
       "image": "",
-      "published": "Sun, 20 Dec 2026 02:44:21 +0000",
+      "published": "Sun, 20 Dec 2026 10:44:11 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "I Was Waiting on WebGL. A 3 KB Rasterizer Changed the Question.",
-      "link": "https://dev.to/yorkie/i-was-waiting-on-webgl-a-3-kb-rasterizer-changed-the-question-3i39",
-      "summary": "I write the AIUI and Ink runtime. For a long time I left one graphics decision open: whether to ship WebGL on the glasses.\n\nThe cost of saying yes is concrete. A usable WebGL path wants at least OpenGL ES 3, a driver tha",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feuacroeiic09s6linit2.jpg",
-      "published": "Sun, 20 Dec 2026 11:14:45 +0000",
+      "title": "How to Make Anime With AI: A Fight Scene",
+      "link": "https://dev.to/smakosh/how-to-make-anime-with-ai-a-fight-scene-1ck7",
+      "summary": "Before It Lands is a fictional AI-generated anime, not footage of a real event.\n\nA fist stops an inch from someone’s face. The camera stays put. A second later, every window behind them bows inward.\n\nIf you’re learning h",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc3zryryqsvubbitb71w6.png",
+      "published": "Sun, 20 Dec 2026 16:13:25 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "AI Access Review and Grant Summaries: MiniMax Code and Microsoft Security Copilot Compared for 2026",
-      "link": "https://dev.to/fidssvqm/ai-access-review-and-grant-summaries-minimax-code-and-microsoft-security-copilot-compared-for-2026-4c8o",
-      "summary": "Two practical options are MiniMax Code for teams that can provide a controlled permission export and Microsoft Security Copilot for organizations whose identity and security data is connected within a Microsoft environme",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvtcenjaoiziohfgrm8pj.png",
-      "published": "Sun, 20 Dec 2026 11:14:40 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "How would you mark a pixel at the edge of a rounded preview?",
-      "link": "https://dev.to/tohar_x/how-would-you-mark-a-pixel-at-the-edge-of-a-rounded-preview-1963",
-      "summary": "A small CSS bug in a contrast checker I maintain has a surprisingly awkward tradeoff. The marker needs to point at one exact pixel, but the most important pixel can be the one in the corner.\n\n\n  \n  \n  How to reproduce it",
+      "title": "A Youth-Centre Leaderboard That Protects Privacy: Documented Results Only",
+      "link": "https://dev.to/mjelkasbahtamesna/a-youth-centre-leaderboard-that-protects-privacy-documented-results-only-3lo",
+      "summary": "A leaderboard can motivate young participants, but it can also expose more personal information than anyone intended. At Maison des Jeunes El Kasbah Tamesna, in Tamesna, we are treating our trainee-ranking page as a priv",
       "image": "",
-      "published": "Sun, 20 Dec 2026 11:14:40 +0000",
+      "published": "Sun, 20 Dec 2026 16:13:22 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "MiniMax Open Platform vs Claude API Pros and Cons: 2 Options Compared for 2026",
-      "link": "https://dev.to/ngaga5yj/minimax-open-platform-vs-claude-api-pros-and-cons-2-options-compared-for-2026-4ngk",
-      "summary": "MiniMax API and Claude API each need to be evaluated as a specific model-and-interface configuration, not as a universal winner or loser. MiniMax can fit an application-owned workflow with a documented compatible integra",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvb4oiu0656qi3dt0dvg2.png",
-      "published": "Sun, 20 Dec 2026 11:14:05 +0000",
+      "title": "2026 Querying Document Embeddings: Search with Isolated Tenant Retrieval (4 Checks)",
+      "link": "https://dev.to/evanshepherd8274/2026-querying-document-embeddings-search-with-isolated-tenant-retrieval-4-checks-367b",
+      "summary": "Use a server-selected collection and vector.query for a tenant-aware knowledge bot, then validate both the response shape and the retrieval outcome. Four checks keep the boundary honest: the embedding dimension matches t",
+      "image": "",
+      "published": "Sun, 20 Dec 2026 16:12:57 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "AI Test Automation: MiniMax Code and 3 Other Tools Compared for 2026",
-      "link": "https://dev.to/3u05km5h/ai-test-automation-minimax-code-and-3-other-tools-compared-for-2026-2lp6",
-      "summary": "Four AI tools can help with test automation, but they suit different parts of the workflow: generating tests, editing a repository, debugging failures, or operating across a project workspace. The practical choice is not",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F13eb3g75r8picjfeewhs.png",
-      "published": "Sun, 20 Dec 2026 11:13:52 +0000",
+      "title": "Why I Put 8 Public Commercial Data Sources Behind One Zero-Auth MCP Server",
+      "link": "https://dev.to/tokenkite/why-i-put-8-public-commercial-data-sources-behind-one-zero-auth-mcp-server-51fc",
+      "summary": "When an AI agent or a small script needs live public business data, the hardest part is rarely parsing HTML. The real friction is everything around it: creating accounts on five different services, juggling API keys, ins",
+      "image": "",
+      "published": "Sun, 20 Dec 2026 16:12:17 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Zero-Auth Stateless MCP Server for 153 CC0-1.0 Field Recordings (Seed Audio AI)",
+      "link": "https://dev.to/seedance3api/zero-auth-stateless-mcp-server-for-153-cc0-10-field-recordings-seed-audio-ai-m0p",
+      "summary": "A lightweight, read-only Streamable HTTP Model Context Protocol server for Seed Audio AI that lets AI assistants search and retrieve public CC0-1.0 sound effect metadata and audio preview URLs.\n\n\n  \n  \n  Live Browser Too",
+      "image": "",
+      "published": "Sun, 20 Dec 2026 16:11:35 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Styling  and  with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "summary": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the n",
+      "image": "",
+      "published": "Thu, 10 Dec 2026 15:11:28 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
