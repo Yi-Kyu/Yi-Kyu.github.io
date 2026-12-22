@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-22T13:03:18.976178Z",
+  "updated": "2026-12-22T22:32:34.720287Z",
   "articles": [
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+      "published": "Tue, 22 Dec 2026 23:12:41 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+      "published": "Tue, 22 Dec 2026 23:01:20 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JF",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
+      "published": "Tue, 22 Dec 2026 20:23:38 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
       "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
@@ -20,74 +47,47 @@
       "category": "cybersecurity"
     },
     {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.\n\nThe flaw is in uhttpd, the web server ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
-      "published": "Tue, 22 Dec 2026 14:21:20 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 20",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
-      "published": "Tue, 22 Dec 2026 13:03:08 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
-      "published": "Tue, 22 Dec 2026 08:09:40 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
       "image": "",
-      "published": "Tue, 22 Dec 2026 07:17:34 -0500",
+      "published": "Tue, 22 Dec 2026 17:32:06 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
       "image": "",
-      "published": "Tue, 22 Dec 2026 06:11:31 -0500",
+      "published": "Tue, 22 Dec 2026 16:25:12 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
       "image": "",
-      "published": "Tue, 22 Dec 2026 05:05:05 -0500",
+      "published": "Tue, 22 Dec 2026 13:50:58 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
       "image": "",
-      "published": "Tue, 22 Dec 2026 04:01:11 -0500",
+      "published": "Tue, 22 Dec 2026 11:32:08 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
       "image": "",
-      "published": "Mon, 21 Dec 2026 18:00:16 -0500",
+      "published": "Tue, 22 Dec 2026 10:36:47 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,48 +137,138 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Ludo rules explained from the first six to the last piece home",
-      "link": "https://dev.to/board_it_b11ff7d58bf863f8/ludo-rules-explained-from-the-first-six-to-the-last-piece-home-92e",
-      "summary": "If you have never sat at a ludo board, the ludo rules can look like a lot. They are not. There is one die, one track and a handful of coloured pieces, plus a few small rules about sixes, captures and the finish. I build ",
+      "title": "Post-Millennium Problems",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+      "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/\nComments URL: https://news.ycombinator.com/item?id=51014113\nPoints: 9\n# Comments: 2",
       "image": "",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "source": "DEV Community",
+      "published": "Tue, 22 Dec 2026 21:39:26 +0000",
+      "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Credit Card Statement as a State Machine: From UNPAID to FULLY_PAID Without Invalid States",
-      "link": "https://dev.to/devanshu_patil/credit-card-statement-as-a-state-machine-from-unpaid-to-fullypaid-without-invalid-states-13ld",
-      "summary": "A credit card statement is not a static PDF; it is a financial state machine that evolves over time:\n\n\nIt is created upon the closing date.\nIt waits for payment during the grace period.\nIt receives partial payments or fu",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffgyhk2qno1rcw93zsyt2.png",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Which server sent this error page? A lookup table for nginx, Apache, Varnish, HAProxy and CDNs",
-      "link": "https://dev.to/webpixie/which-server-sent-this-error-page-a-lookup-table-for-nginx-apache-varnish-haproxy-and-cdns-5308",
-      "summary": "Most production stacks have several layers that can answer a request: a CDN, a load balancer, a cache, a web server, then your app. When something breaks, any of them can send the error page. The status code alone (\"503\"",
+      "title": "The NSF wants to fast-track PhDs",
+      "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
+      "summary": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12\nComments URL: https://news.ycombinator.com/item?id=51014014\nPoints: 25\n# Comments: 2",
       "image": "",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "source": "DEV Community",
+      "published": "Tue, 22 Dec 2026 21:34:35 +0000",
+      "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Dark Mode Login Form HTML CSS: Lavender Night",
-      "link": "https://dev.to/insidethediv/dark-mode-login-form-html-css-lavender-night-246o",
-      "summary": "This is a login page that feels like a calm summer night. A deep blue sky turns violet near the horizon, with a soft pink glow where the sun went down.\n\n\n\n  \n  \n\n\n\n  \n  \n  What it does\n\n\n\nYou can log in with an email and",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fby8vtoh0t5ka5d0iuarx.webp",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Playwright & Selenium XPath vs CSS Selector Cheat Sheet (Stop Writing Flaky Locators)",
-      "link": "https://dev.to/sqaesabbir/playwright-selenium-xpath-vs-css-selector-cheat-sheet-stop-writing-flaky-locators-1i70",
-      "summary": "Nine times out of ten, a \"flaky\" UI test isn't flaky because of Playwright or Selenium — it's flaky because the locator depends on a Tailwind utility class or a div:nth-child(4) path that broke during a harmless UI tweak",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "link": "https://arxiv.org/abs/2612.32595",
+      "summary": "Article URL: https://arxiv.org/abs/2612.32595\nComments URL: https://news.ycombinator.com/item?id=51013783\nPoints: 25\n# Comments: 1",
       "image": "",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "published": "Tue, 22 Dec 2026 21:20:14 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "BookedOS: Community Driven Android E-Ink Experience",
+      "link": "https://bookedos.dev/",
+      "summary": "Article URL: https://bookedos.dev/\nComments URL: https://news.ycombinator.com/item?id=51013634\nPoints: 24\n# Comments: 2",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 21:10:59 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge",
+      "link": "https://github.com/germondai/trawl",
+      "summary": "Article URL: https://github.com/germondai/trawl\nComments URL: https://news.ycombinator.com/item?id=51013633\nPoints: 21\n# Comments: 6",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 21:10:54 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "GraphClawX: An Autonomous Financial Intelligence Agent with a Self-Evolving Knowledge Graph",
+      "link": "https://dev.to/sol_farahmand/graphclawx-an-autonomous-financial-intelligence-agent-with-a-self-evolving-knowledge-graph-1359",
+      "summary": "This is a submission for the OpenClaw Challenge: Round 2.\n\n\n  \n  \n  What it does\n\n\nWhat if an AI agent could not only build its own knowledge graph, but also recognize when its understanding of a domain is incomplete and",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2For7qzl6oz3s8sdo9qtpj.png",
+      "published": "Tue, 22 Dec 2026 22:26:43 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Group Grant Changed? Recompute a Model's Candidate Roster",
+      "link": "https://dev.to/rachelcooper58/group-grant-changed-recompute-a-models-candidate-roster-251e",
+      "summary": "The separate steps that create the gap\n\n\nThe setup guide for self-hosted MonkeyAI treats two operations as separate: adding a member in System → Members / Groups, and granting a team model to a member or group in Resourc",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 22:26:16 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "What Is a Runbook? What Belongs in One, With an Example",
+      "link": "https://dev.to/reliability-eng/what-is-a-runbook-what-belongs-in-one-with-an-example-2egf",
+      "summary": "A runbook is a written, step-by-step procedure for reaching a defined operational outcome. It tells an engineer or an automation agent when the procedure applies, which tools and permissions it needs, what to do, how to ",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 22:26:09 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Group Grant or Member Grant? A Hand-Check for a New Teammate",
+      "link": "https://dev.to/mateoferreira934/group-grant-or-member-grant-a-hand-check-for-a-new-teammate-3lgj",
+      "summary": "When a new teammate cannot see a shared model, the first question is often not “is the model disabled?” but “where was the grant attached?” In a self-hosted MonkeyAI (百智办公) setup, adding a member and granting a team mode",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 22:26:03 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Counting NFL Overtime Games in Python: Did the 2025 Rule Change Work?",
+      "link": "https://dev.to/choruswire/counting-nfl-overtime-games-in-python-did-the-2025-rule-change-work-1ci0",
+      "summary": "In 2025 the NFL changed regular-season overtime so both teams get the ball, even if the first team scores a touchdown. Did it change who wins? You can check with free data and under 30 lines of pandas.\n\n\n  \n  \n  The data",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 22:25:52 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Styling  and  with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
