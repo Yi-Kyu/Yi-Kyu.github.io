@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-24T03:47:55.543760Z",
+  "updated": "2026-12-24T12:51:33.489605Z",
   "articles": [
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog,",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a se",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
+      "published": "Thu, 24 Dec 2026 12:02:03 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
+      "published": "Thu, 24 Dec 2026 11:18:28 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
@@ -11,39 +47,21 @@
       "category": "cybersecurity"
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agen",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530",
-      "source": "The Hacker News",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
-      "published": "Wed, 23 Dec 2026 21:39:00 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
-      "published": "Wed, 23 Dec 2026 21:13:25 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
-      "published": "Wed, 23 Dec 2026 20:59:06 +0530",
-      "source": "The Hacker News",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -70,24 +88,6 @@
       "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
       "image": "",
       "published": "Wed, 23 Dec 2026 13:33:14 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 10:00:10 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,138 +137,93 @@
       "category": "cybersecurity"
     },
     {
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 100\n# Comments: 80",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\nComments URL: https://news.ycombinator.com/item?id=51036267\nPoints: 108\n# Comments: 14",
       "image": "",
-      "published": "Thu, 24 Dec 2026 02:13:48 +0000",
+      "published": "Thu, 24 Dec 2026 11:45:46 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "link": "https://news.ycombinator.com/item?id=51031812",
-      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation. The instance is still b",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\nComments URL: https://news.ycombinator.com/item?id=51036197\nPoints: 139\n# Comments: 4",
       "image": "",
-      "published": "Thu, 24 Dec 2026 01:38:28 +0000",
+      "published": "Thu, 24 Dec 2026 11:35:41 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "link": "https://nissestyrelsen.dk/en/index.html",
-      "summary": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 14\n# Comments: 4",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 169\n# Comments: 112",
       "image": "",
-      "published": "Thu, 24 Dec 2026 00:50:46 +0000",
+      "published": "Thu, 24 Dec 2026 11:33:09 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 288\n# Comments: 173",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "summary": "Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden\nComments URL: https://news.ycombinator.com/item?id=5103613",
       "image": "",
-      "published": "Wed, 23 Dec 2026 23:53:32 +0000",
+      "published": "Thu, 24 Dec 2026 11:28:35 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "link": "https://devin.ai/blog/neon-vs-opus",
-      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 146\n# Comments: 49",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "summary": "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/\nComments URL: https://news.ycombinator.com/item?id=51036098\nPoints: 90\n# Comments: 53",
       "image": "",
-      "published": "Wed, 23 Dec 2026 23:51:07 +0000",
+      "published": "Thu, 24 Dec 2026 11:23:22 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Who gets counted twice in a Hacker News sentiment chart?",
-      "link": "https://dev.to/panditshivam/who-gets-counted-twice-in-a-hacker-news-sentiment-chart-4elj",
-      "summary": "Who gets counted twice in a Hacker News sentiment chart?\n\n\n25 accounts wrote 64 of the 175 comments I counted under Adrian Krebs’s Hacker News post about AI sentiment. The busiest account wrote 6.\n\nThat matters if you’re",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz2eayxlwjp000t3g3k6e.png",
-      "published": "Thu, 24 Dec 2026 03:42:52 +0000",
+      "title": "16 minutes of tests, 281 seconds of CPU",
+      "link": "https://dev.to/pierrelaurentmedori/16-minutes-of-tests-281-seconds-of-cpu-1mb7",
+      "summary": "The test suite of one of our Django services took 16 minutes 51 seconds on my laptop. Over that run, it used 281 seconds of CPU. For the other twelve minutes, it was waiting.\n\nOne afternoon in November I had fixes to shi",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 12:51:24 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Which model made what, and what the archive does not know",
-      "link": "https://dev.to/ansaribilal/which-model-made-what-and-what-the-archive-does-not-know-48l0",
-      "summary": "Every picture page has a model line. I have never counted the whole set of them, so I did, this morning, across all 19,244 rows.\n\n\n  \n  \n  Eleven entries, two of them cover most of it\n\n\nGPT Image 8,383. Not recorded 7,73",
-      "image": "",
-      "published": "Thu, 24 Dec 2026 03:42:43 +0000",
+      "title": "How I built a Windows app for fast window switching that could save 10 hours a month",
+      "link": "https://dev.to/luamoris/how-i-built-a-windows-app-for-fast-window-switching-that-could-save-10-hours-a-month-2jn",
+      "summary": "My name is Iosif, and I'm an independent developer and designer. I'd like to share the story behind my first software product, talk about a problem I regularly encountered while working, and explain the approach I took t",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqeizozq01zlv61besiuf.jpg",
+      "published": "Thu, 24 Dec 2026 12:51:24 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How I turned a Paged Out! PDF into a reading list",
-      "link": "https://dev.to/panditshivam/how-i-turned-a-paged-out-pdf-into-a-reading-list-4g41",
-      "summary": "How I turned a Paged Out! PDF into a reading list\n\n\nI’d have bookmarked the same jobs page 4 times. That’s how often https://calif.io/jobs came up when I pulled the links out of the latest issue of Paged Out!\n\nThe intere",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fos7va4qbghdgotrbj94o.png",
-      "published": "Thu, 24 Dec 2026 03:42:28 +0000",
+      "title": "How BriefCut turns your idea into a handmade video",
+      "link": "https://dev.to/muskan_bandta/how-briefcut-turns-your-idea-into-a-handmade-video-3e01",
+      "summary": "You have something to say. A product launch, a bit of news, an idea you can't stop thinking about. You know it would land better as a short video. What you don't have is a week, an editor, or the patience to learn animat",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzy3lnt3dbb2hmt7ejokz.png",
+      "published": "Thu, 24 Dec 2026 12:50:26 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How to get TikTok profile data and engagement rate with Python",
-      "link": "https://dev.to/xiansheng/how-to-get-tiktok-profile-data-and-engagement-rate-with-python-1fhf",
-      "summary": "When vetting TikTok creators for a sponsorship or benchmarking competitors, follower count alone does not tell you much. On TikTok, an account with 500,000 followers from a viral video two years ago can average 1,500 vie",
-      "image": "",
-      "published": "Thu, 24 Dec 2026 03:41:55 +0000",
+      "title": "Bilingual Zotero and Obsidian Notes Without Broken Links",
+      "link": "https://dev.to/equalangai/bilingual-zotero-and-obsidian-notes-without-broken-links-14ma",
+      "summary": "(Disclosure: Written by the Equalang team, makers of the Equalang Zotero plugin and bilingual document translation tools.)\n\nIf you run an academic personal knowledge management pipeline across Obsidian, Zotero, and Bette",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5qhs9f9mimkm6ezz763k.webp",
+      "published": "Thu, 24 Dec 2026 12:50:22 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Will Netflix flag your VPN exit IP? Check what IP-reputation databases say, from the terminal",
-      "link": "https://dev.to/ricco020/will-netflix-flag-your-vpn-exit-ip-check-what-ip-reputation-databases-say-from-the-terminal-5218",
-      "summary": "You connect your VPN, open Netflix, and get the screen: \"You seem to be using an unblocker or proxy.\" Netflix does not tell you which check failed. In practice, the address Netflix sees has been classified as a datacente",
+      "title": "Measure the Hidden Startup Tax of Your AI Coding Agent: Always-Loaded CLAUDE.md / AGENTS.md Tokens, Caching and Monthly Cost",
+      "link": "https://dev.to/kentsmallt/measure-the-hidden-startup-tax-of-your-ai-coding-agent-always-loaded-claudemd-agentsmd-tokens-3okh",
+      "summary": "Every time an AI coding agent takes a turn, it re-reads its context. Part of that context is fixed: the CLAUDE.md, AGENTS.md, .cursorrules and always-on Cursor rules that live in your repository. If those files have grow",
       "image": "",
-      "published": "Thu, 24 Dec 2026 03:41:40 +0000",
+      "published": "Thu, 24 Dec 2026 12:49:59 +0000",
       "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "What’s !important Newsletter #24",
-      "link": "https://css-tricks.com/newsletter/whats-important-24/",
-      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
-      "image": "",
-      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
-      "image": "",
-      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Styling  and  with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
-      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
