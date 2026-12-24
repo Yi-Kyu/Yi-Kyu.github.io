@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-24T12:51:33.489605Z",
+  "updated": "2026-12-24T22:14:56.760714Z",
   "articles": [
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (A",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -20,30 +47,30 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a se",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
-      "published": "Thu, 24 Dec 2026 12:02:03 +0530",
-      "source": "The Hacker News",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
-      "published": "Thu, 24 Dec 2026 11:18:28 +0530",
-      "source": "The Hacker News",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
-      "published": "Thu, 24 Dec 2026 01:06:16 +0530",
-      "source": "The Hacker News",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -61,33 +88,6 @@
       "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
       "image": "",
       "published": "Thu, 24 Dec 2026 04:49:51 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 15:56:29 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 15:19:22 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "image": "",
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,93 +137,138 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Meta Glasses Banned in the Netherlands",
-      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\nComments URL: https://news.ycombinator.com/item?id=51036267\nPoints: 108\n# Comments: 14",
+      "title": "Tell HN: Merry Christmas",
+      "link": "https://news.ycombinator.com/item?id=51042923",
+      "summary": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it.What a crazy year it has been. Regardless of our individual st",
       "image": "",
-      "published": "Thu, 24 Dec 2026 11:45:46 +0000",
+      "published": "Thu, 24 Dec 2026 21:21:53 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\nComments URL: https://news.ycombinator.com/item?id=51036197\nPoints: 139\n# Comments: 4",
+      "title": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/\nComments URL: https://news.ycombinator.com/item?id=51042528\nPoints: 43\n# Comments: 10",
       "image": "",
-      "published": "Thu, 24 Dec 2026 11:35:41 +0000",
+      "published": "Thu, 24 Dec 2026 20:40:16 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 169\n# Comments: 112",
+      "title": "Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
+      "link": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
+      "summary": "Article URL: https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7\nComments URL: https://news.ycombinator.com/item?id=51042275\nPoints: 33\n# Comments: 11",
       "image": "",
-      "published": "Thu, 24 Dec 2026 11:33:09 +0000",
+      "published": "Thu, 24 Dec 2026 20:18:17 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "summary": "Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden\nComments URL: https://news.ycombinator.com/item?id=5103613",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "summary": "Article URL: https://github.com/openai/codex/issues/70477\nComments URL: https://news.ycombinator.com/item?id=51042083\nPoints: 285\n# Comments: 96",
       "image": "",
-      "published": "Thu, 24 Dec 2026 11:28:35 +0000",
+      "published": "Thu, 24 Dec 2026 20:02:13 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "summary": "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/\nComments URL: https://news.ycombinator.com/item?id=51036098\nPoints: 90\n# Comments: 53",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12\nComments URL: https://news.ycombinator.com/item?id=51041924\nPoints: 91\n# Comments: 7",
       "image": "",
-      "published": "Thu, 24 Dec 2026 11:23:22 +0000",
+      "published": "Thu, 24 Dec 2026 19:48:05 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "16 minutes of tests, 281 seconds of CPU",
-      "link": "https://dev.to/pierrelaurentmedori/16-minutes-of-tests-281-seconds-of-cpu-1mb7",
-      "summary": "The test suite of one of our Django services took 16 minutes 51 seconds on my laptop. Over that run, it used 281 seconds of CPU. For the other twelve minutes, it was waiting.\n\nOne afternoon in November I had fixes to shi",
+      "title": "The three-second loop: making a background clip that does not look like it is repeating",
+      "link": "https://dev.to/cero_notes/the-three-second-loop-making-a-background-clip-that-does-not-look-like-it-is-repeating-487m",
+      "summary": "Most background clips fail for one reason: you can see the loop point. Once you have seen it you cannot unsee it, and the clip is dead. The fix is not a longer clip. It is making the first and last frame agree, and hidin",
       "image": "",
-      "published": "Thu, 24 Dec 2026 12:51:24 +0000",
+      "published": "Thu, 24 Dec 2026 22:09:54 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How I built a Windows app for fast window switching that could save 10 hours a month",
-      "link": "https://dev.to/luamoris/how-i-built-a-windows-app-for-fast-window-switching-that-could-save-10-hours-a-month-2jn",
-      "summary": "My name is Iosif, and I'm an independent developer and designer. I'd like to share the story behind my first software product, talk about a problem I regularly encountered while working, and explain the approach I took t",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqeizozq01zlv61besiuf.jpg",
-      "published": "Thu, 24 Dec 2026 12:51:24 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "How BriefCut turns your idea into a handmade video",
-      "link": "https://dev.to/muskan_bandta/how-briefcut-turns-your-idea-into-a-handmade-video-3e01",
-      "summary": "You have something to say. A product launch, a bit of news, an idea you can't stop thinking about. You know it would land better as a short video. What you don't have is a week, an editor, or the patience to learn animat",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzy3lnt3dbb2hmt7ejokz.png",
-      "published": "Thu, 24 Dec 2026 12:50:26 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Bilingual Zotero and Obsidian Notes Without Broken Links",
-      "link": "https://dev.to/equalangai/bilingual-zotero-and-obsidian-notes-without-broken-links-14ma",
-      "summary": "(Disclosure: Written by the Equalang team, makers of the Equalang Zotero plugin and bilingual document translation tools.)\n\nIf you run an academic personal knowledge management pipeline across Obsidian, Zotero, and Bette",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5qhs9f9mimkm6ezz763k.webp",
-      "published": "Thu, 24 Dec 2026 12:50:22 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Measure the Hidden Startup Tax of Your AI Coding Agent: Always-Loaded CLAUDE.md / AGENTS.md Tokens, Caching and Monthly Cost",
-      "link": "https://dev.to/kentsmallt/measure-the-hidden-startup-tax-of-your-ai-coding-agent-always-loaded-claudemd-agentsmd-tokens-3okh",
-      "summary": "Every time an AI coding agent takes a turn, it re-reads its context. Part of that context is fixed: the CLAUDE.md, AGENTS.md, .cursorrules and always-on Cursor rules that live in your repository. If those files have grow",
+      "title": "An Absent Authorization Object Is Not an Empty Model Grant",
+      "link": "https://dev.to/roronoa_/an-absent-authorization-object-is-not-an-empty-model-grant-2iln",
+      "summary": "An access-review agent can turn a model-permission payload into a tidy row such as “0 groups, 0 members.” That row is valid only when the payload has a present parent object and the documented normalization applies to it",
       "image": "",
-      "published": "Thu, 24 Dec 2026 12:49:59 +0000",
+      "published": "Thu, 24 Dec 2026 22:09:51 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "How goto case decompiles in C#",
+      "link": "https://dev.to/zero_heartbeat_06a3625d7a/how-goto-case-decompiles-in-c-2n5n",
+      "summary": "C inherited one of its most notorious features from its ancestors: switch cases fall through. Forget a break and execution keeps running into the next case. C# refused to copy that. In C#, a non-empty switch section cann",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 22:09:33 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "How generic math decompiles in C#",
+      "link": "https://dev.to/zero_heartbeat_06a3625d7a/how-generic-math-decompiles-in-c-59f6",
+      "summary": "Write the most ordinary line in generic math — a + b, where a and b are of a type parameter T constrained to INumber&lt;T&gt; — and the C# compiler is stuck with a problem it has nowhere else. A + on int or on your own s",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 22:09:31 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "An AI Bill Delta Is Not a Usage Trend: Check Entry Type",
+      "link": "https://dev.to/odd_background_328/an-ai-bill-delta-is-not-a-usage-trend-check-entry-type-1lpf",
+      "summary": "A monthly AI bill total moves, and the first instinct is to filter the billing details to model rows and compare that number with the previous review. The result can be arithmetically exact while describing the filter ra",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 22:09:30 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Styling  and  with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
