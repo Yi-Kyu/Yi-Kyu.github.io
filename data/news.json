@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-25T12:42:48.401901Z",
+  "updated": "2026-12-25T22:13:49.634625Z",
   "articles": [
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patche",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL c",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+      "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
@@ -20,30 +47,12 @@
       "category": "cybersecurity"
     },
     {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\n",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
-      "published": "Fri, 25 Dec 2026 12:23:34 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
-      "published": "Fri, 25 Dec 2026 11:39:38 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in D",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
-      "published": "Fri, 25 Dec 2026 11:16:28 +0530",
-      "source": "The Hacker News",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "image": "",
+      "published": "Fri, 25 Dec 2026 10:21:32 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -79,15 +88,6 @@
       "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
       "image": "",
       "published": "Thu, 24 Dec 2026 05:50:25 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "image": "",
-      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,93 +137,138 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "link": "https://yle.fi/a/74-20264001",
-      "summary": "Article URL: https://yle.fi/a/74-20264001\nComments URL: https://news.ycombinator.com/item?id=51048515\nPoints: 119\n# Comments: 70",
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "link": "https://github.com/ryanseys/zr",
+      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from R",
       "image": "",
-      "published": "Fri, 25 Dec 2026 11:44:04 +0000",
+      "published": "Fri, 25 Dec 2026 21:17:37 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
-      "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the c",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/",
+      "summary": "Article URL: https://aaryan1524.github.io/Visualize/\nComments URL: https://news.ycombinator.com/item?id=51053961\nPoints: 31\n# Comments: 5",
       "image": "",
-      "published": "Fri, 25 Dec 2026 11:34:31 +0000",
+      "published": "Fri, 25 Dec 2026 21:11:10 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "summary": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure\nComments URL: https://news.ycombinator.com/item?id=51046929\nPoints: 0\n# Comments: 0",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "link": "https://heartofthelake.art/",
+      "summary": "Article URL: https://heartofthelake.art/\nComments URL: https://news.ycombinator.com/item?id=51053701\nPoints: 11\n# Comments: 7",
       "image": "",
-      "published": "Fri, 25 Dec 2026 07:01:20 +0000",
+      "published": "Fri, 25 Dec 2026 20:44:57 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "link": "https://regolith-desktop.com/",
-      "summary": "Article URL: https://regolith-desktop.com/\nComments URL: https://news.ycombinator.com/item?id=51046821\nPoints: 54\n# Comments: 27",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "summary": "Article URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 34\n# Comments: 5",
       "image": "",
-      "published": "Fri, 25 Dec 2026 06:44:12 +0000",
+      "published": "Fri, 25 Dec 2026 20:26:59 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Evenlab, a new color space",
-      "link": "https://meetevenlab.vercel.app/",
-      "summary": "Article URL: https://meetevenlab.vercel.app/\nComments URL: https://news.ycombinator.com/item?id=51046539\nPoints: 67\n# Comments: 21",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\nComments URL: https://news.ycombinator.com/item?id=51053272\nPoints: 50\n# Comments: 38",
       "image": "",
-      "published": "Fri, 25 Dec 2026 05:54:30 +0000",
+      "published": "Fri, 25 Dec 2026 20:05:39 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "We record every lesson as an event stream: building a seekable whiteboard replay",
-      "link": "https://dev.to/naizi_online/we-record-every-lesson-as-an-event-stream-building-a-seekable-whiteboard-replay-3ne",
-      "summary": "We record every lesson as an event stream: building a seekable whiteboard replay\n\n\nWhen your product is a voice AI tutor with an interactive whiteboard, \"record the lesson\" sounds easy until you think about what a lesson",
+      "title": "Rejecting Work Before You Parse It: Byte and CPU Budgets at the Edge",
+      "link": "https://dev.to/aieras2026/rejecting-work-before-you-parse-it-byte-and-cpu-budgets-at-the-edge-3lln",
+      "summary": "Most edge cost incidents are not caused by a single expensive operation. They are caused by doing cheap-looking work on inputs that were never bounded: a large body parsed into objects, a deeply nested JSON structure, a ",
       "image": "",
-      "published": "Fri, 25 Dec 2026 12:34:06 +0000",
+      "published": "Fri, 25 Dec 2026 22:04:44 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Users and laws speak different Vietnamese: what fixed retrieval in my Labor Code QA project",
-      "link": "https://dev.to/huvimal/users-and-laws-speak-different-vietnamese-what-fixed-retrieval-in-my-labor-code-qa-project-2o8i",
-      "summary": "\"How many overtime hours am I allowed per month?\"\n\n\nIn Vietnamese, people say tăng ca for overtime. The answer is in Article 107 of Vietnam's Labor Code, but the law never uses that word. It says làm thêm giờ. When I sen",
+      "title": "Claude Code 2.1.354 Adds Sandbox Prompts and a Memory Size Limit",
+      "link": "https://dev.to/raxxostudios/claude-code-21354-adds-sandbox-prompts-and-a-memory-size-limit-50j1",
+      "summary": "Claude Code 2.1.354 shipped December 21 with a new sandbox.filesystem.ask prompt for blocked paths.\nThe same release adds a startup warning once MEMORY.md passes 200 lines or 25KB.\nConnectors that support it can now save",
       "image": "",
-      "published": "Fri, 25 Dec 2026 12:33:59 +0000",
+      "published": "Fri, 25 Dec 2026 22:04:42 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Our AI tutor grades its own homework: visual self-verification of a generated whiteboard",
-      "link": "https://dev.to/naizi_online/our-ai-tutor-grades-its-own-homework-visual-self-verification-of-a-generated-whiteboard-2i5d",
-      "summary": "Here's a failure mode nobody warns you about when you let a language model drive a visual canvas: the model cannot see what it drew. It emits drawing commands — a triangle here, a label there, a graph of arctan(x) — and ",
+      "title": "WireGuard split tunneling: excluding your LAN takes 24 routes and breaks 3 things",
+      "link": "https://dev.to/ricco020/wireguard-split-tunneling-excluding-your-lan-takes-24-routes-and-breaks-3-things-49e8",
+      "summary": "Most WireGuard split tunneling guides stop at \"put the subnets you want in AllowedIPs\". That part is easy. The hard part is the opposite case, which is what most people actually want: send everything through the tunnel e",
       "image": "",
-      "published": "Fri, 25 Dec 2026 12:33:50 +0000",
+      "published": "Fri, 25 Dec 2026 22:04:04 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Do You Really Need a Big GPU to Run an LLM Locally?",
-      "link": "https://dev.to/yorozuyait/do-you-really-need-a-big-gpu-to-run-an-llm-locally-46oh",
-      "summary": "One evening I fell down the local AI rabbit hole: how do you actually run a large language model on your own PC?\n\nCloud AI services are convenient. Open a browser and you're in — no need to own a powerful GPU.\n\nBut there",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8sd6sm5at5vtvqz52aij.png",
-      "published": "Fri, 25 Dec 2026 12:33:44 +0000",
+      "title": "The Handover Card: A One-Page README That Travels With Each Cloud Phone and Stops a Helper From Opening the Wrong Shop",
+      "link": "https://dev.to/growthmktg/the-handover-card-a-one-page-readme-that-travels-with-each-cloud-phone-and-stops-a-helper-from-4o31",
+      "summary": "My helper Ella covers whichever shop is busiest that morning. In the early months I handed her a laptop, a password book and a short list of shops. That worked until the day she answered a ceramics buyer with the kitchen",
+      "image": "",
+      "published": "Fri, 25 Dec 2026 22:02:49 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Come evitare che sessioni parallele di Claude Code si pestino i piedi con osFoundry",
-      "link": "https://dev.to/bbt-it/come-evitare-che-sessioni-parallele-di-claude-code-si-pestino-i-piedi-con-osfoundry-5a9f",
-      "summary": "Alla fine, tre sessioni di Claude Code girano affiancate in tre git worktree dello stesso repo, e ognuna compare in osFoundry come un agente a sé con il proprio handle. Prima di iniziare un task, una sessione scrive repo",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkeqo3koc9f322kxk0dnd.jpg",
-      "published": "Fri, 25 Dec 2026 12:33:30 +0000",
+      "title": "Extracting Direct Pinterest Video MP4 and HLS URLs in TypeScript (Node 22+)",
+      "link": "https://dev.to/pinindirici/extracting-direct-pinterest-video-mp4-and-hls-urls-in-typescript-node-22-51f",
+      "summary": "Pinterest share links (pin.it) redirect to a full pin URL, and the pin page embeds its media metadata as JSON inside the HTML. The MIT-licensed pinterest-video-extractor wraps this into a small, dependency-free TypeScrip",
+      "image": "",
+      "published": "Fri, 25 Dec 2026 22:02:41 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Styling  and  with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
