@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:59:30.912842Z",
+  "updated": "2026-12-26T17:17:47.257223Z",
   "articles": [
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -47,6 +47,33 @@
       "category": "cybersecurity"
     },
     {
+      "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "image": "",
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency wi",
+      "image": "",
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [..",
+      "image": "",
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
@@ -61,33 +88,6 @@
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       "image": "",
       "published": "Thu, 24 Dec 2026 15:35:45 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "image": "",
-      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "image": "",
-      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "image": "",
-      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "London's facial recognition cameras blur the lines between security and privacy",
-      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\nComments URL: https://news.ycombinator.com/item?id=51059804\nPoints: 20\n# Comments: 2",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\nComments URL: https://news.ycombinator.com/item?id=51062875\nPoints: 103\n# Comments: 36",
       "image": "",
-      "published": "Sat, 26 Dec 2026 11:10:31 +0000",
+      "published": "Sat, 26 Dec 2026 16:19:19 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "summary": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!Would anyone recommend another solution?\n\nComments URL: https://news.ycombinator.com/item?id=51059526\nPoints: 25\n# Comments: 4",
+      "title": "Global Blackboard service outage due to security incident",
+      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq\nComments URL: https://news.ycombinator.com/item?id=51062716\nPoints: 21\n# Comments: 6",
       "image": "",
-      "published": "Sat, 26 Dec 2026 10:26:18 +0000",
+      "published": "Sat, 26 Dec 2026 16:09:16 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
-      "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0\nComments URL: https://news.ycombinator.com/item?id=51058253\nPoints: 32\n# Comments: 0",
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 154\n# Comments: 47",
       "image": "",
-      "published": "Sat, 26 Dec 2026 07:02:46 +0000",
+      "published": "Sat, 26 Dec 2026 15:33:02 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Happy Eyeballs v3 in Firefox",
-      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00\nComments URL: https://news.ycombinator.com/item?id=51058181\nPoints: 78\n# Comments: 39",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "link": "https://github.com/CyberTofue/Superintelligence-1",
+      "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1\nComments URL: https://news.ycombinator.com/item?id=51062125\nPoints: 113\n# Comments: 78",
       "image": "",
-      "published": "Sat, 26 Dec 2026 06:49:32 +0000",
+      "published": "Sat, 26 Dec 2026 15:29:30 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Bookworm is a 3D PDF reader",
-      "link": "https://github.com/resarytrew/bookworm",
-      "summary": "Article URL: https://github.com/resarytrew/bookworm\nComments URL: https://news.ycombinator.com/item?id=51058093\nPoints: 36\n# Comments: 8",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\nComments URL: https://news.ycombinator.com/item?id=51062008\nPoints: 158\n# Comments: 74",
       "image": "",
-      "published": "Sat, 26 Dec 2026 06:32:15 +0000",
+      "published": "Sat, 26 Dec 2026 15:20:23 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Restricting Argo CD tokenRef to scm-creds Secrets",
-      "link": "https://dev.to/alexanderthornbury/restricting-argo-cd-tokenref-to-scm-creds-secrets-3dlg",
-      "summary": "Restricting Argo CD tokenRef to scm-creds Secrets\n\n\nCVE-2026-159580 exposed a mismatch between the credentials an ApplicationSet author needed and the Secrets the controller was willing to read. Argo CD's later tokenRef ",
+      "title": "Two hours to dispute, says the help page. In December, two thirds of Polymarket’s answers had less",
+      "link": "https://dev.to/criestefani/two-hours-to-dispute-says-the-help-page-in-december-two-thirds-of-polymarkets-answers-had-less-k0l",
+      "summary": "Summary\n\n\n\nPolymarket’s help page and documentation say anyone has 2 hours to challenge a proposed answer. Of the 500,735 answers proposed from 1 to 24 December 2026, 67% had less. For 42% it was 10 or 15 minutes.\nThe ti",
       "image": "",
-      "published": "Sat, 26 Dec 2026 11:52:11 +0000",
+      "published": "Sat, 26 Dec 2026 17:12:36 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "3 Ways to Build a 3D Website in 2026: Spline, Vectary, Coderblock, Motion3D & Hand-Coded Three.js",
-      "link": "https://dev.to/motion3ddev/3-ways-to-build-a-3d-website-in-2026-spline-vectary-coderblock-motion3d-hand-coded-threejs-3caf",
-      "summary": "Direct answer: Building a production 3D website in 2026 falls into three distinct engineering paths—visual 3D scene editors (Spline, Vectary), browser AI 3D website builders (Coderblock, Motion3D at motion3d.dev), and ha",
+      "title": "I Built a Simple Note-Taking App That Keeps Your Thoughts Private",
+      "link": "https://dev.to/mahmudumar/i-built-a-simple-note-taking-app-that-keeps-your-thoughts-private-51mk",
+      "summary": "Thought Book Is Growing, and I'd Love to Build It With Other Developers\n\n\nI'm building Thought Book (Bobsi Mo Thought Book, or BMTB), and I want to make room for other developers to be part of its growth.\n\nThought Book i",
       "image": "",
-      "published": "Sat, 26 Dec 2026 11:51:49 +0000",
+      "published": "Sat, 26 Dec 2026 17:12:35 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "RMT is not a byte pipe: what the ESP32 transceiver docs make you encode yourself",
-      "link": "https://dev.to/mosalah_iot/rmt-is-not-a-byte-pipe-what-the-esp32-transceiver-docs-make-you-encode-yourself-1m6j",
-      "summary": "The RMT peripheral starts its documentation with a confession that most drivers never make: it cannot transmit raw bytes. SPI and I2C take buffers and handle the framing. RMT takes symbols, and the hardware does not buil",
-      "image": "",
-      "published": "Sat, 26 Dec 2026 11:51:20 +0000",
+      "title": "How Much Does a Gallon Weigh?\" Is a Trick Question — Building a Converter That Admits It",
+      "link": "https://dev.to/asif_fareed/how-much-does-a-gallon-weigh-is-a-trick-question-building-a-converter-that-admits-it-1jon",
+      "summary": "Every unit converter starts the same way: a lookup table of conversion factors. Miles to kilometers, multiply by 1.609. Kilograms to pounds, multiply by 2.205. Then someone asks for gallons to pounds, and the lookup tabl",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqyu1vudmgbg7fy9k2vx3.jpg",
+      "published": "Sat, 26 Dec 2026 17:12:30 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Stop Paying $29/mo for Shopify Bundle Apps: A 35-Line Native Liquid \"Buy 2 Save 10%\" Snippet",
-      "link": "https://dev.to/nimbelora/stop-paying-29mo-for-shopify-bundle-apps-a-35-line-native-liquid-buy-2-save-10-snippet-9ek",
-      "summary": "When I audited 69 live Shopify product pages this week, 85.9% of stores had no multi-unit or bundle option above the Add to Cart button.\n\nThe handful of stores that did offer \"Buy 2, Save 10%\" almost always paid $19 to $",
+      "title": "How to Build Crisp 9-Slice Pixel Art UI Panels in Godot 4 & Unity 6",
+      "link": "https://dev.to/ashraf_badawy/how-to-build-crisp-9-slice-pixel-art-ui-panels-in-godot-4-unity-6-l34",
+      "summary": "Blurry edges and stretched corners ruin pixel art UI fast. With 9-slice scaling, one compact 48x48 sprite can power every dialogue box, inventory window, and HUD panel in your game without losing pixel sharpness.\n\n\n  \n  ",
       "image": "",
-      "published": "Sat, 26 Dec 2026 11:50:45 +0000",
+      "published": "Sat, 26 Dec 2026 17:12:29 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Your YouTube Thumbnail Test Has No Winner? Generate a Title/Thumbnail Matrix and Decide by Watch Time With Python — Full Code",
-      "link": "https://dev.to/zsjd666/your-youtube-thumbnail-test-has-no-winner-generate-a-titlethumbnail-matrix-and-decide-by-watch-1flp",
-      "summary": "You uploaded three thumbnails, waited two weeks, and the test ended with no winner. The video may be fine — the test was probably undecidable from the start.\n\nDisclosure: AI assisted with drafting this article and code; ",
+      "title": "TiryBit: A Lightweight Internet Speed Meter for Windows That Lives Next to Your Clock",
+      "link": "https://dev.to/make-with-rs/tirybit-a-lightweight-internet-speed-meter-for-windows-that-lives-next-to-your-clock-412p",
+      "summary": "Have you ever wanted to monitor your internet speed on Windows without keeping another window open on your desktop?\n\nWindows 10 and Windows 11 provide several ways to check network activity, but they do not offer a simpl",
       "image": "",
-      "published": "Sat, 26 Dec 2026 11:50:20 +0000",
+      "published": "Sat, 26 Dec 2026 17:12:13 +0000",
       "source": "DEV Community",
       "category": "development"
     }
