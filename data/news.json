@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-26T03:29:49.059390Z",
+  "updated": "2026-12-26T11:59:30.912842Z",
   "articles": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, whi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to A",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+      "published": "Sat, 26 Dec 2026 12:16:11 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -25,24 +43,6 @@
       "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patche",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
       "published": "Fri, 25 Dec 2026 22:49:21 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL c",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
-      "published": "Fri, 25 Dec 2026 21:23:47 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
-      "published": "Fri, 25 Dec 2026 15:31:01 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
@@ -137,138 +137,93 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 53\n# Comments: 54",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\nComments URL: https://news.ycombinator.com/item?id=51059804\nPoints: 20\n# Comments: 2",
       "image": "",
-      "published": "Sat, 26 Dec 2026 01:55:21 +0000",
+      "published": "Sat, 26 Dec 2026 11:10:31 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\nComments URL: https://news.ycombinator.com/item?id=51056331\nPoints: 3\n# Comments: 0",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!Would anyone recommend another solution?\n\nComments URL: https://news.ycombinator.com/item?id=51059526\nPoints: 25\n# Comments: 4",
       "image": "",
-      "published": "Sat, 26 Dec 2026 01:53:14 +0000",
+      "published": "Sat, 26 Dec 2026 10:26:18 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
-      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\nComments URL: https://news.ycombinator.com/item?id=51055742\nPoints: 13\n# Comments: 4",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0\nComments URL: https://news.ycombinator.com/item?id=51058253\nPoints: 32\n# Comments: 0",
       "image": "",
-      "published": "Sat, 26 Dec 2026 00:39:14 +0000",
+      "published": "Sat, 26 Dec 2026 07:02:46 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Dolphin Progress Release 2612",
-      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 60\n# Comments: 14",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00\nComments URL: https://news.ycombinator.com/item?id=51058181\nPoints: 78\n# Comments: 39",
       "image": "",
-      "published": "Sat, 26 Dec 2026 00:37:41 +0000",
+      "published": "Sat, 26 Dec 2026 06:49:32 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Bash is the only tool a coding agent needs",
-      "link": "https://ytimesy.com/blog/bash-only",
-      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 76\n# Comments: 69",
+      "title": "Bookworm is a 3D PDF reader",
+      "link": "https://github.com/resarytrew/bookworm",
+      "summary": "Article URL: https://github.com/resarytrew/bookworm\nComments URL: https://news.ycombinator.com/item?id=51058093\nPoints: 36\n# Comments: 8",
       "image": "",
-      "published": "Sat, 26 Dec 2026 00:25:10 +0000",
+      "published": "Sat, 26 Dec 2026 06:32:15 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "I built a free in-browser prototype where a US owner and their accountant share one tax workspace",
-      "link": "https://dev.to/wilson_jesus/i-built-a-free-in-browser-prototype-where-a-us-owner-and-their-accountant-share-one-tax-workspace-5fee",
-      "summary": "I'm Wilson, the maker of CINF CODE US — a free, open prototype.\n\n\n  \n  \n  The problem\n\n\nA US small business owner runs their numbers alone all year. Then tax time comes and their CPA, bookkeeper, Enrolled Agent or tax pr",
+      "title": "Restricting Argo CD tokenRef to scm-creds Secrets",
+      "link": "https://dev.to/alexanderthornbury/restricting-argo-cd-tokenref-to-scm-creds-secrets-3dlg",
+      "summary": "Restricting Argo CD tokenRef to scm-creds Secrets\n\n\nCVE-2026-159580 exposed a mismatch between the credentials an ApplicationSet author needed and the Secrets the controller was willing to read. Argo CD's later tokenRef ",
       "image": "",
-      "published": "Sat, 26 Dec 2026 03:29:04 +0000",
+      "published": "Sat, 26 Dec 2026 11:52:11 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "We Timed vLLM on 5 Rented Cloud GPUs (95 Runs): Where the KV-Cache Cliff Breaks Consumer Cards",
-      "link": "https://dev.to/fastgpu/we-timed-vllm-on-5-rented-cloud-gpus-95-runs-where-the-kv-cache-cliff-breaks-consumer-cards-2359",
-      "summary": "Every GPU benchmark chart on the internet mixes engines, prompt lengths, quantization builds, and concurrency levels. When you are picking a cloud GPU to serve an open-weight LLM in production, two questions actually dec",
+      "title": "3 Ways to Build a 3D Website in 2026: Spline, Vectary, Coderblock, Motion3D & Hand-Coded Three.js",
+      "link": "https://dev.to/motion3ddev/3-ways-to-build-a-3d-website-in-2026-spline-vectary-coderblock-motion3d-hand-coded-threejs-3caf",
+      "summary": "Direct answer: Building a production 3D website in 2026 falls into three distinct engineering paths—visual 3D scene editors (Spline, Vectary), browser AI 3D website builders (Coderblock, Motion3D at motion3d.dev), and ha",
       "image": "",
-      "published": "Sat, 26 Dec 2026 03:28:29 +0000",
+      "published": "Sat, 26 Dec 2026 11:51:49 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Can't use Azure Artifact Signing in your country? How to sign your Windows app",
-      "link": "https://dev.to/wl282156268/cant-use-azure-artifact-signing-in-your-country-how-to-sign-your-windows-app-ke8",
-      "summary": "",
+      "title": "RMT is not a byte pipe: what the ESP32 transceiver docs make you encode yourself",
+      "link": "https://dev.to/mosalah_iot/rmt-is-not-a-byte-pipe-what-the-esp32-transceiver-docs-make-you-encode-yourself-1m6j",
+      "summary": "The RMT peripheral starts its documentation with a confession that most drivers never make: it cannot transmit raw bytes. SPI and I2C take buffers and handle the framing. RMT takes symbols, and the hardware does not buil",
       "image": "",
-      "published": "Sat, 26 Dec 2026 03:27:35 +0000",
+      "published": "Sat, 26 Dec 2026 11:51:20 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "MLOps and Deployment — Ch.08: Practical MLOps Projects [EN]",
-      "link": "https://dev.to/richard_minsoogo/mlops-and-deployment-ch08-practical-mlops-projects-en-pg3",
-      "summary": "STATERA Library · Series 01 · Volume 14 · Chapter 08 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/0",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F39zwc6u0089cbnzlnib1.png",
-      "published": "Sat, 26 Dec 2026 03:27:00 +0000",
+      "title": "Stop Paying $29/mo for Shopify Bundle Apps: A 35-Line Native Liquid \"Buy 2 Save 10%\" Snippet",
+      "link": "https://dev.to/nimbelora/stop-paying-29mo-for-shopify-bundle-apps-a-35-line-native-liquid-buy-2-save-10-snippet-9ek",
+      "summary": "When I audited 69 live Shopify product pages this week, 85.9% of stores had no multi-unit or bundle option above the Add to Cart button.\n\nThe handful of stores that did offer \"Buy 2, Save 10%\" almost always paid $19 to $",
+      "image": "",
+      "published": "Sat, 26 Dec 2026 11:50:45 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Claude 3D Builds Beta: Describe an Object, Simulate It, Then Print It",
-      "link": "https://dev.to/dikzma/claude-3d-builds-beta-describe-an-object-simulate-it-then-print-it-18fg",
-      "summary": "Claude 3D Builds beta turns a plain description into a 3D model you can change, test in a simulation, and export for a 3D printer. Anthropic launched it on December 21, 2026 as a new type of artifact, available in beta o",
+      "title": "Your YouTube Thumbnail Test Has No Winner? Generate a Title/Thumbnail Matrix and Decide by Watch Time With Python — Full Code",
+      "link": "https://dev.to/zsjd666/your-youtube-thumbnail-test-has-no-winner-generate-a-titlethumbnail-matrix-and-decide-by-watch-1flp",
+      "summary": "You uploaded three thumbnails, waited two weeks, and the test ended with no winner. The video may be fine — the test was probably undecidable from the start.\n\nDisclosure: AI assisted with drafting this article and code; ",
       "image": "",
-      "published": "Sat, 26 Dec 2026 03:26:58 +0000",
+      "published": "Sat, 26 Dec 2026 11:50:20 +0000",
       "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "What’s !important Newsletter #24",
-      "link": "https://css-tricks.com/newsletter/whats-important-24/",
-      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
-      "image": "",
-      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
-      "image": "",
-      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Styling  and  with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
-      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
