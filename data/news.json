@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:11:28.408332Z",
+  "updated": "2026-12-27T21:37:02.554103Z",
   "articles": [
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -47,6 +47,24 @@
       "category": "cybersecurity"
     },
     {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "image": "",
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "image": "",
+      "published": "Sun, 27 Dec 2026 10:37:46 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
@@ -70,24 +88,6 @@
       "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [..",
       "image": "",
       "published": "Sat, 26 Dec 2026 09:31:40 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "image": "",
-      "published": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "image": "",
-      "published": "Thu, 24 Dec 2026 15:35:45 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "summary": "Article URL: https://eprint.iacr.org/2026/3595\nComments URL: https://news.ycombinator.com/item?id=51072633\nPoints: 55\n# Comments: 11",
+      "title": "The smallest MNIST classifier (95% in 154 bytes, weights included)",
+      "link": "https://twitter.com/MilesCranmer/status/2137236204248764563",
+      "summary": "Article URL: https://twitter.com/MilesCranmer/status/2137236204248764563\nComments URL: https://news.ycombinator.com/item?id=51077889\nPoints: 15\n# Comments: 2",
       "image": "",
-      "published": "Sun, 27 Dec 2026 11:10:56 +0000",
+      "published": "Sun, 27 Dec 2026 20:32:02 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/\nComments URL: https://news.ycombinator.com/item?id=51072336\nPoints: 72\n# Comments: 22",
+      "title": "The anime girl blocking bots from websites",
+      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites\nComments URL: https://news.ycombinator.com/item?id=51077295\nPoints: 52\n# Comments: 62",
       "image": "",
-      "published": "Sun, 27 Dec 2026 10:13:54 +0000",
+      "published": "Sun, 27 Dec 2026 19:34:00 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275\nComments URL: https://news.ycombinator.com/item?id=51072023\nPoints: 128\n# Comments: 76",
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\nComments URL: https://news.ycombinator.com/item?id=51077249\nPoints: 75\n# Comments: 23",
       "image": "",
-      "published": "Sun, 27 Dec 2026 09:16:39 +0000",
+      "published": "Sun, 27 Dec 2026 19:28:49 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Dav1d 1.6.0 Concorde",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/\nComments URL: https://news.ycombinator.com/item?id=51071146\nPoints: 151\n# Comments: 31",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/\nComments URL: https://news.ycombinator.com/item?id=51076992\nPoints: 9\n# Comments: 1",
       "image": "",
-      "published": "Sun, 27 Dec 2026 06:48:48 +0000",
+      "published": "Sun, 27 Dec 2026 19:02:55 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Stryker – What is mutation testing?",
-      "link": "https://stryker-mutator.io/docs/",
-      "summary": "Article URL: https://stryker-mutator.io/docs/\nComments URL: https://news.ycombinator.com/item?id=51071138\nPoints: 54\n# Comments: 30",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm\nComments URL: https://news.ycombinator.com/item?id=51076855\nPoints: 128\n# Comments: 46",
       "image": "",
-      "published": "Sun, 27 Dec 2026 06:47:44 +0000",
+      "published": "Sun, 27 Dec 2026 18:46:34 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "How Do You Implement API Schema Versioning and Deprecation Headers (RFC 8594) in FastAPI ?",
-      "link": "https://dev.to/soneboost/how-do-you-implement-api-schema-versioning-and-deprecation-headers-rfc-8594-in-fastapi--48ep",
-      "summary": "When scaling an API-first reseller platform or SaaS backend, evolving your data models and endpoint contracts without breaking existing client integrations is one of the toughest engineering challenges. If you introduce ",
+      "title": "How to check a WooCommerce bulk edit when the row counts look wrong",
+      "link": "https://dev.to/mehdijabin/how-to-check-a-woocommerce-bulk-edit-when-the-row-counts-look-wrong-58fb",
+      "summary": "Suppose a merchant sends you 40 SKUs and asks you to set each regular price to $35. Your preview says 38 prices will change. Before widening the filter, find out what happened to the other two. They might already be $35.",
       "image": "",
-      "published": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "published": "Sun, 27 Dec 2026 21:31:22 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "ClickHouse/ch-go: the cancel packet that started with 00",
-      "link": "https://dev.to/joshbarros/clickhousech-go-the-cancel-packet-that-started-with-00-2fe9",
-      "summary": "Client.cancelQuery allocated make([]byte, 1) before encoding ClientCodeCancel. ClientCode.Encode appends with PutByte, so the buffer already contained a zero byte. The client sent 00 03 instead of 03.\n\nThis is one of the",
+      "title": "What your on-call person sees when a page breaks but the server says 200",
+      "link": "https://dev.to/eli_12happy/what-your-on-call-person-sees-when-a-page-breaks-but-the-server-says-200-62h",
+      "summary": "It's 3 a.m. A deploy went out at midnight. The product page now loads without its \"Add to cart\" button. The server answers 200 OK, the uptime check is green, and nobody gets paged. The first alert is a customer email aft",
       "image": "",
-      "published": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "published": "Sun, 27 Dec 2026 21:31:01 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "A webhook handler for retries and duplicate deliveries",
-      "link": "https://dev.to/aeza__net/a-webhook-handler-for-retries-and-duplicate-deliveries-4ek4",
-      "summary": "A customer pays for a course and can already open the first lesson. On the payment provider's dashboard, the webhook delivery shows up as failed. The connection dropped after your app granted access but before the provid",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9puuebosy2i1rkf7q69a.png",
-      "published": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "Top 10 noteworthy Java errors in 2026",
-      "link": "https://dev.to/pvsdev/top-10-noteworthy-java-errors-in-2026-4kcb",
-      "summary": "As the year comes to a close, it's time to take stock. In 2026, we kept developing our Java analyzer, explored open-source projects, and shared our discoveries on the blog. In this article, we've collected the top 10 mos",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqpfnpahkmvmcm4ec00v0.png",
-      "published": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "BakeMate🍪: I built a baking app you can control with a wink",
-      "link": "https://dev.to/nupoorshetye/bakemate-i-built-a-baking-app-you-can-control-with-a-wink-491i",
-      "summary": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two\n\n\n  \n  \n  What I Built\n\n\nI enjoy baking in my free time and love trying out new recipes I come across on the internet. However, there's one littl",
+      "title": "Cross-Encoder Reranking in RAG: What the Second Model Actually Does",
+      "link": "https://dev.to/no_by/cross-encoder-reranking-in-rag-what-the-second-model-actually-does-3omb",
+      "summary": "A bi-encoder retrieves 50 chunks fast; a cross-encoder reads the query and each chunk together and re-scores them. Here is why that two-stage design works.\n\n\n\n  \n  \n  Why RAG retrieval runs in two stages\n\n\nRetrieval-augm",
       "image": "",
-      "published": "Sun, 27 Dec 2026 11:57:15 +0000",
+      "published": "Sun, 27 Dec 2026 21:30:50 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "Introducing Flisk: We Launched 5 Products for Developers, AI Agents, and the Open-Source Community",
+      "link": "https://dev.to/flisk/introducing-flisk-we-launched-5-products-for-developers-ai-agents-and-the-open-source-community-476p",
+      "summary": "Five launches. Five different problems. One goal: make building, shipping, and managing software easier.\n\nToday, we're introducing five products we've launched as part of the Flisk ecosystem.\n\nFrom running AI-generated a",
+      "image": "",
+      "published": "Sun, 27 Dec 2026 21:30:37 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "1 Timestamp at Byte 29 Wipes Out 90% of Your LLM Prompt Cache (Interactive Diff)",
+      "link": "https://dev.to/bytetobill/1-timestamp-at-byte-29-wipes-out-90-of-your-llm-prompt-cache-interactive-diff-3456",
+      "summary": "Inject a single ISO timestamp on line 1 of an agent's system prompt, and watch what happens across a 6-turn session with a 4,096-token static policy block:\n\n\n\nTurn 0: Current time: 2026-04-12T10:00:15Z\\nSYSTEM_POLICY_AND",
+      "image": "",
+      "published": "Sun, 27 Dec 2026 21:30:24 +0000",
       "source": "DEV Community",
       "category": "development"
     },
