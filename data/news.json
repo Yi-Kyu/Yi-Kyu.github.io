@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-30T13:14:29.710961Z",
+  "updated": "2026-12-30T23:02:18.739216Z",
   "articles": [
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on Decem",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+      "published": "Wed, 30 Dec 2026 20:48:58 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-sev",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+      "published": "Wed, 30 Dec 2026 20:37:26 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -29,21 +47,39 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
-      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
-      "source": "The Hacker News",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 17:47:28 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which to",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg",
-      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
-      "source": "The Hacker News",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 11:31:42 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 10:26:18 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 08:58:29 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -52,42 +88,6 @@
       "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
       "image": "",
       "published": "Wed, 30 Dec 2026 08:10:18 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 07:51:52 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 04:16:32 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly ",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 03:14:11 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 15:36:45 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,138 +137,48 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/\nComments URL: https://news.ycombinator.com/item?id=51117176\nPoints: 93\n# Comments: 61",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 10:37:45 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "link": "https://arxiv.org/abs/2612.42643",
-      "summary": "Article URL: https://arxiv.org/abs/2612.42643\nComments URL: https://news.ycombinator.com/item?id=51115843\nPoints: 99\n# Comments: 36",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 07:55:12 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
-      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/\nComments URL: https://news.ycombinator.com/item?id=51115249\nPoints: 158\n# Comments: 62",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 06:35:19 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
-      "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-      "summary": "Article URL: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/\nComments URL: https://news.ycombinator.com/item?id=51114644\nPoints: 69\n# Comments: 31",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 05:06:33 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 720\n# Comments: 293",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 04:39:27 +0000",
-      "source": "Hacker News: Front Page",
-      "category": "development"
-    },
-    {
-      "title": "ConfusedTCP (CVE-2026-157840): 14 Years of Dual-Stack Linux Kernels Open to Remote Panic",
-      "link": "https://dev.to/mmontuori/confusedtcp-cve-2026-157840-14-years-of-dual-stack-linux-kernels-open-to-remote-panic-1fi5",
-      "summary": "Originally published on pipeawk.com.\n\nIf you run dual-stack Linux servers on an LTS kernel, there is no vendor kernel update to install today. On December 29, 2026, security researcher Juan Agustin Niccolini disclosed Co",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 13:11:55 +0000",
+      "title": "I built a VLC-powered video player for Android TV that survives bad networks",
+      "link": "https://dev.to/fabian7593/i-built-a-vlc-powered-video-player-for-android-tv-that-survives-bad-networks-400d",
+      "summary": "Playing a video on Android TV sounds easy until you do it for real: remote-control focus, network drops in the middle of a movie, old TVs that can't keep up, AC3 audio the TV won't play, and two different kinds of Spanis",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpniq84ww4z048lj4evol.jpg",
+      "published": "Wed, 30 Dec 2026 22:59:24 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How to Plan Your Day in Time Blocks and Compare It With What Really Happened (A Solo Developer's Checklist for Time-Blocking Planners)",
-      "link": "https://dev.to/boogios/how-to-plan-your-day-in-time-blocks-and-compare-it-with-what-really-happened-a-solo-developers-131",
-      "summary": "Six questions to ask before you pick a time-block planner, plus an honest look at what my own app DayBlocks does and does not do.\n\nThe best time-block planner puts the planned day and the real day on the same timeline: t",
+      "title": "How to List Email Delivery Events for Customer Notification State — Marketplace Polling",
+      "link": "https://dev.to/ephraimpierce7934/how-to-list-email-delivery-events-for-customer-notification-state-marketplace-polling-19lo",
+      "summary": "Short answer: keep the password-reset decision in your marketplace backend, record the Infrai message ID when the email is accepted, and poll GET /v1/email/event/list with that ID. Treat items, count, and next_cursor as ",
       "image": "",
-      "published": "Wed, 30 Dec 2026 13:11:49 +0000",
+      "published": "Wed, 30 Dec 2026 22:58:48 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "An AI Website Kit for Small Businesses and Local Shops, Made by a Working Web Designer",
-      "link": "https://dev.to/nyaco_ai/an-ai-website-kit-for-small-businesses-and-local-shops-made-by-a-working-web-designer-2hbo",
-      "summary": "Autopilot Site Kit: what it is, how it works, and what it won't do.\n\nThe ideas and experiences here are mine. I wrote them down in Japanese, and the English was written with AI help.\n\nI build websites for small businesse",
+      "title": "Creating an Interactive 3D Sci-Fi Movie Trilogy in the Browser with Three.js and Web Speech",
+      "link": "https://dev.to/ayman_yousef/creating-an-interactive-3d-sci-fi-movie-trilogy-in-the-browser-with-threejs-and-web-speech-49ke",
+      "summary": "Hosting heavy video files for animated stories can quickly eat up bandwidth and storage. To experiment with lightweight browser-based storytelling, I built Horizon Seekers 3D—an interactive 3-part sci-fi action and myste",
       "image": "",
-      "published": "Wed, 30 Dec 2026 13:11:39 +0000",
+      "published": "Wed, 30 Dec 2026 22:57:35 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Our \"24 hour\" price charts showed the last 2.4 hours. The test agreed with the bug",
-      "link": "https://dev.to/agoreum/our-24-hour-price-charts-showed-the-last-24-hours-the-test-agreed-with-the-bug-4eh9",
-      "summary": "We sell a small tool that charts a token's price on Base. You ask for 24 hours and you get 25 samples, one an hour. On December 27 we found that our \"24 hours\" were the last 2.4.\n\nIf you have code that counts blocks to g",
+      "title": "Interfețe accesibile de comparare a prețurilor",
+      "link": "https://dev.to/plingoweb/interfete-accesibile-de-comparare-a-preturilor-4bha",
+      "summary": "O pagină de comparație are deseori coloane sortabile, filtre și detalii extensibile. Fiecare interacțiune are nevoie de un nume accesibil și o ordine predictibilă a focusului.\n\n\n\n&lt;table&gt;\n  &lt;caption&gt;Observed e",
       "image": "",
-      "published": "Wed, 30 Dec 2026 13:11:35 +0000",
+      "published": "Wed, 30 Dec 2026 22:57:04 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "November 2026 data breaches: 16.6 million accounts added to Have I Been Pwned, including 137,535 Decathlon customers",
-      "link": "https://dev.to/lelabtechnique/november-2026-data-breaches-166-million-accounts-added-to-have-i-been-pwned-including-137535-1jia",
-      "summary": "This article was first published in French: Fuites de données de novembre 2026 : 16,6 millions de comptes ajoutés à Have I Been Pwned, dont 137 535 clients de Decathlon.\n\nIn November 2026, Have I Been Pwned, the public c",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fni0nqe796u20fdx1pfc5.webp",
-      "published": "Wed, 30 Dec 2026 13:11:18 +0000",
+      "title": "A newer Claude Desktop may still contain the hidden device-check file",
+      "link": "https://dev.to/galascribe/a-newer-claude-desktop-may-still-contain-the-hidden-device-check-file-38k1",
+      "summary": "Claude Desktop carried a hidden test that could note your computer's serial numbers and whether you use a VPN. Anthropic says it has turned that test off, but one GitHub user opened a recent Windows version and reports t",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 22:56:56 +0000",
       "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "What’s !important Newsletter #24",
-      "link": "https://css-tricks.com/newsletter/whats-important-24/",
-      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
-      "image": "",
-      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
-      "image": "",
-      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Styling  and  with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
-      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
