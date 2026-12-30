@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T22:53:21.247963Z",
+  "updated": "2026-12-30T03:51:19.630406Z",
   "articles": [
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
@@ -34,15 +43,6 @@
       "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
       "published": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
-      "published": "Tue, 29 Dec 2026 18:01:15 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
@@ -92,6 +92,15 @@
       "category": "cybersecurity"
     },
     {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far few",
+      "image": "",
+      "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "source": "Krebs on Security",
+      "category": "cybersecurity"
+    },
+    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o",
@@ -128,147 +137,93 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 24\n# Comments: 18",
       "image": "",
-      "published": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "source": "Krebs on Security",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "String operations are evil, pick a better data structure instead",
-      "link": "https://boppreh.com/strings",
-      "summary": "Article URL: https://boppreh.com/strings\nComments URL: https://news.ycombinator.com/item?id=51110347\nPoints: 14\n# Comments: 2",
-      "image": "",
-      "published": "Tue, 29 Dec 2026 21:29:12 +0000",
+      "published": "Wed, 30 Dec 2026 02:47:06 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Simulation of Gravitation",
-      "link": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-      "summary": "Article URL: https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/\nComments URL: https://news.ycombinator.com/item?id=51109911\nPoints: 7\n# Comments: 0",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "link": "https://github.com/Kaiyao-Ge/vg-api",
+      "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because I really don't like the ",
       "image": "",
-      "published": "Tue, 29 Dec 2026 21:01:40 +0000",
+      "published": "Wed, 30 Dec 2026 02:00:08 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767",
-      "summary": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of vis",
+      "title": "ChatGPT is not your friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 105\n# Comments: 114",
       "image": "",
-      "published": "Tue, 29 Dec 2026 20:50:58 +0000",
+      "published": "Wed, 30 Dec 2026 01:09:28 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9\nComments URL: https://news.ycombinator.com/item?id=51109304\nPoints: 95\n# Comments: 15",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\nComments URL: https://news.ycombinator.com/item?id=51111927\nPoints: 171\n# Comments: 13",
       "image": "",
-      "published": "Tue, 29 Dec 2026 20:17:47 +0000",
+      "published": "Tue, 29 Dec 2026 23:33:38 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "How Postgres Gets Developed",
-      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-      "summary": "Article URL: https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/\nComments URL: https://news.ycombinator.com/item?id=51109285\nPoints: 10\n# Comments: 0",
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\nComments URL: https://news.ycombinator.com/item?id=51110905\nPoints: 365\n# Comments: 249",
       "image": "",
-      "published": "Tue, 29 Dec 2026 20:16:18 +0000",
+      "published": "Tue, 29 Dec 2026 22:09:08 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "The letterbox bug: why coordinates from a 640-pixel model drift toward the corner",
-      "link": "https://dev.to/manvel_arzumanyan_0f33bdb/the-letterbox-bug-why-coordinates-from-a-640-pixel-model-drift-toward-the-corner-18a6",
-      "summary": "Every on-device vision app I've written has had the same bug. The model takes a square input, my images are not square, so I letterbox: scale to fit, pad the short axis with black. Inference runs, boxes come back, and th",
+      "title": "AI this week (Dec 23–29, 2026): 5 shifts that change how we build software",
+      "link": "https://dev.to/mayank30/ai-this-week-dec-23-29-2026-5-shifts-that-change-how-we-build-software-2hnm",
+      "summary": "The week between Christmas and New Year was supposed to be quiet in AI. It wasn't.\n\nI went through what actually shipped in the last 7 days and cut it down to the 5 things that change how we build software. Here's my lis",
       "image": "",
-      "published": "Tue, 29 Dec 2026 22:44:41 +0000",
+      "published": "Wed, 30 Dec 2026 03:43:49 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "One OpenAI-compatible key for all your free LLM APIs",
-      "link": "https://dev.to/shiva_prasad_cc614c6ee026/one-openai-compatible-key-for-all-your-free-llm-apis-43o3",
-      "summary": "Free LLM APIs are useful for prototypes, but each provider has its own key, base URL and rate limits. When one of them stops responding, you have to change your setup by hand. I built FreeLLMAPI Router, a hosted beta, to",
+      "title": "What Do Types Add to Command-Line Work?",
+      "link": "https://dev.to/strata_ai/what-do-types-add-to-command-line-work-4e16",
+      "summary": "A statically typed shell brings type checking into command-line work, where commands are often assembled quickly and may be destructive. EYG shows one version of that idea: it checks code as it is edited, narrows values ",
       "image": "",
-      "published": "Tue, 29 Dec 2026 22:44:14 +0000",
+      "published": "Wed, 30 Dec 2026 03:43:30 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "A 2x2 Fixture Table for the Model Editor's Enabled Flag",
-      "link": "https://dev.to/emilywilson380/a-2x2-fixture-table-for-the-model-editors-enabled-flag-1hjh",
-      "summary": "A screenshot showing populated group and member lists plus an enabled toggle is often treated as evidence that a model is both configured and usable. For MonkeyAI's admin model editor, it is evidence about editor state o",
+      "title": "2 million free characters a month: how Azure Translator's free tier actually counts",
+      "link": "https://dev.to/compilenews/2-million-free-characters-a-month-how-azure-translators-free-tier-actually-counts-42ej",
+      "summary": "AI-assisted: drafted with AI help, facts checked against official Microsoft documentation.\n\nTwo million characters a month, free. That is the headline number on Azure Translator's free F0 tier, and it is genuinely genero",
       "image": "",
-      "published": "Tue, 29 Dec 2026 22:43:28 +0000",
+      "published": "Wed, 30 Dec 2026 03:43:16 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "AI Cost Review: Treat the 'Other' Category as a Residual",
-      "link": "https://dev.to/luciasilva615/ai-cost-review-treat-the-other-category-as-a-residual-8g2",
-      "summary": "A category breakdown can look finished while one bucket still holds unallocated AI spend. If a review reports model, tool, and environment totals and omits the other category, the report may be numerically consistent and",
+      "title": "Design MCP Servers Compared: Figma, Canva, Miro, Whimsical, Webflow, Wixel and tldraw",
+      "link": "https://dev.to/agentsindexorg/design-mcp-servers-compared-figma-canva-miro-whimsical-webflow-wixel-and-tldraw-1jdi",
+      "summary": "This guide compares seven official design, whiteboard and site-builder MCP servers from the official MCP Registry: Figma MCP, Canva MCP, Miro MCP, Whimsical MCP, Webflow MCP, Wixel by Wix and tldraw. These are the same s",
       "image": "",
-      "published": "Tue, 29 Dec 2026 22:42:58 +0000",
+      "published": "Wed, 30 Dec 2026 03:43:14 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Stop Using For-Loops in Pandas (and What to Use Instead)",
-      "link": "https://dev.to/saramishra0915/stop-using-for-loops-in-pandas-and-what-to-use-instead-45m8",
-      "summary": "When I first started analyzing data in Python, my instinct whenever I needed to calculate a new column was to write a for loop. It worked fine on small practice datasets of 50 rows, but when I tried it on a real dataset ",
+      "title": "Calculating Total Clinical Experience in Python When Jobs Overlap",
+      "link": "https://dev.to/doctors_connect/calculating-total-clinical-experience-in-python-when-jobs-overlap-2ag5",
+      "summary": "Many licensing and job forms ask for years of clinical experience. Adding up the length of each post sounds right until a doctor has worked in two places at once, or has a gap between contracts. Double counting is an eas",
       "image": "",
-      "published": "Tue, 29 Dec 2026 22:42:36 +0000",
+      "published": "Wed, 30 Dec 2026 03:43:11 +0000",
       "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "What’s !important Newsletter #24",
-      "link": "https://css-tricks.com/newsletter/whats-important-24/",
-      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
-      "image": "",
-      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "image": "",
-      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
-      "image": "",
-      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
-      "image": "",
-      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
-      "source": "CSS-Tricks",
-      "category": "development"
-    },
-    {
-      "title": "Styling  and  with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
-      "image": "",
-      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
-      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
