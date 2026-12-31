@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-30T23:02:18.739216Z",
+  "updated": "2026-12-31T03:57:42.457480Z",
   "articles": [
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establis",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
+      "published": "Thu, 31 Dec 2026 07:47:50 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker sa",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
+      "published": "Thu, 31 Dec 2026 06:48:44 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness th",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
+      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
@@ -16,33 +43,6 @@
       "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-sev",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
       "published": "Wed, 30 Dec 2026 20:37:26 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
-      "published": "Wed, 30 Dec 2026 17:12:48 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
-      "published": "Wed, 30 Dec 2026 13:27:59 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
-      "published": "Wed, 30 Dec 2026 10:48:45 +0530",
       "source": "The Hacker News",
       "category": "cybersecurity"
     },
@@ -137,48 +137,138 @@
       "category": "cybersecurity"
     },
     {
-      "title": "I built a VLC-powered video player for Android TV that survives bad networks",
-      "link": "https://dev.to/fabian7593/i-built-a-vlc-powered-video-player-for-android-tv-that-survives-bad-networks-400d",
-      "summary": "Playing a video on Android TV sounds easy until you do it for real: remote-control focus, network drops in the middle of a movie, old TVs that can't keep up, AC3 audio the TV won't play, and two different kinds of Spanis",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpniq84ww4z048lj4evol.jpg",
-      "published": "Wed, 30 Dec 2026 22:59:24 +0000",
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/",
+      "summary": "Article URL: https://computerplease.dev/\nComments URL: https://news.ycombinator.com/item?id=51127216\nPoints: 54\n# Comments: 28",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 01:19:32 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 171\n# Comments: 38",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 01:14:32 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "How to install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/\nComments URL: https://news.ycombinator.com/item?id=51125868\nPoints: 72\n# Comments: 30",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 23:00:52 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 382\n# Comments: 214",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 22:47:32 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/\nComments URL: https://news.ycombinator.com/item?id=51125610\nPoints: 55\n# Comments: 37",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 22:37:27 +0000",
+      "source": "Hacker News: Front Page",
+      "category": "development"
+    },
+    {
+      "title": "Normalize volts and millivolts before comparing harness test logs",
+      "link": "https://dev.to/eminencetopnotes/normalize-volts-and-millivolts-before-comparing-harness-test-logs-8pn",
+      "summary": "Two fictional bench exports report 0.018 V and 18 mV. Sorting the number column alone makes identical readings look a thousandfold apart. Convert at the import boundary and preserve the source strings for audit.\n\nThis ex",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 03:55:24 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "How to List Email Delivery Events for Customer Notification State — Marketplace Polling",
-      "link": "https://dev.to/ephraimpierce7934/how-to-list-email-delivery-events-for-customer-notification-state-marketplace-polling-19lo",
-      "summary": "Short answer: keep the password-reset decision in your marketplace backend, record the Infrai message ID when the email is accepted, and poll GET /v1/email/event/list with that ID. Treat items, count, and next_cursor as ",
+      "title": "Event Sourcing Your Manuscript: Keep the Decisions, Not Just the Draft",
+      "link": "https://dev.to/builtwithrubel/event-sourcing-your-manuscript-keep-the-decisions-not-just-the-draft-4bkf",
+      "summary": "Open any author's folder and you will find the archaeology of a book: draft, draft2, draft_final, draft_final_NEW, and a version with a date in the name that might be the real one. Each file shows what the manuscript loo",
       "image": "",
-      "published": "Wed, 30 Dec 2026 22:58:48 +0000",
+      "published": "Thu, 31 Dec 2026 03:54:52 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Creating an Interactive 3D Sci-Fi Movie Trilogy in the Browser with Three.js and Web Speech",
-      "link": "https://dev.to/ayman_yousef/creating-an-interactive-3d-sci-fi-movie-trilogy-in-the-browser-with-threejs-and-web-speech-49ke",
-      "summary": "Hosting heavy video files for animated stories can quickly eat up bandwidth and storage. To experiment with lightweight browser-based storytelling, I built Horizon Seekers 3D—an interactive 3-part sci-fi action and myste",
+      "title": "My year started in October. 31 entries, 78 days, one phone.",
+      "link": "https://dev.to/andipangeranm142/my-year-started-in-october-31-entries-78-days-one-phone-206l",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive\n\n\n  \n  \n  What I Built\n\n\nA Year Built From a Phone is my 2026 archive, losses included. Most portfolios delete those. I wanted to see what the ",
       "image": "",
-      "published": "Wed, 30 Dec 2026 22:57:35 +0000",
+      "published": "Thu, 31 Dec 2026 03:54:13 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Interfețe accesibile de comparare a prețurilor",
-      "link": "https://dev.to/plingoweb/interfete-accesibile-de-comparare-a-preturilor-4bha",
-      "summary": "O pagină de comparație are deseori coloane sortabile, filtre și detalii extensibile. Fiecare interacțiune are nevoie de un nume accesibil și o ordine predictibilă a focusului.\n\n\n\n&lt;table&gt;\n  &lt;caption&gt;Observed e",
+      "title": "Two birth charts, one URL: a 2-person compatibility deep link with no backend",
+      "link": "https://dev.to/ksaju_lab/two-birth-charts-one-url-a-2-person-compatibility-deep-link-with-no-backend-574a",
+      "summary": "Last month I wrote about the calendar under K-Saju, a 30-second Korean saju lookup that ships as one static HTML file on Netlify: 336 KB, no framework, no build step, no database.\n\nThis week I added the thing people kept",
       "image": "",
-      "published": "Wed, 30 Dec 2026 22:57:04 +0000",
+      "published": "Thu, 31 Dec 2026 03:53:15 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "A newer Claude Desktop may still contain the hidden device-check file",
-      "link": "https://dev.to/galascribe/a-newer-claude-desktop-may-still-contain-the-hidden-device-check-file-38k1",
-      "summary": "Claude Desktop carried a hidden test that could note your computer's serial numbers and whether you use a VPN. Anthropic says it has turned that test off, but one GitHub user opened a recent Windows version and reports t",
+      "title": "One Repo, One Skill: December's Single-Skill Repos Outscored the Collections",
+      "link": "https://dev.to/skill123/one-repo-one-skill-decembers-single-skill-repos-outscored-the-collections-oom",
+      "summary": "More than half the repositories in the December wave published a single skill. Those 23 skills average 8.74; the 137 skills from multi-skill repositories average 8.40. One job per repo correlates with a sharper file.\n\n\n\n",
       "image": "",
-      "published": "Wed, 30 Dec 2026 22:56:56 +0000",
+      "published": "Thu, 31 Dec 2026 03:53:00 +0000",
       "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nWhat’",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 15:29:10 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want.\n\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 15:12:41 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.\n\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get ",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 14:50:05 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\n\nClarifying random() Ca",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 14:48:55 +0000",
+      "source": "CSS-Tricks",
+      "category": "development"
+    },
+    {
+      "title": "Styling  and  with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nStyling &lt;audio&gt; and &lt;video&gt; with CSS ori",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 14:41:32 +0000",
+      "source": "CSS-Tricks",
       "category": "development"
     }
   ]
