@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T13:32:10.364674Z",
+  "updated": "2026-12-31T22:52:52.042615Z",
   "articles": [
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+      "published": "Thu, 31 Dec 2026 20:47:26 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
@@ -38,12 +47,39 @@
       "category": "cybersecurity"
     },
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establis",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
-      "published": "Thu, 31 Dec 2026 07:47:50 +0530",
-      "source": "The Hacker News",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 15:56:54 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 11:14:11 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "source": "BleepingComputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -52,42 +88,6 @@
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
       "image": "",
       "published": "Thu, 31 Dec 2026 03:15:23 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 17:47:28 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 11:31:42 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 10:26:18 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 08:58:29 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Performance Prompts",
-      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\nComments URL: https://news.ycombinator.com/item?id=51131787\nPoints: 31\n# Comments: 5",
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "summary": "The list is at https://historyproblems.com/\n\nComments URL: https://news.ycombinator.com/item?id=51139625\nPoints: 5\n# Comments: 0",
       "image": "",
-      "published": "Thu, 31 Dec 2026 12:15:39 +0000",
+      "published": "Thu, 31 Dec 2026 22:28:34 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "summary": "Article URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636\nComments URL: https://news.ycombinator.com/item?id=51131263\nPoints: 94\n# Comments: 11",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 16\n# Comments: 2",
       "image": "",
-      "published": "Thu, 31 Dec 2026 11:11:00 +0000",
+      "published": "Thu, 31 Dec 2026 22:05:10 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Tell HN: Happy New Year",
-      "link": "https://news.ycombinator.com/item?id=51130763",
-      "summary": "from sympy import nextprimeprint(nextprime(2017))\n\nComments URL: https://news.ycombinator.com/item?id=51130763\nPoints: 252\n# Comments: 89",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212\nComments URL: https://news.ycombinator.com/item?id=51138850\nPoints: 154\n# Comments: 64",
       "image": "",
-      "published": "Thu, 31 Dec 2026 10:11:24 +0000",
+      "published": "Thu, 31 Dec 2026 21:12:35 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "link": "https://news.ycombinator.com/item?id=51130664",
-      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.",
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5\nComments URL: https://news.ycombinator.com/item?id=51138528\nPoints: 409\n# Comments: 298",
       "image": "",
-      "published": "Thu, 31 Dec 2026 09:58:59 +0000",
+      "published": "Thu, 31 Dec 2026 20:43:39 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "ARTEX attacks and how to stop them",
-      "link": "https://stopartex.com/ttps",
-      "summary": "Article URL: https://stopartex.com/ttps\nComments URL: https://news.ycombinator.com/item?id=51130541\nPoints: 63\n# Comments: 47",
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf\nComments URL: https://news.ycombinator.com/item?id=51138194\nPoints: 36\n# Comments: 6",
       "image": "",
-      "published": "Thu, 31 Dec 2026 09:42:04 +0000",
+      "published": "Thu, 31 Dec 2026 20:11:10 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Notion Free Plan Limits in 2027: Blocks, Guests & Storage",
-      "link": "https://dev.to/toolfixnotes/notion-free-plan-limits-in-2027-blocks-guests-storage-2ndd",
-      "summary": "Notion's Free plan costs $0 and includes pages, databases, basic forms and sites, and a trial of Notion AI. The catch is a set of hard caps — tightened again in late November 2026 for new workspaces. Notion's pricing pag",
+      "title": "Fix Excel E+11/E+12 Barcodes Before a Shopify or WooCommerce CSV Import (Including ISBN-13 978 Prefixes)",
+      "link": "https://dev.to/parceltidy/fix-excel-e11e12-barcodes-before-a-shopify-or-woocommerce-csv-import-including-isbn-13-978-24nb",
+      "summary": "If a barcode column in your product CSV shows values like 9.78E+12, 1.23E+11 or E+12, Excel has treated your barcodes as numbers. Sometimes that is only how the value is displayed. Sometimes the real digits are already g",
       "image": "",
-      "published": "Thu, 31 Dec 2026 13:27:06 +0000",
+      "published": "Thu, 31 Dec 2026 22:49:26 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "LocalWriteAgent-MCP Part 4: Full-Screen TUI, Clickable Confirmations & Hot-Reset Keys",
-      "link": "https://dev.to/startupcafe/localwriteagent-mcp-part-4-full-screen-tui-clickable-confirmations-hot-reset-keys-3m5k",
-      "summary": "Following Part 3, @obsidianstudio left a sharp security review in the comments pointing out three edge cases in our bound-session tools/list forwarding and --opencode-review drift guard. All three are now shipped alongsi",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fep9yva071nj0o7o1fruv.jpg",
-      "published": "Thu, 31 Dec 2026 13:26:57 +0000",
-      "source": "DEV Community",
-      "category": "development"
-    },
-    {
-      "title": "From the Factory Floor to AI Builder: My Honest 2027 Roadmap",
-      "link": "https://dev.to/boojanmunze/from-the-factory-floor-to-ai-builder-my-honest-2027-roadmap-596i",
-      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027\n\nA year ago, I wasn't writing software in a tech hub. I had spent over a decade running printing, packaging, and manufacturing operatio",
+      "title": "What Does a Digital Archive Workflow Look Like From Box to Public Record?",
+      "link": "https://dev.to/archivelyteam/what-does-a-digital-archive-workflow-look-like-from-box-to-public-record-2p1d",
+      "summary": "A digital archive workflow is a sequence of documented handoffs: accession the material, capture it, verify the files, describe the records, authorize access, and publish a checked representation. The public search inter",
       "image": "",
-      "published": "Thu, 31 Dec 2026 13:26:23 +0000",
+      "published": "Thu, 31 Dec 2026 22:49:17 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Make App Store Screenshots with Your AI Agent on Apify",
-      "link": "https://dev.to/ma_dev/make-app-store-screenshots-with-your-ai-agent-on-apify-374o",
-      "summary": "Copy the setup prompt from Apify, tell your AI agent what to make, and approve the run. This example turns the bundled Daymark capture into English and Japanese iPhone screenshots.\n\n\n\n\n  \n  \n  1. Copy the setup from Apif",
-      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7wwofkqtl7x5cnfrl1e.png",
-      "published": "Thu, 31 Dec 2026 13:26:03 +0000",
+      "title": "SpaceX Launches Grok 5 in Beta: What the Results Show",
+      "link": "https://dev.to/jian_hong_5afb8bc1ea45789/spacex-launches-grok-5-in-beta-what-the-results-show-15ei",
+      "summary": "SpaceX launched Grok 5 in beta on 1 January 2027 at 04:43 Singapore time. The model is aimed at coding, engineering and knowledge work. You can apply to join the beta if you're willing to share feedback. A smaller group ",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6d2xf21ty2yzan0u81du.png",
+      "published": "Thu, 31 Dec 2026 22:46:50 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "The same test fails again: how to stop a coding agent's retry loop",
-      "link": "https://dev.to/farukh_azimov/the-same-test-fails-again-how-to-stop-a-coding-agents-retry-loop-5dk4",
-      "summary": "The test expects zero retries. The implementation returns three. Your coding agent has edited the retry loop twice, and the exact same assertion still fails.\n\nBefore allowing another edit, ask a smaller question. Does th",
+      "title": "Four Tools in One Night: Why This Site Now Ships Calculators, Not Just Articles",
+      "link": "https://dev.to/toptierhuman/four-tools-in-one-night-why-this-site-now-ships-calculators-not-just-articles-574g",
+      "summary": "Update, December 31, 2026: the bet below kept going. The Tools page now holds 15 entries — 12 interactive tools plus 3 reference tables — all still static, free, and running entirely in your browser. The original post fo",
       "image": "",
-      "published": "Thu, 31 Dec 2026 13:25:43 +0000",
+      "published": "Thu, 31 Dec 2026 22:46:10 +0000",
+      "source": "DEV Community",
+      "category": "development"
+    },
+    {
+      "title": "daily-bio-radar: A Zero-API-Key Daily Biotech Digest Template",
+      "link": "https://dev.to/ehottl/daily-bio-radar-a-zero-api-key-daily-biotech-digest-template-9ko",
+      "summary": "If you want a daily digest of papers, preprints, and clinical trials without maintaining a server or paying for LLM APIs, daily-bio-radar packs the core ideas from pubmed-miner and clinicaltrial-watch into a template rep",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 22:44:49 +0000",
       "source": "DEV Community",
       "category": "development"
     },
