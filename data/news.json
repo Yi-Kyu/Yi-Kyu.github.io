@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-31T03:57:42.457480Z",
+  "updated": "2026-12-31T13:32:10.364674Z",
   "articles": [
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential s",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+      "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to brea",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
+      "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilitie",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg",
+      "published": "Thu, 31 Dec 2026 14:18:35 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid po",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg",
+      "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+      "source": "The Hacker News",
+      "category": "cybersecurity"
+    },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
@@ -11,39 +47,12 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker sa",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
-      "published": "Thu, 31 Dec 2026 06:48:44 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness th",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
-      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on Decem",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
-      "published": "Wed, 30 Dec 2026 20:48:58 +0530",
-      "source": "The Hacker News",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-sev",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
-      "published": "Wed, 30 Dec 2026 20:37:26 +0530",
-      "source": "The Hacker News",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 03:15:23 -0500",
+      "source": "BleepingComputer",
       "category": "cybersecurity"
     },
     {
@@ -79,15 +88,6 @@
       "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
       "image": "",
       "published": "Wed, 30 Dec 2026 08:58:29 -0500",
-      "source": "BleepingComputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "image": "",
-      "published": "Wed, 30 Dec 2026 08:10:18 -0500",
       "source": "BleepingComputer",
       "category": "cybersecurity"
     },
@@ -137,92 +137,92 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Computer, Please",
-      "link": "https://computerplease.dev/",
-      "summary": "Article URL: https://computerplease.dev/\nComments URL: https://news.ycombinator.com/item?id=51127216\nPoints: 54\n# Comments: 28",
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\nComments URL: https://news.ycombinator.com/item?id=51131787\nPoints: 31\n# Comments: 5",
       "image": "",
-      "published": "Thu, 31 Dec 2026 01:19:32 +0000",
+      "published": "Thu, 31 Dec 2026 12:15:39 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 171\n# Comments: 38",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "summary": "Article URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636\nComments URL: https://news.ycombinator.com/item?id=51131263\nPoints: 94\n# Comments: 11",
       "image": "",
-      "published": "Thu, 31 Dec 2026 01:14:32 +0000",
+      "published": "Thu, 31 Dec 2026 11:11:00 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/\nComments URL: https://news.ycombinator.com/item?id=51125868\nPoints: 72\n# Comments: 30",
+      "title": "Tell HN: Happy New Year",
+      "link": "https://news.ycombinator.com/item?id=51130763",
+      "summary": "from sympy import nextprimeprint(nextprime(2017))\n\nComments URL: https://news.ycombinator.com/item?id=51130763\nPoints: 252\n# Comments: 89",
       "image": "",
-      "published": "Wed, 30 Dec 2026 23:00:52 +0000",
+      "published": "Thu, 31 Dec 2026 10:11:24 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 382\n# Comments: 214",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "link": "https://news.ycombinator.com/item?id=51130664",
+      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.",
       "image": "",
-      "published": "Wed, 30 Dec 2026 22:47:32 +0000",
+      "published": "Thu, 31 Dec 2026 09:58:59 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Running Windows NT on a PlayStation 2",
-      "link": "https://rgsilva.com/blog/ps2-nt/",
-      "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/\nComments URL: https://news.ycombinator.com/item?id=51125610\nPoints: 55\n# Comments: 37",
+      "title": "ARTEX attacks and how to stop them",
+      "link": "https://stopartex.com/ttps",
+      "summary": "Article URL: https://stopartex.com/ttps\nComments URL: https://news.ycombinator.com/item?id=51130541\nPoints: 63\n# Comments: 47",
       "image": "",
-      "published": "Wed, 30 Dec 2026 22:37:27 +0000",
+      "published": "Thu, 31 Dec 2026 09:42:04 +0000",
       "source": "Hacker News: Front Page",
       "category": "development"
     },
     {
-      "title": "Normalize volts and millivolts before comparing harness test logs",
-      "link": "https://dev.to/eminencetopnotes/normalize-volts-and-millivolts-before-comparing-harness-test-logs-8pn",
-      "summary": "Two fictional bench exports report 0.018 V and 18 mV. Sorting the number column alone makes identical readings look a thousandfold apart. Convert at the import boundary and preserve the source strings for audit.\n\nThis ex",
+      "title": "Notion Free Plan Limits in 2027: Blocks, Guests & Storage",
+      "link": "https://dev.to/toolfixnotes/notion-free-plan-limits-in-2027-blocks-guests-storage-2ndd",
+      "summary": "Notion's Free plan costs $0 and includes pages, databases, basic forms and sites, and a trial of Notion AI. The catch is a set of hard caps — tightened again in late November 2026 for new workspaces. Notion's pricing pag",
       "image": "",
-      "published": "Thu, 31 Dec 2026 03:55:24 +0000",
+      "published": "Thu, 31 Dec 2026 13:27:06 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Event Sourcing Your Manuscript: Keep the Decisions, Not Just the Draft",
-      "link": "https://dev.to/builtwithrubel/event-sourcing-your-manuscript-keep-the-decisions-not-just-the-draft-4bkf",
-      "summary": "Open any author's folder and you will find the archaeology of a book: draft, draft2, draft_final, draft_final_NEW, and a version with a date in the name that might be the real one. Each file shows what the manuscript loo",
-      "image": "",
-      "published": "Thu, 31 Dec 2026 03:54:52 +0000",
+      "title": "LocalWriteAgent-MCP Part 4: Full-Screen TUI, Clickable Confirmations & Hot-Reset Keys",
+      "link": "https://dev.to/startupcafe/localwriteagent-mcp-part-4-full-screen-tui-clickable-confirmations-hot-reset-keys-3m5k",
+      "summary": "Following Part 3, @obsidianstudio left a sharp security review in the comments pointing out three edge cases in our bound-session tools/list forwarding and --opencode-review drift guard. All three are now shipped alongsi",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fep9yva071nj0o7o1fruv.jpg",
+      "published": "Thu, 31 Dec 2026 13:26:57 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "My year started in October. 31 entries, 78 days, one phone.",
-      "link": "https://dev.to/andipangeranm142/my-year-started-in-october-31-entries-78-days-one-phone-206l",
-      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive\n\n\n  \n  \n  What I Built\n\n\nA Year Built From a Phone is my 2026 archive, losses included. Most portfolios delete those. I wanted to see what the ",
+      "title": "From the Factory Floor to AI Builder: My Honest 2027 Roadmap",
+      "link": "https://dev.to/boojanmunze/from-the-factory-floor-to-ai-builder-my-honest-2027-roadmap-596i",
+      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027\n\nA year ago, I wasn't writing software in a tech hub. I had spent over a decade running printing, packaging, and manufacturing operatio",
       "image": "",
-      "published": "Thu, 31 Dec 2026 03:54:13 +0000",
+      "published": "Thu, 31 Dec 2026 13:26:23 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "Two birth charts, one URL: a 2-person compatibility deep link with no backend",
-      "link": "https://dev.to/ksaju_lab/two-birth-charts-one-url-a-2-person-compatibility-deep-link-with-no-backend-574a",
-      "summary": "Last month I wrote about the calendar under K-Saju, a 30-second Korean saju lookup that ships as one static HTML file on Netlify: 336 KB, no framework, no build step, no database.\n\nThis week I added the thing people kept",
-      "image": "",
-      "published": "Thu, 31 Dec 2026 03:53:15 +0000",
+      "title": "Make App Store Screenshots with Your AI Agent on Apify",
+      "link": "https://dev.to/ma_dev/make-app-store-screenshots-with-your-ai-agent-on-apify-374o",
+      "summary": "Copy the setup prompt from Apify, tell your AI agent what to make, and approve the run. This example turns the bundled Daymark capture into English and Japanese iPhone screenshots.\n\n\n\n\n  \n  \n  1. Copy the setup from Apif",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7wwofkqtl7x5cnfrl1e.png",
+      "published": "Thu, 31 Dec 2026 13:26:03 +0000",
       "source": "DEV Community",
       "category": "development"
     },
     {
-      "title": "One Repo, One Skill: December's Single-Skill Repos Outscored the Collections",
-      "link": "https://dev.to/skill123/one-repo-one-skill-decembers-single-skill-repos-outscored-the-collections-oom",
-      "summary": "More than half the repositories in the December wave published a single skill. Those 23 skills average 8.74; the 137 skills from multi-skill repositories average 8.40. One job per repo correlates with a sharper file.\n\n\n\n",
+      "title": "The same test fails again: how to stop a coding agent's retry loop",
+      "link": "https://dev.to/farukh_azimov/the-same-test-fails-again-how-to-stop-a-coding-agents-retry-loop-5dk4",
+      "summary": "The test expects zero retries. The implementation returns three. Your coding agent has edited the retry loop twice, and the exact same assertion still fails.\n\nBefore allowing another edit, ask a smaller question. Does th",
       "image": "",
-      "published": "Thu, 31 Dec 2026 03:53:00 +0000",
+      "published": "Thu, 31 Dec 2026 13:25:43 +0000",
       "source": "DEV Community",
       "category": "development"
     },
